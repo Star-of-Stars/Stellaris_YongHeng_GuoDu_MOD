@@ -1,0 +1,413 @@
+#巡洋舰
+ship_section_template = {#5L
+    key = "CA_JVPAO_JIANSHOU"
+    ship_size = cruiser
+    fits_on_slot = bow
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_bow_L1_entity"
+    icon = "GFX_ship_part_core_bow"
+    ai_tags = { gunship artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=5L
+    component_slot = {
+        name = "LARGE_GUN_01"
+        template = "large_turret"
+        locatorname = "large_gun_01"
+    }
+    component_slot = {
+        name = "LARGE_GUN_02"
+        template = "large_turret"
+        locatorname = "large_gun_02"
+    }
+    component_slot = {
+        name = "LARGE_GUN_03"
+        template = "large_turret"
+        locatorname = "large_gun_03"
+    }
+    component_slot = {
+        name = "LARGE_GUN_04"
+        template = "large_turret"
+        locatorname = "large_gun_04"
+    }
+    component_slot = {
+        name = "LARGE_GUN_05"
+        template = "large_turret"
+        locatorname = "large_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 5
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}
+
+ship_section_template = {#5H
+    key = "CA_HANGMU_JIANSHOU"
+    ship_size = cruiser
+    fits_on_slot = bow
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_bow_M2_entity"
+    icon = "GFX_ship_part_core_bow"
+    ai_tags = { carrier }
+    ai_weight = { weight = 100 }
+    #武器槽位=5H
+    component_slot = {
+        name = "STRIKE_CRAFT_01"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_01"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_02"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_02"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_03"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_03"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_04"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_04"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_05"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_05"
+    }
+
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 5
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}
+
+ship_section_template = {#5L5M
+    key = "CA_PAOJI_HEXIN"
+    ship_size = cruiser
+    fits_on_slot = mid
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_mid_L1M1_entity"
+    icon = "GFX_ship_part_core_mid"
+    ai_tags = { gunship artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=5L5M
+    component_slot = {
+        name = "LARGE_GUN_01"
+        template = "large_turret"
+        locatorname = "large_gun_01"
+    }
+    component_slot = {
+        name = "LARGE_GUN_02"
+        template = "large_turret"
+        locatorname = "large_gun_02"
+    }
+    component_slot = {
+        name = "LARGE_GUN_03"
+        template = "large_turret"
+        locatorname = "large_gun_03"
+    }
+    component_slot = {
+        name = "LARGE_GUN_04"
+        template = "large_turret"
+        locatorname = "large_gun_04"
+    }
+    component_slot = {
+        name = "LARGE_GUN_05"
+        template = "large_turret"
+        locatorname = "large_gun_05"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_01"
+        template = "medium_turret"
+        locatorname = "medium_gun_01"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_01"
+        template = "medium_turret"
+        locatorname = "medium_gun_02"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_03"
+        template = "medium_turret"
+        locatorname = "medium_gun_03"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_04"
+        template = "medium_turret"
+        locatorname = "medium_gun_04"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_05"
+        template = "medium_turret"
+        locatorname = "medium_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 20
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 0
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}
+
+ship_section_template = {#10H
+    key = "CA_HANGMU_HEXIN"
+    ship_size = cruiser
+    fits_on_slot = mid
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_mid_S2HB_entity"
+    icon = "GFX_ship_part_core_mid"
+    ai_tags = { carrier }
+    ai_weight = { weight = 100 }
+    #武器槽位=10H
+    component_slot = {
+        name = "STRIKE_CRAFT_01"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_01"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_02"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_02"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_03"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_03"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_04"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_04"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_05"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_05"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_06"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_06"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_07"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_07"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_08"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_08"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_09"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_09"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_10"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_10"
+    }
+    #防御功能槽位
+    large_utility_slots = 20
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 0
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}
+
+ship_section_template = {#5M
+    key = "CA_ZHIYUAN_JIANWEI"
+    ship_size = cruiser
+    fits_on_slot = stern
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_stern_M1_entity"
+    icon = "GFX_ship_part_core_stern"
+    ai_tags = { gunship artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=5M
+    component_slot = {
+        name = "MEDIUM_GUN_01"
+        template = "medium_turret"
+        locatorname = "medium_gun_01"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_01"
+        template = "medium_turret"
+        locatorname = "medium_gun_02"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_03"
+        template = "medium_turret"
+        locatorname = "medium_gun_03"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_04"
+        template = "medium_turret"
+        locatorname = "medium_gun_04"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_05"
+        template = "medium_turret"
+        locatorname = "medium_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}
+
+ship_section_template = {#10H
+    key = "CA_HANGMU_JIANWEI"
+    ship_size = cruiser
+    fits_on_slot = stern
+    should_draw_components = yes
+    #模型
+    entity = "cruiser_stern_M1_entity"
+    icon = "GFX_ship_part_core_stern"
+    ai_tags = { carrier }
+    ai_weight = { weight = 100 }
+    #武器槽位=10H
+    component_slot = {
+        name = "STRIKE_CRAFT_01"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_01"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_02"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_02"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_03"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_03"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_04"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_04"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_05"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_05"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_06"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_06"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_07"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_07"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_08"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_08"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_09"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_09"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_10"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_10"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 2400
+        }
+    }
+}

@@ -1,0 +1,76 @@
+#巨像
+ship_section_template = {#1W4P5T
+    key = "CL_ZHONGZHUANG_JVXIANG"
+    ship_size = colossus
+    fits_on_slot = "ship"
+    should_draw_components = yes
+    #模型
+    entity = "colossus_ship_entity"
+    icon = "GFX_ship_part_core_mid"
+    ai_weight = { weight = 1000 }
+    #武器槽位=1W4P5T
+    component_slot = {
+        name = "PLANET_KILLER_GUN_01"
+        template = "invisible_planet_killer_fixed"
+        locatorname = "planet_killer_gun_01"
+    }
+    component_slot = {
+        name = "SMALL_GUN_01"
+        template = "point_defence_turret"
+        locatorname = "small_gun_01"
+    }
+    component_slot = {
+        name = "SMALL_GUN_02"
+        template = "point_defence_turret"
+        locatorname = "small_gun_02"
+    }
+    component_slot = {
+        name = "SMALL_GUN_03"
+        template = "point_defence_turret"
+        locatorname = "small_gun_03"
+    }
+    component_slot = {
+        name = "SMALL_GUN_04"
+        template = "point_defence_turret"
+        locatorname = "small_gun_04"
+    }
+    component_slot = {
+        name = "TITANIC_01"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_01"
+    }
+    component_slot = {
+        name = "TITANIC_02"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_02"
+    }
+    component_slot = {
+        name = "TITANIC_03"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_03"
+    }
+    component_slot = {
+        name = "TITANIC_04"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_04"
+    }
+    component_slot = {
+        name = "TITANIC_05"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 80
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 20
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 20000
+        }
+    }
+}

@@ -1,0 +1,23 @@
+#轨道轰炸：狂轰滥炸
+kuanghonglanzha = {
+    #检测条件
+    trigger = { owner = { is_ai = no} }
+    #陆军伤害
+    army_damage = 100
+    #行星伤害
+    planet_damage = 100
+    #默认轰炸？
+    default = no
+    #人口掠夺？
+    abduct_pops = no
+    #人口逃跑机会
+    kill_pop_chance = { base = 0.1 }
+    #打完陆军是否停止
+    stop_when_armies_dead = no
+    #能否投降
+    accept_surrender = no
+    #炸到多少人口
+    min_pops_to_kill_pop = 0
+    #ai权重
+    ai_weight = { weight = 0 }
+}

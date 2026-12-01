@@ -1,0 +1,43 @@
+#国民理念
+civic_cunhu_jvzhen = {
+    modification = no
+    icon = "gfx/interface/icons/governments/civics/civic_machine_remnants.dds"
+    potential = {
+        country_type = { value = fallen_empire }
+        ethics = { value = ethic_gestalt_consciousness }
+        authority = { value = shouwang_xiancheng_jvzhen }
+    }
+    random_weight = { base = @civic_default_random_weight }
+    description = civic_cunhu_jvzhen_1
+    modifier = {
+        planet_jobs_produces_mult = 0.5
+        bonus_automated_workforce_mult = 1.00
+    }
+}
+civic_cunhu_xitong = {
+    modification = no
+    icon = "gfx/interface/icons/governments/civics/civic_machine_remnants.dds"
+    potential = {
+        country_type = { value = fallen_empire }
+        ethics = { value = ethic_gestalt_consciousness }
+        authority = { value = shouwang_xiancheng_jvzhen }
+    }
+    random_weight = { base = @civic_default_random_weight }
+    description = civic_cunhu_xitong_1
+    modifier = {
+        planet_jobs_produces_mult = 1
+        bonus_automated_workforce_mult = 5.00
+    }
+}
+civic_bihu_zhongxing = {
+    modification = no
+    icon = "gfx/interface/icons/governments/civics/civic_custodian_directives.dds"
+    potential = {
+        country_type = { value = fallen_empire }
+        ethics = { value = ethic_gestalt_consciousness }
+        authority = { value = shouwang_xiancheng_jvzhen }
+    }
+    random_weight = { base = @civic_default_random_weight }
+    description = civic_bihu_zhongxing_1
+    modifier = {}
+}

@@ -1,0 +1,44 @@
+weapon_component_template = {
+    #KEY
+    key = "JINGJIE_SHUNCAI"
+    #槽位：W
+    size = planet_killer
+    #类型
+    type = planet_killer
+    #不锁定舰船目标
+    use_ship_main_target = no
+    #图片
+    icon = GFX_ship_part_deluge
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "JINGJIE_SHUNCAI_ZHUCE"
+    #充能与发射时间
+    windup = { min = 20 max = 20 }
+    total_fire_time = 10
+    #准确性
+    accuracy = 1
+    #限制
+    size_restriction = { colossus }
+    # tags = { TAG标签 }
+    #特效
+    planet_destruction_gfx = "neutron_planet_gfx"
+}
+
+weapon_component_template = {
+    key = "ZHENGBEN_GUIYUAN"
+    size = planet_killer
+    type = planet_killer
+    use_ship_main_target = no
+    icon = GFX_ship_part_nanobot_diffuser
+    icon_frame = 1
+    prerequisites = { tech_entropy_ord }
+    component_set = "ZHENGBEN_GUIYUAN_ZHUCE"
+    windup = { min = 20 max = 20 }
+    total_fire_time = 10
+    accuracy = 1
+    size_restriction = { colossus }
+    # tags = { TAG标签 }
+    planet_destruction_gfx = "neutron_planet_gfx"
+}

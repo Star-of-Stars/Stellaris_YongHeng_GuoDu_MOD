@@ -1,0 +1,45 @@
+#附属国等级
+specialist_anquanqv = {
+    #附庸小图
+    icon = "GFX_diplomacy_status_federation"
+    #附庸大图
+    icon_large = "GFX_diplomacy_status_federation"
+    #思潮偏好：唯物
+    preferred_ethic = ethic_materialist
+    #附属国转化基础时间
+    base_conversion_time = 3
+    #完成效果：空着
+    on_progress_complete = {
+    }
+    #等级相关
+    levels = {
+        #一级
+        {
+            #升下一级所需经验
+            experience_needed_for_next_level = 120
+            perks = {
+                jiacheng_1A
+                jiacheng_1A-
+                jiacheng_1B
+            }
+        }
+        #二级
+        {
+            #升下一级所需经验
+            experience_needed_for_next_level = 240
+            perks = {
+                jiacheng_2A
+                jiacheng_2A-
+                jiacheng_2B
+            }
+        }
+        #三级
+        {
+            perks = {
+                jiacheng_3A
+                jiacheng_3A-
+                jiacheng_3B
+            }
+        }
+    }
+}

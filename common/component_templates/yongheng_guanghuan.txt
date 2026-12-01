@@ -1,0 +1,62 @@
+utility_component_template = {
+    key = "GH_HUOKONG_GANSHE"
+    #槽位
+    size = medium
+    #图标
+    icon = "GFX_huokong_ganshe"
+    icon_frame = 1
+    #能源
+    power = -100
+    #限制
+    #空着试试?
+    #注册
+    component_set = "ship_aura_components"
+    #修正
+    hostile_aura = {#对敌方
+        #范围及目标
+        radius = 200
+        apply_on = ships
+        #叠加
+        stack_info = {
+            id = huokong_ganshe
+            priority = 1
+        }
+        #修正
+        modifier = {
+            ship_tracking_add = -30
+            ship_accuracy_mult = -0.2
+            ship_fire_rate_mult = -0.5
+        }
+    }
+}
+
+utility_component_template = {
+    key = "GH_JIANDUI_WEIHU"
+    #槽位
+    size = medium
+    #图标
+    icon = "GFX_jiandui_weihu"
+    icon_frame = 1
+    #能源
+    power = -100
+    #限制
+    #空着试试?
+    #注册
+    component_set = "ship_aura_components"
+    #修正
+    friendly_aura = {#对友方
+        #范围及目标
+        radius = 200
+        apply_on = ships
+        #叠加
+        stack_info = {
+            id = jiandui_weihu
+            priority = 1
+        }
+        #修正
+        modifier = {
+            ship_hull_regen_add_perc = 0.2
+            ship_armor_regen_add_perc = 0.2
+        }
+    }
+}

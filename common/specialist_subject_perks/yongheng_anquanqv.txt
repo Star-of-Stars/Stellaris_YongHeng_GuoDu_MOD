@@ -1,0 +1,70 @@
+#附属国修正
+#安全区-1
+jiacheng_1A = {
+    main_perk = yes
+    subject_modifier = {
+        planet_jobs_produces_mult = 1
+        diplo_weight_mult = 0.5
+        monthly_loyalty = 20
+        description = jiacheng_1_z
+    }
+}
+jiacheng_1A- = {
+    main_perk = yes
+    subject_modifier = {
+        country_starbase_influence_cost_distance_mult = 0.1
+    }
+}
+jiacheng_1B = {
+    icon = "GFX_specialist_perk_scholarium_1_overlord_modifier"
+    overlord_modifier = {
+        country_concessions_energy_produces_add = 5
+    }
+}
+
+
+#安全区-2
+jiacheng_2A = {
+    main_perk = yes
+    subject_modifier = {
+        planet_jobs_produces_mult = 2
+        diplo_weight_mult = 0.5
+        monthly_loyalty = 50
+        description = jiacheng_2_z
+    }
+}
+jiacheng_2A- = {
+    main_perk = yes
+    subject_modifier = {
+        country_starbase_influence_cost_distance_mult = 0.2
+    }
+}
+jiacheng_2B = {
+    icon = "GFX_specialist_perk_scholarium_2_leaders"
+    overlord_modifier = {
+        country_concessions_energy_produces_add = 5
+    }
+}
+
+#安全区-3
+jiacheng_3A = {
+    main_perk = yes
+    subject_modifier = {
+        planet_jobs_produces_mult = 4
+        diplo_weight_mult = 0.5
+        monthly_loyalty = 100
+        description = jiacheng_3_z
+    }
+}
+jiacheng_3A- = {
+    main_perk = yes
+    subject_modifier = {
+        country_starbase_influence_cost_distance_mult = 0.5
+    }
+}
+jiacheng_3B = {
+    icon = "GFX_specialist_perk_scholarium_1_neighbor_bonuses"
+    overlord_modifier = {
+        country_concessions_energy_produces_add = 5
+    }
+}

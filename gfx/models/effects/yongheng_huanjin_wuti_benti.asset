@@ -1,0 +1,25 @@
+entity = {
+    name = "guang_yun_huan_wuti_benti"
+    locator = { name = "root" }
+
+    default_state = "idle"
+    state = {		name = "idle"		state_time = 1
+        event = {			time = 0 	particle = "guang_yun_huan"		trigger_once = yes		keep_particle = yes	}
+        start_event = { trigger_once = yes sound = { soundeffect = "amb_system_reality_breach_hum" } }
+        start_event = { trigger_once = yes sound = { soundeffect = "amb_system_reality_breach_energy" } }
+    }
+    scale = 10
+}
+
+entity = {
+    name = "nengliang_liu_wuti_benti"
+    pdxmesh = "nemesis_system_effect_1_mesh"
+    locator = { name = "root" }
+
+    game_data = {
+        bloom_factor			= 0.7
+        uv_animation_speed 		= 0.1
+        uv_animation_direction 	= { 0.2 1.0 }
+    }
+    scale = 10
+}

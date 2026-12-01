@@ -1,0 +1,242 @@
+#机械失落帝国相关
+yongheng_jixie_shiluo_qingtianbao = {
+    create_starbase = {
+        size = "starbase_citadel"
+
+        module = "shipyard"
+        module = "anchorage"
+        module = "anchorage"
+        module = "starbase_hangar_bay"
+        module = "starbase_laser_battery"
+        module = "starbase_laser_battery"
+
+        building = "crew_quarters"
+        building = "command_center"
+        building = "target_uplink_computer"
+        building = "dark_matter_listening_post"
+
+        effect = {
+            while = {
+                count = 4
+                create_ship = {
+                    name = random
+                    design = "NAME_Sigma"
+                    graphical_culture = owner
+                }
+            }
+        }
+    }
+}
+yongheng_jixie_shiluo_shaozhan = {
+    create_starbase = {
+        size = "starbase_outpost"
+        effect = {
+            while = {
+                count = 2
+                create_ship = {
+                    name = random
+                    design = "NAME_Sigma"
+                    graphical_culture = owner
+                }
+            }
+        }
+    }
+}
+#存护失落海军
+cunhu_shilyo_haijun_jiandui = {
+    cunhu_shilyo_haijun_jiandui_shengcheng = yes
+    random = {
+        chance = value:fe_starting_second_fleet_chance
+        cunhu_shilyo_haijun_jiandui_shengcheng = yes
+    }
+    random = {
+        chance = value:fe_starting_third_fleet_chance
+        cunhu_shilyo_haijun_jiandui_shengcheng = yes
+    }
+    if = {
+        limit = {
+            host_has_dlc = "Apocalypse"
+        }
+        random = {
+            chance = value:fe_starting_first_colossus_chance
+            create_fleet = {
+                effect = {
+                    set_owner = prev.owner
+                    create_fallen_empire_colossus = yes
+                    set_location = {
+                        target = prev
+                        distance = 30
+                        angle = random
+                    }
+                }
+            }
+        }
+        random = {
+            chance = value:fe_starting_second_colossus_chance
+            create_fleet = {
+                effect = {
+                    set_owner = prev.owner
+                    create_fallen_empire_colossus = yes
+                    set_location = {
+                        target = prev
+                        distance = 45
+                        angle = random
+                    }
+                }
+            }
+        }
+    }
+    create_fleet = {
+        effect = {
+            set_owner = prev.owner
+            create_fallen_empire_construction_ship = yes
+            set_location = {
+                target = prev
+                distance = 60
+                angle = random
+            }
+        }
+    }
+    create_fleet = {
+        effect = {
+            set_owner = prev.owner
+            create_fallen_empire_construction_ship = yes
+            set_location = {
+                target = prev
+                distance = 80
+                angle = random
+            }
+        }
+    }
+    create_fleet = {
+        effect = {
+            set_owner = prev.owner
+            create_fallen_empire_construction_ship = yes
+            set_location = {
+                target = prev
+                distance = 100
+                angle = random
+            }
+        }
+    }
+}
+cunhu_shilyo_haijun_jiandui_shengcheng = {
+    save_event_target_as = fe_starting_navy_anchor
+    owner = {
+        create_leader = {
+            class = commander
+            species = owner_main_species
+            name = random
+            leader_age_min = 25
+            leader_age_max = 45
+        }
+        last_created_leader = {
+            add_trait = {
+                trait = subclass_commander_admiral
+            }
+            add_skill = 9
+        }
+        create_random_fleet = {
+            size = 900
+            ship_designs = {
+                { design = NAME_yongheng_beiln_taitan_sheji weight = 0.1 max = 1 }
+                { design = NAME_yongheng_shemi_zhanxun_sheji weight = 1 }
+                { design = NAME_yongheng_miyv_huhang_sheji weight = 4 }
+            }
+            effect = {
+                random_list = {
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 30 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 45 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 60 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 75 angle = random } }
+                }
+            }
+        }
+    }
+    last_created_fleet = {
+        assign_leader = last_created_leader
+    }
+}
+#玩家海军
+cunhu_wanjia_haijun_jiandui = {
+    save_event_target_as = fe_starting_navy_anchor
+    owner = {
+        create_leader = {
+            class = commander
+            species = owner_main_species
+            name = random
+            leader_age_min = 25
+            leader_age_max = 45
+        }
+        last_created_leader = {
+            add_trait = { trait = leader_yongheng_zhihui_zhushou }
+            add_trait = { trait = subclass_commander_admiral }
+            add_skill = 9
+        }
+        create_random_fleet = {
+            size = 500
+            ship_designs = {
+                { design = NAME_yongheng_beiln_taitan_wanjia_sheji weight = 0.1 max = 1 }
+                { design = NAME_yongheng_shemi_zhanxun_wanjia_sheji weight = 1 }
+                { design = NAME_yongheng_miyv_huhang_wanjia_sheji weight = 4 }
+            }
+            effect = {
+                random_list = {
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 30 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 45 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 60 angle = random } }
+                    25 = { set_location = { target = event_target:fe_starting_navy_anchor distance = 75 angle = random } }
+                }
+            }
+        }
+        last_created_fleet = {
+            random_list = {
+                1 = { set_name = "NAME_yongneg_zhanzheng_jiandui_1" }
+                1 = { set_name = "NAME_yongneg_zhanzheng_jiandui_2" }
+                1 = { set_name = "NAME_yongneg_zhanzheng_jiandui_3" }
+                1 = { set_name = "NAME_yongneg_zhanzheng_jiandui_4" }
+                1 = { set_name = "NAME_yongneg_zhanzheng_jiandui_5" }
+            }
+        }
+    }
+    last_created_fleet = {
+        assign_leader = last_created_leader
+    }
+}
+#存护觉醒海军
+cunhu_juexing_haijun_jiandui = {
+    owner = {
+        create_leader = {
+            class = commander
+            species = owner_main_species
+            name = random
+            leader_age_min = 25
+            leader_age_max = 45
+        }
+        last_created_leader = {
+            add_trait = {
+                trait = subclass_commander_admiral
+            }
+            add_skill = 9
+        }
+        create_random_fleet = {
+            size = 900
+            ship_designs = {
+                { design = NAME_yongheng_beiln_taitan_sheji weight = 0.1 max = 1 }
+                { design = NAME_yongheng_shemi_zhanxun_sheji weight = 1 }
+                { design = NAME_yongheng_miyv_huhang_sheji weight = 4 }
+            }
+            effect = {
+                random_list = {
+                    25 = { set_location = { target = event_target:yongheng_cunhu_shiluo_muxing_qibiao distance = 30 angle = random } }
+                    25 = { set_location = { target = event_target:yongheng_cunhu_shiluo_muxing_qibiao distance = 45 angle = random } }
+                    25 = { set_location = { target = event_target:yongheng_cunhu_shiluo_muxing_qibiao distance = 60 angle = random } }
+                    25 = { set_location = { target = event_target:yongheng_cunhu_shiluo_muxing_qibiao distance = 75 angle = random } }
+                }
+            }
+        }
+    }
+    last_created_fleet = {
+        assign_leader = last_created_leader
+    }
+}

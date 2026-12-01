@@ -1,0 +1,1595 @@
+#系外星系
+#一环
+#右下
+dangong = {
+    name = dangong
+    class = sc_neutron_star
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        spawn_megastructure = {
+            type = quantum_catapult_ruined_slingshot
+            planet = event_target:dangong_jvgou_0
+        }
+        spawn_megastructure = {
+            type = spy_orb_ruined
+            planet = event_target:dangong_jvgou_1
+        }
+        spawn_megastructure = {
+            type = strategic_coordination_center_ruined
+            planet = event_target:dangong_jvgou_2
+        }
+        spawn_megastructure = {
+            type = interstellar_assembly_ruined
+            planet = event_target:dangong_jvgou_3
+        }
+        save_global_event_target_as = liangzi_danggong_fushu_xingxi
+    }
+
+    planet = {
+        name = DG_0
+        class = pc_neutron_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = dangong_jvgou_0
+        }
+    }
+
+    planet = {
+        name = DG_1
+        class = pc_gas_giant
+        orbit_distance = 100
+        orbit_angle = 300
+        size = 30
+        has_ring = no
+        init_effect = {
+            set_planet_flag = dangong_yangwang_sunhuai
+            save_global_event_target_as = dangong_jvgou_1
+        }
+    }
+    planet = {
+        name = DG_2
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = -60
+        size = 30
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = dangong_jvgou_2
+        }
+    }
+    planet = {
+        name = DG_3
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = 120
+        size = 30
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = dangong_jvgou_3
+        }
+    }
+}
+#右中
+zhaochuanchuang = {
+    name = zhaochuanchuang
+    class = sc_black_hole
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        spawn_megastructure = {
+            type = matter_decompressor_ruined
+            planet = event_target:zaochuan_jvgou_0
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_1
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_2
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_3
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_4
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_5
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_6
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_7
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_8
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_9
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_10
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_11
+        }
+        spawn_megastructure = {
+            type = mega_shipyard_ruined
+            planet = event_target:zaochuan_jvgou_12
+        }
+    }
+
+    planet = {
+        name = ZJ00
+        class = pc_black_hole
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 50
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_0
+        }
+    }
+
+    planet = {
+        name = ZJ01
+        class = pc_g_star
+        orbit_distance = 160
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_1
+        }
+    }
+    planet = {
+        name = ZJ02
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_2
+        }
+    }
+    planet = {
+        name = ZJ03
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_3
+        }
+    }
+    planet = {
+        name = ZJ04
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_4
+        }
+    }
+    planet = {
+        name = ZJ05
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_5
+        }
+    }
+    planet = {
+        name = ZJ06
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_6
+        }
+    }
+    planet = {
+        name = ZJ07
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_7
+        }
+    }
+    planet = {
+        name = ZJ08
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_8
+        }
+    }
+    planet = {
+        name = ZJ09
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_9
+        }
+    }
+    planet = {
+        name = ZJ10
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_10
+        }
+    }
+    planet = {
+        name = ZJ11
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_11
+        }
+    }
+    planet = {
+        name = ZJ12
+        class = pc_g_star
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 25
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = zaochuan_jvgou_12
+        }
+    }
+    asteroid_belt = {
+        type = icy_asteroid_belt
+        radius = 240
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 80
+        orbit_angle = 30
+        size = 4
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 80
+        size = 3
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 35
+        size = 4
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 48
+        size = 2
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 76
+        size = 5
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 38
+        size = 4
+        has_ring = no
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 16
+        size = 4
+        has_ring = no
+    }
+    orbit_distance = 300
+}
+#右上
+xhenghe_qiji = {
+    name = xinghe_qiji
+    class = sc_b
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        every_system_planet = {
+            clear_deposits = yes
+        }
+        spawn_megastructure = {
+            type = mega_art_installation_ruined
+            planet = event_target:qiji_1
+        }
+        spawn_megastructure = {
+            type = mega_art_installation_ruined
+            planet = event_target:qiji_2
+        }
+        spawn_megastructure = {
+            type = mega_art_installation_ruined
+            planet = event_target:qiji_3
+        }
+    }
+
+    planet = {
+        name = xinghe_qiji
+        class = pc_b_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 36
+        has_ring = no
+    }
+    #+1
+    planet = {
+        name = QJ_A1
+        class = pc_gas_giant
+        orbit_distance = 60
+        orbit_angle = 30
+        size = 45
+        has_ring = no
+        moon = {
+            name = QJ_A2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 30
+            has_ring = no
+            moon = {
+                name = QJ_A3
+                class = pc_barren
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 30
+                has_ring = no
+                moon = {
+                    name = QJ_A4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 30
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_A5
+                        class = pc_barren_cold
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 30
+                        has_ring = no
+                        moon = {
+                            name = QJ_A6
+                            class = pc_ice_asteroid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 30
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+    #+2
+    planet = {
+        name = QJ_B1
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = 120
+        size = 45
+        has_ring = no
+        moon = {
+            name = QJ_B2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 150
+            has_ring = no
+            moon = {
+                name = QJ_B3
+                class = pc_barren
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 150
+                has_ring = no
+                moon = {
+                    name = QJ_B4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 150
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_B5
+                        class = pc_barren_cold
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 150
+                        has_ring = no
+                        moon = {
+                            name = QJ_B6
+                            class = pc_ice_asteroid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 150
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+    #+3
+    planet = {
+        name = QJ_C1
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = 120
+        size = 45
+        has_ring = no
+        moon = {
+            name = QJ_C2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 270
+            has_ring = no
+            moon = {
+                name = QJ_C3
+                class = pc_barren
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 270
+                has_ring = no
+                moon = {
+                    name = QJ_C4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 270
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_C5
+                        class = pc_barren_cold
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 270
+                        has_ring = no
+                        moon = {
+                            name = QJ_C6
+                            class = pc_ice_asteroid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 270
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+    #-1
+    planet = {
+        name = QJ_D1
+        class = pc_gas_giant
+        orbit_distance = 180
+        orbit_angle = 60
+        size = 45
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = qiji_1
+        }
+        moon = {
+            name = QJ_D2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 150
+            has_ring = no
+            moon = {
+                name = QJ_D3
+                class = pc_barren_cold
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 150
+                has_ring = no
+                moon = {
+                    name = QJ_D4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 150
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_D5
+                        class = pc_barren
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 150
+                        has_ring = no
+                        moon = {
+                            name = QJ_D6
+                            class = pc_cutholoid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 150
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+    #-2
+    planet = {
+        name = QJ_E1
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = 120
+        size = 45
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = qiji_2
+        }
+        moon = {
+            name = QJ_E2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 270
+            has_ring = no
+            moon = {
+                name = QJ_E3
+                class = pc_barren_cold
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 270
+                has_ring = no
+                moon = {
+                    name = QJ_E4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 270
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_E5
+                        class = pc_barren
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 270
+                        has_ring = no
+                        moon = {
+                            name = QJ_E6
+                            class = pc_cutholoid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 270
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+    #-3
+    planet = {
+        name = QJ_F1
+        class = pc_gas_giant
+        orbit_distance = 0
+        orbit_angle = 120
+        size = 45
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = qiji_3
+        }
+        moon = {
+            name = QJ_F2
+            class = pc_gas_giant
+            size = 40
+            orbit_distance = 30
+            orbit_angle = 30
+            has_ring = no
+            moon = {
+                name = QJ_F3
+                class = pc_barren_cold
+                size = 40
+                orbit_distance = 30
+                orbit_angle = 30
+                has_ring = no
+                moon = {
+                    name = QJ_F4
+                    class = pc_gaia
+                    size = 30
+                    orbit_distance = 30
+                    orbit_angle = 30
+                    has_ring = no
+                    init_effect = {
+                        planet_event = { id = yongheng_debug.7 days = 1 }
+                    }
+                    moon = {
+                        name = QJ_F5
+                        class = pc_barren
+                        size = 20
+                        orbit_distance = 30
+                        orbit_angle = 30
+                        has_ring = no
+                        moon = {
+                            name = QJ_F6
+                            class = pc_cutholoid
+                            size = 3
+                            orbit_distance = 30
+                            orbit_angle = 30
+                            has_ring = no
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+#左上
+caifu_baoku = {
+    name = caifu_baoku
+    class = sc_m
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_1
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_2
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_3
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_4
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_5
+        }
+        spawn_megastructure = {
+            type = orbital_arc_furnace_destroyed
+            planet = event_target:ronglu_6
+        }
+    }
+
+    planet = {
+        class = pc_m_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+    }
+    #电弧熔炉
+    planet = {
+        name = RL_A1
+        class = pc_molten
+        orbit_distance = 80
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_1
+        }
+    }
+    planet = {
+        name = RL_A2
+        class = pc_molten
+        orbit_distance = 0
+        orbit_angle = 60
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_2
+        }
+    }
+    planet = {
+        name = RL_A3
+        class = pc_molten
+        orbit_distance = 0
+        orbit_angle = 60
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_3
+        }
+    }
+    planet = {
+        name = RL_A4
+        class = pc_molten
+        orbit_distance = 0
+        orbit_angle = 60
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_4
+        }
+    }
+    planet = {
+        name = RL_A5
+        class = pc_molten
+        orbit_distance = 0
+        orbit_angle = 60
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_5
+        }
+    }
+    planet = {
+        name = RL_A6
+        class = pc_molten
+        orbit_distance = 0
+        orbit_angle = 60
+        size = 25
+        has_ring = no
+        init_effect = {
+            prevent_anomaly = yes
+            save_global_event_target_as = ronglu_6
+        }
+    }
+    #内环
+    planet = {
+        class = pc_asteroid
+        orbit_distance = -30
+        orbit_angle = 60
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = neihuan_ziyaun
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    #外环A
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 70
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_rare_crystal_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunA
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    #外环B
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 30
+        orbit_angle = 45
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    planet = {
+        class = pc_ice_asteroid
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 3
+        has_ring = no
+        init_effect = {
+            set_planet_flag = waihuan_ziyaunB
+            planet_event = { id = yongheng_debug.8 days = 1 }
+        }
+    }
+    asteroid_belt = {
+        type = rocky_asteroid_belt
+        radius = 50
+    }
+    asteroid_belt = {
+        type = crystal_asteroid_belt
+        radius = 120
+    }
+    asteroid_belt = {
+        type = icy_asteroid_belt
+        radius = 150
+    }
+}
+#左中
+yinghe_zhizhang = {
+    name = yinghe_zhizhang
+    class = sc_black_hole
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        spawn_megastructure = {
+            type = yuanheng_xinggui_4
+            planet = event_target:shangheng_0
+        }
+        spawn_megastructure = {
+            type = think_tank_ruined
+            planet = event_target:shangheng_1
+        }
+    }
+
+    planet = {
+        name = yinghe_zhizhang
+        class = pc_black_hole
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 50
+        has_ring = no
+        init_effect = {
+            set_planet_flag = shangheng_hexing
+            planet_event = { id = yongheng_debug.8 days = 1 }
+            save_global_event_target_as = shangheng_0
+        }
+        #残骸带
+        init_effect = {
+            #大残骸
+            while = {
+                count = 30
+                create_ambient_object = {
+                    type = "large_debris_object"
+                    entity_offset_height = { min = -0 max = -25 }
+                    location = this
+                }
+                last_created_ambient_object = {
+                    set_location = {
+                        target = prev
+                        distance = 90
+                        angle = random
+                    }
+                }
+            }
+            #中残骸1
+            while = {
+                count = 50
+                create_ambient_object = {
+                    type = "medium_debris_01_object"
+                    entity_offset_height = { min = -0 max = -25 }
+                    location = this
+                }
+                last_created_ambient_object = {
+                    set_location = {
+                        target = prev
+                        distance = 90
+                        angle = random
+                    }
+                }
+            }
+            #中残骸2
+            while = {
+                count = 50
+                create_ambient_object = {
+                    type = "medium_debris_02_object"
+                    entity_offset_height = { min = -0 max = -25 }
+                    location = this
+                }
+                last_created_ambient_object = {
+                    set_location = {
+                        target = prev
+                        distance = 90
+                        angle = random
+                    }
+                }
+            }
+            #小残骸
+            while = {
+                # 计数循环开始
+                count = 100
+                create_ambient_object = {
+                    type = "small_debris_object"
+                    entity_offset_height = { min = -0 max = -25 }
+                    location = this
+                }
+                last_created_ambient_object = {
+                    set_location = {
+                        target = prev
+                        distance = 90
+                        angle = random
+                    }
+                }
+            }
+        }
+    }
+    #碎环
+    planet = {
+        name = SH_01
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 45
+        orbit_angle = 0
+        size = 50
+        has_ring = no
+        init_effect = {
+            save_global_event_target_as = shangheng_1
+        }
+    }
+    planet = {
+        name = SH_02
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+
+        name = SH_03
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_04
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_05
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_06
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_07
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_08
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_09
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_10
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_11
+        class = pc_ringworld_tech_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    planet = {
+        name = SH_12
+        class = pc_ringworld_seam_damaged
+        orbit_distance = 0
+        orbit_angle = 30
+        size = 50
+        has_ring = no
+    }
+    #距离标记
+    change_orbit = 90
+    init_effect = {
+        every_system_planet = {
+            clear_deposits = yes
+        }
+        while = {
+            count = 30
+            create_ambient_object = {
+                type = "large_debris_object"
+                location = solar_system
+            }
+        }
+        while = {
+            count = 50
+            create_ambient_object = {
+                type = "medium_debris_01_object"
+                location = solar_system
+            }
+        }
+        while = {
+            count = 50
+            create_ambient_object = {
+                type = "medium_debris_02_object"
+                location = solar_system
+            }
+        }
+        while = {
+            count = 100
+            create_ambient_object = {
+                type = "small_debris_object"
+                location = solar_system
+            }
+        }
+    }
+}
+#左下
+guangming_dengta = {
+    name = guangming_dengta
+    class = sc_b
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        every_system_planet = {
+            clear_deposits = yes
+        }
+        spawn_megastructure = {
+            type = dyson_swarm_1
+            planet = event_target:guangming_pcb_yun
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm1
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm2
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm3
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm4
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm5
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm6
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm7
+        }
+        spawn_megastructure = {
+            type = dyson_sphere_ruined
+            planet = event_target:guangming_gm8
+        }
+    }
+
+    planet = {
+        name = guangming_dengta
+        class = pc_b_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 30
+        has_ring = no
+        init_effect = {
+            set_planet_flag = guangming_pcb
+            planet_event = { id = yongheng_debug.8 days = 1 }
+            save_global_event_target_as = guangming_pcb_yun
+        }
+    }
+    #外围恒星
+    planet = {
+        name = GM_1
+        class = pc_t_star
+        orbit_distance = 160
+        orbit_angle = 23
+        init_effect = {
+            save_global_event_target_as = guangming_gm1
+        }
+    }
+    planet = {
+        name = GM_2
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 44
+        init_effect = {
+            save_global_event_target_as = guangming_gm2
+        }
+    }
+    planet = {
+        name = GM_3
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 46
+        init_effect = {
+            save_global_event_target_as = guangming_gm3
+        }
+    }
+    planet = {
+        name = GM_4
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 44
+        init_effect = {
+            save_global_event_target_as = guangming_gm4
+        }
+    }
+    planet = {
+        name = GM_5
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 46
+        init_effect = {
+            save_global_event_target_as = guangming_gm5
+        }
+    }
+    planet = {
+        name = GM_6
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 44
+        init_effect = {
+            save_global_event_target_as = guangming_gm6
+        }
+    }
+    planet = {
+        name = GM_7
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 46
+        init_effect = {
+            save_global_event_target_as = guangming_gm7
+        }
+    }
+    planet = {
+        name = GM_8
+        class = pc_t_star
+        orbit_distance = 0
+        orbit_angle = 44
+        init_effect = {
+            save_global_event_target_as = guangming_gm8
+        }
+    }
+}

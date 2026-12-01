@@ -1,0 +1,861 @@
+namespace = yongheng_debug
+#超级恒星系母星DEBUG
+planet_event = {
+    id = yongheng_debug.1
+    is_triggered_only = yes
+    fire_only_once = yes
+    picture = GFX_sheshiyanshou
+    title = "yongheng_debug.1t"
+    desc = "yongheng_debug.1d"
+    immediate = {
+        #电力区划上限
+        while = { count = 10 add_deposit = d_rushing_waterfalls }
+        while = { count = 10 add_deposit = d_geothermal_vent }
+        #矿物区划上限
+        while = { count = 10 add_deposit = d_rich_mountain }
+        while = { count = 10 add_deposit = d_submerged_ore_veins }
+        #食物区划上限
+        while = { count = 10 add_deposit = d_bountiful_plains }
+        while = { count = 10 add_deposit = d_teeming_reef }
+    }
+    option = {
+        name = "yongheng_debug.1.a"
+        # 添加区划
+        while = { count = 2 add_district = district_city }
+        while = { count = 5 add_district = district_generator }
+        while = { count = 5 add_district = district_mining }
+        while = { count = 5 add_district = district_farming }
+        #给予启动资金
+        owner = {
+            add_resource = {
+                energy = 2000
+                minerals = 1500
+                food = 1000
+                consumer_goods = 800
+                alloys = 500
+            }
+        }
+    }
+}
+#火山球DEBUG
+planet_event = {
+    id = yongheng_debug.2
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        # 1 清空原有矿藏
+        clear_deposits = yes
+        # 2 堆叠修正（区划上限、宜居）
+        add_modifier = {
+            modifier = subterranean_expansion
+            multiplier = 18
+            days = -1
+        }
+        add_modifier = {
+            modifier = red_giant_protect_mod
+            multiplier = 3
+            days = -1
+        }
+        # 3 添加行星特征矿藏
+        while = { count = 5 add_deposit = d_crystal_forest }
+        while = { count = 10 add_deposit = d_volcanic_fumarole }
+        while = { count = 10 add_deposit = d_volcanic_stifling_atmosphere }
+    }
+}
+#开局事件调用
+    country_event = {
+    id = yongheng_debug.3
+    hide_window = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = {
+        has_origin = origin_yinianyongheng
+    }
+    immediate = {
+        #事件调度
+        if = {
+            limit = {
+                NOT = {  solar_system = { has_global_flag = xiwuai_xingxi_qidong } }
+            }
+            country_event = { id = anquanqv.1 days = 1 }
+        }else = {
+            country_event = { id = anquanqv.11 days = 1 }
+            country_event = { id = yongheng_debug.10 days = 0 }
+            country_event = { id = shijianl_zhichi.1 days = 30 }
+            country_event = { id = yongheng_debug.14 }
+            every_country = {
+                #建立通讯
+                event_target:yongheng_xingxi_cunhu_zhe_qibiao = {
+                    add_opinion_modifier = {
+                        who = from
+                        modifier =  opinion_shixi_moshengren
+                    }
+                }
+                add_opinion_modifier = {
+                    who = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+                    modifier =  opinion_shixi_moshengren
+                }
+                establish_communications_no_message = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+                country_event = { id = yongheng_debug.15 }
+            }
+        }
+        country_event = { id = yongheng_debug.5 days = 0 }
+        #失落帝国修正
+        every_country = {
+            limit = {
+                OR = {
+                    is_country_type = fallen_empire
+                    is_country_type = awakened_fallen_empire
+                }
+                has_country_flag = yongheng_xingxi_cunhu_zhe
+            }
+            add_modifier = {
+                modifier = cunhu_zhiling
+                days = -1
+            }
+        }
+    }
+}
+#安全区调整事件
+planet_event = {
+    id = yongheng_debug.4
+    hide_window = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+    immediate = {
+        #电力区划上限
+        while = { count = 10 add_deposit = d_rushing_waterfalls }
+        while = { count = 10 add_deposit = d_geothermal_vent }
+        #矿物区划上限
+        while = { count = 10 add_deposit = d_rich_mountain }
+        while = { count = 10 add_deposit = d_submerged_ore_veins }
+        #食物区划上限
+        while = { count = 10 add_deposit = d_bountiful_plains }
+        while = { count = 10 add_deposit = d_teeming_reef }
+        remove_planet_flag = anquanqv
+    }
+}
+#起源初始人口事件
+country_event = {
+    id = yongheng_debug.5
+    hide_window = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+    immediate = {
+        if = {
+            limit = {
+                has_origin = origin_yinianyongheng
+            }
+            owner_species = {
+                save_event_target_as = this_wuzui_shifang
+            }
+            random_galaxy_planet = {
+                limit = {
+                    has_planet_flag = yongheng_homeworld
+                }
+                create_pop_group = {
+                    species = event_target:this_wuzui_shifang
+                    size = 2000
+                }
+            }
+        }
+    }
+}
+#折跃星系优化
+planet_event = {
+    id = yongheng_debug.6
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        add_modifier = {
+            modifier = infernal_library
+            multiplier = 10
+            days = -1
+        }
+        #电力区划上限
+        while = { count = 10 add_deposit = d_rushing_waterfalls }
+        while = { count = 10 add_deposit = d_geothermal_vent }
+        #矿物区划上限
+        while = { count = 10 add_deposit = d_rich_mountain }
+        while = { count = 10 add_deposit = d_submerged_ore_veins }
+        #食物区划上限
+        while = { count = 10 add_deposit = d_bountiful_plains }
+        while = { count = 10 add_deposit = d_teeming_reef }
+    }
+}
+#星河奇迹宜居
+planet_event = {
+    id = yongheng_debug.7
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        add_modifier = {
+            modifier = infernal_library
+            multiplier = 6
+            days = -1
+        }
+        #电力区划上限
+        while = { count = 10 add_deposit = d_rushing_waterfalls }
+        while = { count = 10 add_deposit = d_geothermal_vent }
+        #矿物区划上限
+        while = { count = 10 add_deposit = d_rich_mountain }
+        while = { count = 10 add_deposit = d_submerged_ore_veins }
+        #食物区划上限
+        while = { count = 10 add_deposit = d_bountiful_plains }
+        while = { count = 10 add_deposit = d_teeming_reef }
+    }
+}
+#财富宝库矿藏
+planet_event = {
+    id = yongheng_debug.8
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = {
+                OR = {
+                    has_planet_flag = neihuan_ziyaun
+                    has_planet_flag = waihuan_ziyaunA
+                    has_planet_flag = waihuan_ziyaunB
+                }
+            }
+            while = { count = 20 add_deposit = d_minerals_10 }
+            while = { count = 8 add_deposit = d_alloys_25 }
+        }
+        if = {
+            limit = {
+                has_planet_flag = neihuan_ziyaun
+            }
+            while = { count = 20 add_deposit = d_volatile_motes_5 }
+            while = { count = 20 add_deposit = d_rare_crystals_5 }
+            while = { count = 20 add_deposit = d_exotic_gases_5 }
+        }
+        if = {
+            limit = {
+                has_planet_flag = waihuan_ziyaunA
+            }
+            while = { count = 10 add_deposit = d_living_metal_deposit }
+        }
+        if = {
+            limit = {
+                has_planet_flag = waihuan_ziyaunB
+            }
+            while = { count = 2 add_deposit = d_nanite_harvester_deposit_large }
+        }
+        if = {
+            limit = {
+                has_planet_flag = shangheng_hexing
+            }
+            clear_deposits = yes
+            while = { count = 40 add_deposit = d_zro_deposit_5 }
+            while = { count = 200 add_deposit = d_dark_matter_deposit_10 }
+            while = { count = 50 add_deposit = d_artifacts_research_2 }
+            while = { count = 250 add_deposit = d_astral_threads_deposit_2 }
+            while = { count = 40 add_deposit = d_physics_25 }
+            while = { count = 40 add_deposit = d_engineering_25 }
+            while = { count = 40 add_deposit = d_society_25 }
+        }
+        if = {
+            limit = {
+                has_planet_flag = guangming_pcb
+            }
+            while = { count = 100 add_deposit = d_energy_10 }
+            while = { count = 4 add_deposit = d_alloys_25 }
+        }
+    }
+}
+#系外星系母星DEBUG
+planet_event = {
+    id = yongheng_debug.9
+    is_triggered_only = yes
+    fire_only_once = yes
+    picture = GFX_sheshiyanshou
+    title = "yongheng_debug.9t"
+    desc = "yongheng_debug.9d"
+    immediate = {
+        cunhu_wanjia_haijun_jiandui = yes
+        #电力区划上限
+        while = { count = 10 add_deposit = d_rushing_waterfalls }
+        while = { count = 10 add_deposit = d_geothermal_vent }
+        #矿物区划上限
+        while = { count = 10 add_deposit = d_rich_mountain }
+        while = { count = 10 add_deposit = d_submerged_ore_veins }
+        #食物区划上限
+        while = { count = 10 add_deposit = d_bountiful_plains }
+        while = { count = 10 add_deposit = d_teeming_reef }
+    }
+    option = {
+        name = "yongheng_debug.9.a"
+        # 添加区划
+        while = { count = 2 add_district = district_city }
+        while = { count = 8 add_district = district_generator }
+        while = { count = 8 add_district = district_mining }
+        while = { count = 5 add_district = district_farming }
+        yongheng_xiwaixingxi_debug_a = yes
+    }
+}
+#资源
+country_event = {
+    id = yongheng_debug.10
+    hide_window = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = {
+        AND = {
+            has_origin = origin_yinianyongheng
+            solar_system = {
+                has_global_flag = xiwuai_xingxi_qidong
+            }
+        }
+    }
+    immediate = {
+        #剩余资源
+        owner = {
+            add_resource = {
+                energy = 12000
+                minerals = 12000
+                food = 12000
+                consumer_goods = 12000
+                alloys = 12000
+            }
+        }
+    }
+}
+#特效
+system_event = {
+    id = yongheng_debug.11
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        star = {
+            create_ambient_object = {
+                type = "guang_yun_huan_wuti"
+                location = this
+            }
+            last_created_ambient_object = {
+                set_ambient_object_flag = gwgs_tkxt_texiao
+                set_location = {
+                    target = prev
+                    distance = 0
+                    angle = random
+                }
+            }
+        }
+    }
+}
+#机械失落debug
+planet_event = {
+    id = yongheng_debug.12
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        add_modifier = {
+            modifier = infernal_library
+            multiplier = 16
+            days = -1
+        }
+        while = { count = 46 add_district = district_nexus_1 }
+        while = { count = 44 add_district = district_nexus_2 }
+    }
+}
+country_event = {
+    id = yongheng_debug.13
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        every_country = {
+            limit = {
+                is_ai = yes
+                has_federation = yes
+                federation = {
+                    has_federation_type = lianhe_xieding
+                }
+                NOT = { has_country_flag = buyaun_canyv_xinghai_shiwu_flag }
+            }
+            set_country_flag = buyaun_canyv_xinghai_shiwu_flag
+            add_modifier = {
+                modifier = buyaun_canyv_xinghai_shiwu
+                days = -1
+            }
+        }
+        every_country = {
+            limit = {
+                has_country_flag = buyaun_canyv_xinghai_shiwu_flag
+                OR = {
+                    NOT = { has_federation = yes }
+                    federation = { NOT = { has_federation_type = lianhe_xieding } }
+                }
+            }
+            remove_country_flag = buyaun_canyv_xinghai_shiwu_flag
+            remove_modifier = buyaun_canyv_xinghai_shiwu
+        }
+    }
+}
+country_event = {
+    id = yongheng_debug.14
+    hide_window = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+    immediate = {
+        set_country_flag = yongheng_mhqx_lhxd_jicheng_flag
+        create_country = {
+            name = "mhqx_lhxd_jicheng"
+            type = mhqx_lhxd_jicheng
+            flag = {
+                icon = {
+                    category = "domination"
+                    file = "domination_8.dds"
+                }
+                background = {
+                    category = "backgrounds"
+                    file = "flag_BG_34.dds"
+                }
+                colors = { "bright_yellow" "red" "null" "null" }
+            }
+        }
+        last_created_country = {
+            set_variable = { which = sensor_range value = 0 }
+            establish_communications_no_message = root
+            save_global_event_target_as = yongheng_mhqx_lhxy_jicheng_qibiao
+        }
+        mhqx_lhxd_libang_chuangjian = yes
+    }
+}
+country_event = {
+    id = yongheng_debug.15
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_debug.15.t"
+    desc = "yongheng_debug.15.d"
+    picture_event_data = {
+        portrait = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+        planet_background = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+        graphical_culture = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+        city_level = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+        room = event_target:yongheng_xingxi_cunhu_zhe_qibiao.ruler
+    }
+    option = {
+        name = "yongheng_debug.15a"
+        custom_tooltip = yongheng_debug.15a1
+    }
+    option = {
+        name = "yongheng_debug.15b"
+        custom_tooltip = yongheng_debug.15a1
+    }
+    option = {
+        name = "yongheng_debug.15c"
+        custom_tooltip = yongheng_debug.15a1
+    }
+}
+#==================================================分割线==================================================#
+#什么合成女王，我不认识！（合成女王天灾适配——改原版事件）
+country_event = {
+    id = yongheng_debug.100
+    title = "yongheng_debug.100.n"
+    desc = "yongheng_debug.100.d"
+    picture = GFX_evt_debris
+    show_sound = event_celebration
+
+    is_triggered_only = yes
+
+    immediate = {
+        from = {
+            random_situation = {
+                limit = {
+                    is_situation_type = situation_synth_queen_doomclock
+                }
+                destroy_situation = this
+            }
+        }
+    }
+
+    option = {
+        name = crisis.23015.a
+        custom_tooltip = crisis.23015.a.tt
+        add_relic = r_cetanas_heart
+        hidden_effect = {
+            every_galaxy_planet = {
+                limit = {
+                    has_planet_flag = synth_queen_bastille
+                }
+                change_pc = pc_shattered
+                clear_deposits = yes
+                clear_planet_modifiers = yes
+            }
+            random_country = {
+                limit = {
+                    is_country_type = awakened_synth_queen
+                }
+                every_owned_fleet = {
+                    delete_fleet = this
+                }
+                every_owned_leader = {
+                    kill_leader = {
+                        show_notification = no
+                    }
+                }
+            }
+            stop_crisis_sound = yes
+            end_crisis = yes
+            remove_global_flag = galactic_crisis_recently_fired
+            if = {
+                limit = {
+                    has_global_flag = galactic_crisis_early_defeat_tracker_1
+                }
+                remove_global_flag = galactic_crisis_early_defeat_tracker_1
+                multiply_crisis_strength = 1.5
+            }
+            else_if = {
+                limit = {
+                    has_global_flag = galactic_crisis_early_defeat_tracker_2
+                }
+                remove_global_flag = galactic_crisis_early_defeat_tracker_2
+                multiply_crisis_strength = 1.25
+            }
+            from = { set_country_flag = with_great_power_achievement }
+            remove_global_flag = synth_queen_ongoing
+            set_global_flag = synth_queen_defeated
+            every_country = {
+                limit = {
+                    has_event_chain = defender_of_the_galaxy_ending_chain
+                }
+                add_event_chain_counter = {
+                    event_chain = "defender_of_the_galaxy_ending_chain"
+                    counter = "crisis_defeated"
+                    amount = 1
+                }
+            }
+            every_country = {
+                limit = {
+                    is_country_type = default
+                }
+                country_event = { id = crisis.23005 }
+            }
+        }
+    }
+}
+#肃正协议适配（依旧改原版）
+#普通肃正球
+country_event = {
+    id = yongheng_debug.101
+    title = "crisis.2037.name"
+
+    desc = {
+        text = "yongheng_debug.101.da"
+        trigger = {
+            NOR = {
+                has_global_flag = first_machine_world_destroyed
+            }
+        }
+    }
+    desc = {
+        text = "yongheng_debug.101.db"
+        trigger = {
+            has_global_flag = first_machine_world_destroyed
+        }
+    }
+    picture = GFX_evt_exploding_planet
+    show_sound = event_super_explosion
+    location = from
+    is_triggered_only = yes
+
+    trigger = {
+        #不理解但尊重
+        from.solar_system = { NOT = { has_star_flag = star_cracked } }
+    }
+
+    option = {
+        name = crisis.2037.a
+        if = {
+            limit = {
+                has_tech_option = tech_mine_living_metal
+                NOT = { has_global_flag = first_machine_world_destroyed }
+            }
+            add_tech_progress = {
+                tech = tech_mine_living_metal
+                progress = 0.25
+            }
+        }
+        else_if = {
+            limit = { NOT = { has_global_flag = first_machine_world_destroyed } }
+            add_research_option = tech_mine_living_metal
+        }
+    }
+}
+#肃正主球
+carrier_event = {
+    id = yongheng_debug.102
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = ai_invasion_defeated
+        event_target:final_machine_world_destroyer = { set_country_flag = does_not_compute }
+        event_target:final_machine_world_destroyer = { set_country_flag = with_great_power_achievement }
+        event_target:final_machine_world_destroyer = { save_event_target_as = final_machine_world_player_destroyer }
+        if = {
+            limit = {
+                exists = event_target:final_machine_world_player_destroyer
+            }
+            if = {
+                limit = {
+                    event_target:final_machine_world_destroyer = {
+                        check_variable = {
+                            which = GWGX_TKXT_HUOKONG
+                            value = 1
+                        }
+                    }
+                }
+                event_target:final_machine_world_player_destroyer = {
+                    country_event = { id = crisis.2481 days = 10 random = 10 }
+                }
+            }
+            else_if = {
+                limit = {
+                    event_target:final_machine_world_destroyer = {
+                        check_variable = {
+                            which = GWGX_TKXT_HUOKONG
+                            value = 4
+                        }
+                    }
+                }
+                event_target:final_machine_world_player_destroyer = {
+                    country_event = { id = crisis.2480 days = 10 random = 10 }
+                }
+            }
+            else_if = {
+                limit = {
+                    event_target:final_machine_world_destroyer = {
+                        check_variable = {
+                            which = GWGX_TKXT_HUOKONG
+                            value = 5
+                        }
+                    }
+                }
+                event_target:final_machine_world_player_destroyer = {
+                    country_event = { id = yongheng_debug.104 }
+                }
+            }
+        }
+        remove_global_flag = synth_terror
+        remove_global_flag = ai_ghost_signal
+        remove_global_flag = ai_invasion_ongoing
+        solar_system = {
+            random_system_ambient_object = {
+                limit = { has_ambient_object_flag = contingency_system_effect_2 }
+                destroy_ambient_object = this
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_1 }
+            remove_notification_modifier = ghost_signal_1
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_1" }
+                remove_modifier = "pop_ghost_signal_1"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_1"
+            }
+        }
+        every_country = {
+            limit = { has_event_chain = "ai_crisis_chain" }
+            end_event_chain = "ai_crisis_chain"
+        }
+        every_country = {
+            limit = { has_special_project = SYNTH_INFILTRATION_PROJECT }
+            abort_special_project = { type = SYNTH_INFILTRATION_PROJECT }
+        }
+        every_country = {
+            limit = { has_modifier = unity_reduction_crisis_2204 }
+            remove_modifier = unity_reduction_crisis_2204
+        }
+        random_country = { observer_event = { id = observer.51 } }
+        every_country = {
+            limit = {
+                OR = {
+                    is_country_type = default
+                    is_country_type = fallen_empire
+                    is_country_type = awakened_fallen_empire
+                }
+            }
+            country_event = { id = yongheng_debug.103 }
+            every_owned_planet = {
+                limit = { has_modifier = synth_planet_paranoia }
+                remove_modifier = synth_planet_paranoia
+            }
+        }
+        every_country = {
+            limit = {
+                is_fallen_empire_machine = yes
+            }
+            country_event = { id = fallen_machine_empire.3 days = 1 }
+        }
+        random_country = {
+            limit = { is_country_type = ai_empire }
+            destroy_country = yes # Destroy the Contingency
+            # should end their purges too
+        }
+        remove_global_flag = galactic_crisis_recently_fired
+        if = {
+            limit = {
+                has_global_flag = galactic_crisis_early_defeat_tracker_1
+            }
+            remove_global_flag = galactic_crisis_early_defeat_tracker_1
+            multiply_crisis_strength = 1.5
+        }
+        else_if = {
+            limit = {
+                has_global_flag = galactic_crisis_early_defeat_tracker_2
+            }
+            remove_global_flag = galactic_crisis_early_defeat_tracker_2
+            multiply_crisis_strength = 1.25
+        }
+        end_crisis = yes
+        if = {
+            limit = {
+                any_country = {
+                    has_event_chain = defender_of_the_galaxy_ending_chain
+                }
+            }
+            every_country = {
+                limit = {
+                    has_event_chain = defender_of_the_galaxy_ending_chain
+                }
+                add_event_chain_counter = {
+                    event_chain = "defender_of_the_galaxy_ending_chain"
+                    counter = "crisis_defeated"
+                    amount = 1
+                }
+            }
+        }
+
+        event_target:final_machine_world_destroyer = { set_country_flag = final_machine_world_destroyed }
+
+        # Cybrex
+        if = {
+            limit = {
+                has_global_flag = cybrex_resurface
+                NOT = { has_global_flag = cybrex_destroyed }
+            }
+            random_country = {
+                limit = { is_country_type = cybrex_empire }
+
+                # Cybrex recall expeditionary fleets
+                every_country = {
+                    limit = { has_country_flag = cybrex_donation }
+                    country_event = { id = crisis.2474 days = 20 random = 30 }
+                }
+
+                # Cybrex Depart Galaxy
+                country_event = { id = crisis.2406 days = 360 random = 800 }
+
+            }
+        }
+        if = {
+            limit = {
+                event_target:final_machine_world_destroyer = {
+                    check_variable = {
+                        which = GWGX_TKXT_HUOKONG
+                        value = 1
+                    }
+                }
+            }
+            destroy_colony = yes
+            change_pc = pc_broken
+            reset_planet = yes
+        } else_if = {
+            limit = {
+                event_target:final_machine_world_destroyer = {
+                    check_variable = {
+                        which = GWGX_TKXT_HUOKONG
+                        value = 4
+                    }
+                }
+            }
+            destroy_colony = yes
+            change_pc = pc_shattered
+            reset_planet = yes
+        } else_if = {
+            limit = {
+                event_target:final_machine_world_destroyer = {
+                    check_variable = {
+                        which = GWGX_TKXT_HUOKONG
+                        value = 5
+                    }
+                }
+            }
+            destroy_colony = yes
+            change_pc = pc_shattered
+            reset_planet = yes
+            remove_planet = yes
+        }
+    }
+}
+country_event = {
+    id = yongheng_debug.103
+    title = "crisis.2038.name"
+    desc = {
+        text = yongheng_debug.103.da
+        trigger = {
+            event_target:final_machine_world_destroyer = {
+                check_variable = {
+                    which = GWGX_TKXT_HUOKONG
+                    value = 1
+                }
+            }
+        }
+    }
+    desc = {
+        text = yongheng_debug.103.db
+        trigger = {
+            event_target:final_machine_world_destroyer = {
+                check_variable = {
+                    which = GWGX_TKXT_HUOKONG
+                    value = 4
+                }
+            }
+        }
+    }
+    desc = {
+        text = yongheng_debug.103.dc
+        trigger = {
+            event_target:final_machine_world_destroyer = {
+                check_variable = {
+                    which = GWGX_TKXT_HUOKONG
+                    value = 5
+                }
+            }
+        }
+    }
+    picture = GFX_evt_exploding_planet
+    show_sound = event_super_explosion
+    location = from
+
+    is_triggered_only = yes
+
+    option = {
+        name = crisis.2038.a
+    }
+    after = {
+        if = {
+            limit = {
+                has_origin = origin_fear_of_the_dark
+            }
+            country_event = { id = origin.6136 }
+        }
+    }
+}
+country_event = {
+    id = yongheng_debug.104
+    is_triggered_only = yes
+    picture = GFX_evt_black_hole
+    show_sound = event_mystic_reveal
+    title = "yongheng_debug.104.t"
+    desc = "yongheng_debug.104.d"
+    option = {
+        name = "yongheng_debug.104a"
+    }
+}

@@ -1,0 +1,127 @@
+#无畏舰
+dreadnought = {
+    #优先级
+    formation_priority = 4
+    #图形
+    graphical_culture = no
+    #实体
+    entity = "dreadnought_moxing"
+    #最大速度
+    max_speed = 500
+    #加速度
+    acceleration = 0.2
+    #转向
+    rotation_speed = 0.15
+    #碰撞
+    collision_radius = 4
+    #修正
+    modifier = {
+        ship_evasion_add = 10
+        ship_hull_regen_add_perc = 0.1
+        ship_armor_regen_add_perc = 0.1
+    }
+    #血条
+    max_hitpoints = 50000
+    #舰队占用
+    size_multiplier = 100
+    fleet_slot_size = 50
+    #区段挂载
+    section_slots = { "mid" = {locator = "part1"} }
+    #点数？
+    num_target_locators = 0
+    #图片
+    icon = ship_size_military_32
+    #脱战机会
+    combat_disengage_chance = 0.5
+    #行为
+    default_behavior = artillery
+    ship_roles = { artillery }
+    #资源
+    resources = {
+        category = ships
+        upkeep = {
+            energy = 32
+            alloys = 16
+        }
+    }
+    #建造
+    base_buildtime = 1800
+    #名字来源
+    use_shipnames_from = titan
+    #侧槽
+    required_component_set = "power_core"
+    required_component_set = "ftl_components"
+    required_component_set = "thruster_components"
+    required_component_set = "sensor_components"
+    required_component_set = "combat_computers"
+    required_component_set = "ship_aura_components"
+    #类型
+    class = shipclass_military
+    #建造
+    construction_type = starbase_shipyard
+    #能否设计
+    enable_default_design = yes
+    is_designable = yes
+    #空间站
+    is_space_station = no
+    #武器消耗
+    components_add_to_cost = yes
+    #科技
+    prerequisites = { "tech_hull_brane_extend" }
+    #升级最小花费
+    min_upgrade_cost = {
+        alloys = 100
+    }
+    #AI使用
+    ai_ship_data = {
+        min = 0
+        max = 0
+    }
+    #建造条件
+    potential_construction = {
+        OR = {
+            is_scope_type = starbase
+            AND = {
+                is_scope_type = megastructure
+                OR = {
+                    is_megastructure_type = mega_shipyard_3
+                    is_megastructure_type = mega_shipyard_restored
+                }
+            }
+        }
+    }
+    possible_construction = {
+        if = {
+            limit = {
+                is_scope_type = megastructure
+            }
+            OR = {
+                is_megastructure_type = mega_shipyard_3
+                is_megastructure_type = mega_shipyard_restored
+            }
+        }
+        else_if = {
+            limit = {
+                is_arkship_starbase = yes
+            }
+            custom_tooltip = {
+                fail_text = arkship_capital_shipyard_trigger
+                has_starbase_module = arkship_capital_shipyard
+            }
+        }
+        else = {
+            custom_tooltip = {
+                fail_text = starbase_citadel_trigger
+                is_scope_type = starbase
+                has_starbase_size >= starbase_citadel
+            }
+            custom_tooltip = {
+                fail_text = starbase_capital_yards_trigger
+                is_scope_type = starbase
+                has_starbase_building = capital_yards
+            }
+        }
+    }
+    #联邦
+    can_have_federation_design = no
+}

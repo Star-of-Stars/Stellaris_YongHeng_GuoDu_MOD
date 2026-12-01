@@ -1,0 +1,47 @@
+﻿#起源等映射表
+l_simp_chinese:
+#==========起源==========#
+  #永恒国度
+  origin_yinianyongheng:"永恒国度"
+  origin_yinianyongheng_desc:"我们的文明相信，群星之间不应只有征服与沉默。\n从家园到星海，从分裂到统一，我们一路走来，始终追寻一种更宏大的秩序——让文明在群星间延续，让不同的世界找到共存的可能。\n如今，新的星域在前方展开。无论我们来自何处，永恒国度的道路都指向同一片未来。"
+  yonghengguoduxiuzheng:"—$HOMEWORLD$['concept_pc_gaia']（规模：£planetsize£50）\n母星系：超级恒星系 / 系外星系\n拥有额外£pop£§Y人口:§!§G+2000§!\n§R由于蠢驴在本地化映射中不支持判断，以及难以区分多个各属性相同的玩家帝国，在多人游戏中只建议一名玩家使用该起源。§!"
+  #起源开局
+  YONGHENGGUODU_CHAOJIHENGXINGXING_KAIJVTANCHUANG_0:"曾经，我们[GetSpeciesName]在[GetHomeWorldName]的深水疆域之中生根。在漫长的纷争与融合之后，整个文明归于一统。"
+  YONGHENGGUODU_CHAOJIHENGXINGXING_KAIJVTANCHUANG_1:"依托世代积淀的知识与工业根基，我们将稳步向外拓殖，在星海之中建立连片领地，秉持自身的信念守望银河。"
+  YONGHENGGUODU_CHAOJIHENGXINGXING_KAIJVTANCHUANG_2:"航道贯通寰宇，如今我们坐拥完备的力量，将以这片恒星系为根基，向外扩张，迎接银河之中所有的机遇与挑战。"
+  YONGHENGGUODU_XIWAUXINGXI_KAIJVTANCHUANG_0:"曾经，我们[GetSpeciesName]在[GetHomeWorldName]的葱郁仙境之中诞生。自文明初燃星火，我们便向外拓张，在星海间繁衍生息。"
+  YONGHENGGUODU_XIWAUXINGXI_KAIJVTANCHUANG_1:"我们曾走遍万千星域，以平和之心凝望寰宇，寄望与万物共生。猝不及防的侵袭击碎了这份安宁，战火焚毁了我们的知识宝库，无数积淀的知识就此散佚。主力舰队在血战中覆没，广袤的殖民地相继陷落，只留下遍布星海的巨构残骸。我们拼尽余力换来一场惨胜，不得已紧急撤离，携帝国核心踏上逃亡的路途。"
+  YONGHENGGUODU_XIWAUXINGXI_KAIJVTANCHUANG_2:"如今，我们停泊于此。门户元枢连通了这片陌生星域。残存的族人所剩无几，失落的技艺亟待重拾，周遭尚有众多未经开垦的星球静待开垦。文明之火虽微弱未熄，我们将在此艰难重启，依托残存的星系，一步步重建文明。"
+#==========政体==========#
+  #永恒圣权
+  civic_yongheng_shengquan:"无尽策略"
+  yongheng_shengquan:"永恒圣权"
+  YONGHENG_SHENGQUAN_TYPE:"后继制度："
+  YONGHENG_SHENGQUAN_HEIR:"后继者将承接权柄，成为下一任帝国统治者。"
+  gov_stagnant_yongheng_shengquan:"你好像不应该来到这里"
+  gov_stagnant_yongheng_shengquan_desc:"你貌似不应该看到这个"
+  yongheng_shengquan_X:"永恒帝国"
+  yongheng_shengquan_desc:"古老的权柄秩序永不更迭，由选定的后继者延续统治。\n在永恒圣权的统治下，疆域扩张带来的管理负担被大幅削弱，我们拥有更多理念空间去固化永恒传统；\n执政者的能力越强，帝国的派系产出、法令调度与影响力积累便愈发强盛。\n时间缓缓停滞，文明沿着既定的轨道，永续前行。"
+  yongheng_shengquan_z:"只有正面效果"
+  yongheng_shengquan_f:"没有负面效果"
+  #机械失落
+  shouwang_xiancheng_jvzhen:"守望线程矩阵"
+#==========政府形态==========#
+  #永恒践行者
+  gov_yongheng_shengquan:"永恒践行者"
+  gov_yongheng_shengquan_desc:"摒弃瞬息万变的思潮，以不朽准则为文明根基。\n永恒践行者笃信，唯有坚守亘古不变的秩序，方能挣脱时代洪流的短暂兴衰，向着永恒的目标稳步迈进。"
+  YONGHENG_SHENGQUAN_T1:"皇帝"
+  YONGHENG_SHENGQUAN_T2:"女皇"
+  YONGHENG_SHENGQUAN_T3:"太子"
+  YONGHENG_SHENGQUAN_T4:"公主"
+  councilor_ruler_shengquan:"执政者"
+  #机械失落
+  gov_cunhu_zhenlie:"存护矩阵"
+#==========国民理念==========#
+  #机械失落
+  civic_cunhu_jvzhen:"存护阵列"
+  civic_cunhu_jvzhen_1:"§C不能建造舰船，亦不能攻占或殖民星球§!"
+  civic_cunhu_xitong:"存护系统"
+  civic_cunhu_xitong_1:"§C高效运行的帝国§!"
+  civic_bihu_zhongxing:"庇护中心"
+  civic_bihu_zhongxing_1:"§C为星系文明提供保护§!"

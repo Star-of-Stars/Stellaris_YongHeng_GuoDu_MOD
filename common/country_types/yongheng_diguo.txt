@@ -1,0 +1,77 @@
+#可通讯的帝国
+#茉莉
+moli_diguo = {
+    #是否在通讯录中显示
+    show_in_contacts_list = yes
+    #是否使用简化的通讯录简介
+    minimalist_contacts_list_profile = yes
+    #是否共享通讯技术
+    share_communications = no
+    #是否启用默认舰船
+    default_ships = no
+    #是否显示政府信息
+    government = no
+    #是否启用ai
+    ai = { enabled = no }
+    #阵营设置
+    faction = {
+        #是否敌对
+        hostile = no
+        #是否需要边境通行权限
+        needs_border_access = no
+        #是否生成边境
+        generate_borders = no
+        #是否需要殖民地
+        needs_colony = no
+        #是否自动删除
+        auto_delete = no
+    }
+    #是否启用自定义外交规则
+    custom_diplomacy = yes
+    #模块设置
+    modules = {
+        #专属外交模块
+        exclusive_diplomacy_module = {
+            #联系规则：仅在触发事件时启用
+            contact_rule = on_action_only
+        }
+    }
+}
+#萌幻群星联合协定集成
+mhqx_lhxd_jicheng = {
+    #是否在通讯录中显示
+    show_in_contacts_list = yes
+    #是否使用简化的通讯录简介
+    minimalist_contacts_list_profile = yes
+    #是否共享通讯技术
+    share_communications = no
+    #是否启用默认舰船
+    default_ships = no
+    #是否显示政府信息
+    government = no
+    #是否启用ai
+    ai = { enabled = no }
+    #阵营设置
+    faction = {
+        #是否敌对
+        hostile = no
+        #是否需要边境通行权限
+        needs_border_access = no
+        #是否生成边境
+        generate_borders = no
+        #是否需要殖民地
+        needs_colony = no
+        #是否自动删除
+        auto_delete = no
+    }
+    #是否启用自定义外交规则
+    custom_diplomacy = yes
+    #模块设置
+    modules = {
+        #专属外交模块
+        exclusive_diplomacy_module = {
+            #联系规则：仅在触发事件时启用
+            contact_rule = on_action_only
+        }
+    }
+}

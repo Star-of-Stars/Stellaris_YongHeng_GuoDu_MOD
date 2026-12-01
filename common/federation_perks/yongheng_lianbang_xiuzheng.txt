@@ -1,0 +1,100 @@
+#联邦修正
+#1
+tuanjie_yixin = {
+    custom_tooltip = tuanjie_yixin_txt
+    members_modifier = {
+        country_unity_produces_mult = 1
+    }
+}
+#2
+gongtong_zhixiang = {
+    federation_modifier = {
+        description = gongtong_zhixiang_txt
+        cohesion_ethics_penalty_mult = -1
+    }
+}
+gaoxiao_diaodu = {
+    members_modifier = {
+        description = gaoxiao_diaodu_txt
+        ship_federation_territory_speed_mult = 1
+    }
+}
+zhongyang_jiquan = {
+    federation_modifier = {
+        description = zhongyang_jiquan_txt
+        federation_leader_diplo_weight_from_members_mult = 1
+    }
+}
+#3
+wuzhong_shengyou = {
+    leader_modifier = {
+        description = wuzhong_shengyou_txt
+        country_federation_fleet_contribution_naval_cap_reduction_discount = 1
+    }
+}
+zhanzheng_zichan = {
+    members_modifier = {
+        description = zhanzheng_zichan_txt
+        ship_starting_experience_add = 5000
+        army_starting_experience_add = 5000
+        starbase_shipyard_build_speed_mult = 1
+    }
+}
+pengyou_dejiu = {
+    leader_modifier = {
+        description = pengyou_dejiu_txt
+        country_claim_influence_cost_mult = -0.25
+    }
+}
+#4
+zhanlue_sheshi = {
+    leader_modifier = {
+        description = zhanlue_sheshi_txt
+        country_megastructure_build_cap_add = 2
+    }
+}
+ziji_zizu = {
+    members_modifier = {
+        description = ziji_zizu_txt
+        country_trade_produces_mult = 1
+    }
+}
+gaodeng_xingji_xinghao = {
+    members_modifier = {
+        description = gaodeng_xingji_xinghao_txt
+        federation_naval_cap_contribution_mult = 10
+    }
+}
+#5
+tianming_jiding = {
+    members_modifier = {
+        description = tianming_jiding_txt
+        planetary_ascension_effect_mult = 5
+    }
+}
+xinghe_shouwang = {
+    members_modifier = {
+        description = xinghe_shouwang_txt
+        damage_vs_country_type_synth_queen_mult = 1
+        damage_vs_country_type_swarm_mult = 1
+        damage_vs_country_type_extradimensional_mult = 1
+        damage_vs_country_type_extradimensional_2_mult = 1
+        damage_vs_country_type_extradimensional_3_mult = 1
+        damage_vs_country_type_ai_empire_mult = 1
+        damage_vs_country_type_gray_goo_mult = 1
+        damage_vs_player_crisis_mult = 1
+    }
+}
+guofang_dixian = {
+    members_modifier = {
+        description =guofang_dixian_txt
+        ship_shield_mult = 2
+        ship_armor_mult = 2
+        ship_hull_mult = 2
+        ship_fire_rate_mult = 2
+        ship_weapon_damage = 2
+        shipclass_military_station_damage_mult = 2
+
+    }
+}
+

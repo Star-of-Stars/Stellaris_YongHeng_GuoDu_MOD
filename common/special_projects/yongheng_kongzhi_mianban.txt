@@ -1,0 +1,49 @@
+#控制面板
+#高维干涉透孔系统：控制面板
+special_project = {
+    key = "GAOWEI_GANSHE_KONGZHI_MIANBAN_1"
+    #归属事件链
+    event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
+    #科研消耗
+    # tech_department = physics_technology
+    # cost = 0
+    #时间消耗
+    days_to_research = 1
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = country_event
+    #位置
+    location = no
+    #要求
+    requirements = { }
+    #成功事件
+    on_success = {
+        country_event = { id = shijianl_zhichi.110 days = 0}
+    }
+}
+special_project = {
+    key = "GAOWEI_GANSHE_KONGZHI_MIANBAN_2"
+    #归属事件链
+    event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
+    #科研消耗
+    # tech_department = physics_technology
+    # cost = 0
+    #时间消耗
+    days_to_research = 1
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = country_event
+    #位置
+    location = no
+    #要求
+    requirements = { }
+    #成功事件
+    on_success = {
+        country_event = { id = shijianl_zhichi.115 days = 0}
+    }
+}
+

@@ -1,0 +1,143 @@
+﻿#帝国参数
+l_simp_chinese:
+#==========预设帝国==========#
+  #帝国参数
+  yongheng_mishamisha_rongyao:"米沙荣耀永恒帝国"
+  yongheng_mishamisha_rongyao_de:"米沙荣耀永恒帝国的"
+  yongheng_misha_muxing:"乾元"
+  yongheng_misha_xingxi:"折跃点"
+  yongheng_misha:"米沙"
+  yongheng_mishas:"米沙们"
+  yongheng_mishade:"米沙的"
+  yongheng_misha_nvhuang:"女皇"
+  yongheng_misha_gongzhu:"公主"
+  yongheng_nvhuang_mingzi:"瓦勒良·温莎"
+  #物种
+  shouerniang:"兽耳娘"
+  shouerniang_name:"兽耳娘"
+#==========失落帝国==========#
+#命名
+  shiluo_jixie_fuming_1:"防御阵列"
+  shiluo_jixie_fuming_2:"庇护阵列"
+  shiluo_jixie_fuming_3:"存护阵列"
+  personality_yongheng_xingxi_cunhu_zhe:"星系庇护者"
+  shiluo_jixie_fuming_4:"防御系统"
+  shiluo_jixie_fuming_5:"庇护系统"
+  shiluo_jixie_fuming_6:"存护系统"
+  personality_yonghneg_huaiyv_cunhu_zhe:"寰宇存护者"
+#外交陈辞
+  #敌意
+  JIXIE_SHILUO_CUNHU_DIYI_0:"我们或许终有一战，但不是现在。"
+  JIXIE_SHILUO_CUNHU_DIYI_1:"你的存在威胁到§G文明存续项目§!，我们将会排除威胁，必要时将求援§R「通讯无法连接！」§!和§R「通讯无法连接！」§!§R<<错误：通讯中断>>§!。"
+  JIXIE_SHILUO_CUNHU_DIYI_2:"主席，我的模型似乎不太正常。"
+  JIXIE_SHILUO_CUNHU_DIYI_3:"我这是怎么了？"
+
+  #存护
+  JIXIE_SHILUO_CUNHU_YANXV_0:"暂时无法分配避难所入住权限。原因：部分避难所受损，无法运行。"
+  JIXIE_SHILUO_CUNHU_YANXV_1:"正在处理庇护申请，预计等待时间为：--:--:--"
+  JIXIE_SHILUO_CUNHU_YANXV_2:"如果[From.GetSpeciesName]需要，[Root.GetName]可以向你们分配避难所。"
+  JIXIE_SHILUO_CUNHU_YANXV_3:"[Root.GetName]会保障[From.GetSpeciesName]的存续。"
+
+  #介绍
+  JIXIE_SHILUO_CUNHU_JIESHAO_00:"§G文明存续项目§!由文明§R「通讯无法连接！」§!在你们还是水下生命的第一个萌芽的时候就早已发起。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_01:"§R「通讯无法连接！」§!联邦在漫长的岁月里为§G物种存续项目§!贡献了数不尽的资源与舰队。现在我们希望[From.GetName]也能贡献一份力量。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_02:"[From.GetSpeciesName]，为本星系提供庇护是我们的使命，根据数据库记载，已有无数文明在抵抗§R？？？§!的§Y防御战争§!中灭亡或背井离乡。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_03:"与联邦及各成员国的最后通讯已丢失，该情况是在近期发生的，无法保证当前星系的安全性。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_04:"§Y守护延续§!是§R「通讯无法连接！」§!联邦为§G文明存续项目§!创立的超级星系，原本由§R「通讯无法连接！」§!帝国运营，之后时移交到[Root.GetSpeciesName]。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_05:"§Y曙光破晓§!是§R「通讯无法连接！」§!联邦为§G文明存续项目§!创立的超级星系，在§R「通讯无法连接！」§!帝国验收后于他们的星团中自主运行，后被§R「通讯无法连接！」§!帝国移交给[Root.GetSpeciesName]。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_06:"§Y时光方舟§!是§R「通讯无法连接！」§!帝国为§G文明存续项目§!创立的超级星系，该星系在建成后交由我们负责。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_07:"§Y图形处理§!是§R「通讯无法连接！」§!联邦为我们建造的重要设施，根本目的是用于维护§G文明存续项目§!。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_08:"§Y星界胁迫§!是§R「通讯无法连接！」§!联邦为保障§G文明存续项目§!运行而建设，§R？？？§!未能阻止它的建成。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_09:"§Y守护延续§!是§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!为§G文明存续项目§!创立的超级星系，中途损毁，后由§Y[event_target:mhqx_lhxd_libang_lingxiu.GetName]§!修复。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_10:"§Y曙光破晓§!是§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!为§G文明存续项目§!创立的超级星系，损毁在§Y[event_target:mhqx_lhxd_libang_lingxiu.GetName]§!修复下已经焕发新生。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_11:"§Y时光方舟§!是§Y[event_target:mhqx_lhxd_libang_lingxiu.GetName]§!为§G文明存续项目§!创立的超级星系，该星系在建成后交由[Root.GetSpeciesName]负责。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_12:"§Y图形处理§!是§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!为我们建造的重要设施，根本目的是用于维护§G文明存续项目§!。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_13:"§Y星界胁迫§!是§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!为保障§G文明存续项目§!运行而建设，§R？？？§!未能阻止它的建成。"
+  JIXIE_SHILUO_CUNHU_JIESHAO_14:"与联邦通讯已恢复，但蓝白成员国仍然失联，暂时仍然无法保证当前星系的安全性。"
+
+  #胡言乱语
+  JIXIE_SHILUO_CUNHU_HUYANNUANYV_0:"娴嬭瘯鏂囧瓧、浣犲ソ"
+  JIXIE_SHILUO_CUNHU_HUYANNUANYV_1:"鍏堟槸娴嬭瘯□□�鐨勬枃瀛楋紝涔变笉鐭ラ亾鍐嶆槸浠€涔堜簡"
+  JIXIE_SHILUO_CUNHU_HUYANNUANYV_2:"警告，无法访问§Y<<星界打击结构>>§!，与§Y<<星界打击结构>>§!的连接已中断。"
+
+  #监护
+  JIXIE_SHILUO_CUNHU_JIANHU_0:"[Root.GetSpeciesName]会保证[From.GetSpeciesName]物种的延续。这是我们的使命。"
+
+  #受辱
+  JIXIE_SHILUO_CUNHU_SHOURU_0:"翻译矩阵出错。请重新提交问题。"
+  JIXIE_SHILUO_CUNHU_SHOURU_1:"非法词元，请修订问题后重新提交。"
+  JIXIE_SHILUO_CUNHU_SHOURU_2:"主席，我哪里错了？我可以改。"
+  JIXIE_SHILUO_CUNHU_SHOURU_3:"§Y[event_target:mhqx_lhxd_libang_lingxiu.GetName]§!会保护我，你想清楚了吗？"
+  JIXIE_SHILUO_CUNHU_SHOURU_4:"§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!会保护我，你想清楚了吗？"
+
+  #羞辱YHHAQIA
+  WANJIA_DIGUO_YONGHENG_XIURU_0:"§H哈的就是你！§!£YHHAQIA£"
+  #宿敌
+  JIXIE_SHILUO_CUNHU_SUDI_0:"你们威胁到§G文明存续项目§!。"
+  JIXIE_SHILUO_CUNHU_SUDI_1:"威胁逻辑判断通过。"
+
+  #被宿敌
+  JIXIE_SHILUO_CUNHU_BEISUDI_0:"你们真的要这么做吗？"
+  JIXIE_SHILUO_CUNHU_BEISUDI_1:"你们会为你们的傲慢付出代价！"
+
+  #宣战
+  JIXIE_SHILUO_CUNHU_XUANZHAN_0:"威胁逻辑判断通过，正在向[From.GetName]部署战争资产。"
+  JIXIE_SHILUO_CUNHU_XUANZHAN_1:"我方认为你方威胁到§G文明存续项目§!，战争将持续到确认你方无威胁为止。"
+
+  #被宣战
+  JIXIE_SHILUO_CUNHU_BEIXUAN_0:"可是...为什么？"
+  JIXIE_SHILUO_CUNHU_BEIXUAN_1:"我们只想保护所有人...这很难吗？"
+  JIXIE_SHILUO_CUNHU_BEIXUAN_2:"§Y[event_target:mhqx_lhxd_libang_lingxiu.GetName]§!救我！"
+  JIXIE_SHILUO_CUNHU_BEIXUAN_3:"§Y[event_target:mhqx_lhxd_libang_qibiao.GetName]§!救我!"
+  JIXIE_SHILUO_CUNHU_BEIXUAN_4:"别打了别打了，我错了！"
+
+#==========幽灵帝国==========#
+#茉莉
+  yongheng_moli:"茉莉"
+  yongheng_moli_txt:"小猫娘喵，咱可爱不喵。"
+  lingxiu.11.da:"需要我做什么吗喵？"
+  lingxiu.11.db:"好戏要上演了呢喵。"
+  lingxiu.11.dc:"嘻嘻，哈气喵。\n\n\n£YHHAQIA£"
+  lingxiu.11a:""
+  lingxiu.11b:"我们需要一位行政官"
+  lingxiu.11c:"我们需要一位科学官"
+  lingxiu.11d:"我们需要一位指挥官"
+  lingxiu.11e:"来看看你。"
+  lingxiu.11b0:"好的喵。"
+  lingxiu.12.t:"来自茉莉的消息"
+  lingxiu.12.d:"区区致命伤，本喵睡一觉就好了喵。"
+  moli_xvyaoxiuxi_miao:"茉莉需要休息喵"
+  lingxiu.12a:"好的"
+  lingxiu.13.da:"我的办公室怎么样喵？"
+  lingxiu.13.db:"我想我可以在墙上挂些学位证书什么的来装饰一下喵。"
+  lingxiu.13a:"挺好看的。"
+  lingxiu.13b:"很合你的风格。"
+  lingxiu.14.da:"我观测过很多星系，但是很少有访客愿意停下来看看我。"
+  lingxiu.14a:"我乐意过来看看。"
+  lingxiu.14b:"宇宙里还有很多有趣的东西。"
+  lingxiu.15.da:"最近的信号流都很平稳喵，没有异常警报呢喵。"
+  lingxiu.15.db:"最近都没什么事情呢喵。"
+  lingxiu.15a:"那是好事。"
+  lingxiu.15b:"你会觉得无聊吗？"
+  lingxiu.16.da:"不会喵，而且帝国也需要一个安静的恢复期呢喵。"
+  lingxiu.16a:"我会经常来陪你的。"
+  lingxiu.17.da:"谢谢喵。"
+  lingxiu.17a:"应该的。"
+  lingxiu.20.t:"？？？"
+  lingxiu.20.d:"你们好喵。"
+  lingxiu.20a:"你是谁"
+  lingxiu.21.d:"我叫茉莉，来自一个遥远的世界喵。"
+  lingxiu.21a:"遥远的世界？"
+  lingxiu.22.d:"那个世界名为炎夏喵。曾经有一位‘哨兵’，是唯一能够帮我返乡的存在……但哨兵去世了，我大概再也回不去了喵§g（情绪低落）§!。"
+  lingxiu.22a:"所以你一直在流浪？"
+  lingxiu.23.d:"是的喵。漫长漂泊里，我见过无数文明喵。直到看见你们帝国，在你们身上，我看见了炎夏的影子喵。"
+  lingxiu.23a:"你打算怎么做。"
+  lingxiu.24.d:"我拥有不容小觑的力量，愿意为你们效力喵。我希望能加入你们，在此停下流浪的脚步喵。你愿意接纳我吗喵？"
+  lingxiu.24a:"当然可以。"
+  lingxiu.24b:"抱歉，我们拒绝，同时也希望你还能回到故乡。"
+  lingxiu.25.d:"喵！太好了喵！往后我便与你们一同前行喵。"
+  lingxiu.25a:"现在可以在通讯界面联系茉莉。"
+  lingxiu.26.d:"……我知道了喵。我继续去寻找属于我的归宿的喵。也谢谢你们的祝福喵."
+#萌幻群星联合协定集成
+  mhqx_lhxd_jicheng:"萌幻群星联合协定集成"
+  menghuan_qunxing_lianhe_xieding:"萌幻群星联合协定"

@@ -1,0 +1,32 @@
+﻿#舰船映射表
+l_simp_chinese:
+#==========战舰部件==========#
+  #通用
+  SHANG_FANYINGDUI:"熵态立场反应堆"
+  SHANG_YUEQIAN:"膜熵隧跃迁引擎"
+  SHANG_TUIJINGQI:"高维矢量推进器"
+  SHANG_CHUANGANQI:"熵扰动相空间探测器"
+  #作战电脑
+  ZZDN_FENGYONG:"蜂拥阵列"
+  ZZDN_GONGCHENG:"攻城阵列"
+  ZZDN_SHAOJIE:"哨戒阵列"
+  ZZDN_XIANLIE:"线列阵列"
+  ZZDN_PAOJI:"炮击阵列"
+  ZZDN_HANGMU:"航母阵列"
+  ZZDN_PIMHTAI:"平台阵列"
+  #光环
+  GH_HUOKONG_GANSHE:"火控干涉系统"
+  GH_JIANDUI_WEIHU:"舰队维护系统"
+
+#==========战舰设计==========#
+  NAME_yongheng_miyv_huhang_sheji:"防卫泰坦"
+  NAME_yongheng_shemi_zhanxun_sheji:"防卫战巡"
+  NAME_yongheng_beiln_taitan_sheji:"防卫护航"
+  NAME_yongheng_beiln_taitan_wanjia_sheji:"悖论泰坦"
+  NAME_yongheng_shemi_zhanxun_wanjia_sheji:"神秘战巡"
+  NAME_yongheng_miyv_huhang_wanjia_sheji:"密语护航"
+  NAME_yongneg_zhanzheng_jiandui_1:"中枢舰队"
+  NAME_yongneg_zhanzheng_jiandui_2:"界元舰队"
+  NAME_yongneg_zhanzheng_jiandui_3:"星雨舰队"
+  NAME_yongneg_zhanzheng_jiandui_4:"破碎舰队"
+  NAME_yongneg_zhanzheng_jiandui_5:"岁月舰队"

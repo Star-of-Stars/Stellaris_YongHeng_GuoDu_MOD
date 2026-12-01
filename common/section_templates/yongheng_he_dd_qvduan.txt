@@ -1,0 +1,213 @@
+#驱逐舰
+ship_section_template = {#1T
+    key = "DD_ZHONGJIZHONG_HEXIN"
+    ship_size = destroyer
+    fits_on_slot = bow
+    should_draw_components = yes
+    #模型
+    entity = "destroyer_bow_M1S2_entity"
+    icon = "GFX_ship_part_core_bow"
+    ai_tags = { artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=1T
+    component_slot = {
+        name = "TITANIC_01"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_01"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 5
+    #科技
+    prerequisites = { tech_spinal_destroyer }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 10000
+        }
+    }
+}
+
+ship_section_template = {#5L
+    key = "DD_ZHONGPAO_JIANSHOU"
+    ship_size = destroyer
+    fits_on_slot = bow
+    should_draw_components = yes
+    #模型
+    entity = "destroyer_bow_L1_entity"
+    icon = "GFX_ship_part_core_bow"
+    ai_tags = { screen }
+    ai_weight = { weight = 100 }
+    #武器槽位=5L
+    component_slot = {
+        name = "LARGE_GUN_01"
+        template = "large_turret"
+        locatorname = "large_gun_01"
+    }
+    component_slot = {
+        name = "LARGE_GUN_02"
+        template = "large_turret"
+        locatorname = "large_gun_02"
+    }
+    component_slot = {
+        name = "LARGE_GUN_03"
+        template = "large_turret"
+        locatorname = "large_gun_03"
+    }
+    component_slot = {
+        name = "LARGE_GUN_04"
+        template = "large_turret"
+        locatorname = "large_gun_04"
+    }
+    component_slot = {
+        name = "LARGE_GUN_05"
+        template = "large_turret"
+        locatorname = "large_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 1200
+        }
+    }
+}
+
+ship_section_template = {#5P
+    key = "DD_SHAOWEI_JIANWEI"
+    ship_size = destroyer
+    fits_on_slot = stern
+    should_draw_components = yes
+    #模型
+    entity = "destroyer_stern_S2_entity"
+    icon = "GFX_ship_part_core_stern"
+    ai_tags = {  screen }
+    ai_weight = { weight = 100 }
+    #武器槽位=5P
+    component_slot = {
+        name = "SMALL_GUN_01"
+        template = "point_defence_turret"
+        locatorname = "small_gun_01"
+    }
+    component_slot = {
+        name = "SMALL_GUN_02"
+        template = "point_defence_turret"
+        locatorname = "small_gun_02"
+    }
+    component_slot = {
+        name = "SMALL_GUN_03"
+        template = "point_defence_turret"
+        locatorname = "small_gun_03"
+    }
+    component_slot = {
+        name = "SMALL_GUN_04"
+        template = "point_defence_turret"
+        locatorname = "small_gun_04"
+    }
+    component_slot = {
+        name = "SMALL_GUN_05"
+        template = "point_defence_turret"
+        locatorname = "small_gun_05"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 1200
+        }
+    }
+}
+
+ship_section_template = {#10M
+    key = "DD_PAOJI_JIANWEI"
+    ship_size = destroyer
+    fits_on_slot = stern
+    should_draw_components = yes
+    #模型
+    entity = "destroyer_stern_M1_entity"
+    icon = "GFX_ship_part_core_stern"
+    ai_tags = { artillery  }
+    ai_weight = { weight = 100 }
+    #武器槽位=10M
+    component_slot = {
+        name = "MEDIUM_GUN_01"
+        template = "medium_turret"
+        locatorname = "medium_gun_01"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_02"
+        template = "medium_turret"
+        locatorname = "medium_gun_02"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_03"
+        template = "medium_turret"
+        locatorname = "medium_gun_03"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_04"
+        template = "medium_turret"
+        locatorname = "medium_gun_04"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_05"
+        template = "medium_turret"
+        locatorname = "medium_gun_05"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_06"
+        template = "medium_turret"
+        locatorname = "medium_gun_06"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_07"
+        template = "medium_turret"
+        locatorname = "medium_gun_07"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_08"
+        template = "medium_turret"
+        locatorname = "medium_gun_08"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_09"
+        template = "medium_turret"
+        locatorname = "medium_gun_09"
+    }
+    component_slot = {
+        name = "MEDIUM_GUN_10"
+        template = "medium_turret"
+        locatorname = "medium_gun_10"
+    }
+    #防御功能槽位
+    large_utility_slots = 10
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 1200
+        }
+    }
+}

@@ -1,0 +1,89 @@
+#失落帝国建筑
+cunhu_shiluo_shoufu = {
+    base_buildtime = 600
+    capital = yes
+    can_build = no
+    can_demolish = yes
+    position_priority = 0
+    capital_tier = 5
+    icon = building_maintenance_depot
+    category = government
+    building_sets = {
+        fallen_empire
+    }
+    potential = {
+        owner? = {
+            is_yongheng_jixie_diguo = yes
+        }
+    }
+    planet_modifier = {
+        planet_housing_add = 1200
+        planet_amenities_add = 15000
+        job_fe_maintenance_bot_add = 400
+        job_fe_guardian_bot_add = 500
+    }
+    upgrades = {
+    }
+}
+cunhu_shiluo_xietiao = {
+    base_buildtime = 600
+    can_build = no
+    planet_limit = 1
+    category = unity
+    building_sets = {
+        fallen_empire
+        unity
+    }
+    potential = {
+        owner? = {
+            is_yongheng_jixie_diguo = yes
+            is_fallen_empire = yes
+        }
+        NOR = {
+            has_modifier = resort_colony
+            has_modifier = slave_colony
+            has_modifier = penal_colony
+        }
+    }
+    allow = {
+        custom_tooltip = {
+            owner? = {
+                is_yongheng_jixie_diguo = yes
+                is_fallen_empire = yes
+            }
+        }
+    }
+    convert_to = {
+        building_fe_administration_2
+        building_fe_temple_2
+        building_fe_administration_hive_2
+    }
+    resources = {
+        category = planet_buildings
+        cost = {
+            alloys = 2500
+            rare_crystals = 50
+        }
+        upkeep = {
+            alloys = 5
+            energy = 30
+            rare_crystals =5
+        }
+        produces = {
+            unity = 20
+        }
+    }
+    planet_modifier = {
+        pop_housing_usage_mult = -0.1
+    }
+    inline_script = {
+        script = jobs/unity_jobs_add
+        AMOUNT = @fe2_jobs
+    }
+    inline_script = {
+        script = jobs/fe_automation
+        JOB = bureaucrat
+        GESTALT_JOB = coordinator
+        TIER = specialist_2
+    }
+}

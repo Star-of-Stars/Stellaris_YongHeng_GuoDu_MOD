@@ -1,0 +1,40 @@
+empire_name_format = {
+    random_weight = {
+        factor = 0
+        modifier = {
+            add = 100
+            has_government = gov_cunhu_zhenlie
+            is_yongheng_jixie_diguo_shiluo = yes
+        }
+    }
+    format = "{[This.GetSpeciesAdj] {<shiluo_jixie_fuming>}}"
+    adjective = "{[This.GetSpeciesAdj]}"
+}
+empire_name_parts_list = {
+    key = "shiluo_jixie_fuming"
+    parts = {
+        shiluo_jixie_fuming_1 = 10
+        shiluo_jixie_fuming_2 = 10
+        shiluo_jixie_fuming_3 = 10
+    }
+}
+empire_name_format = {
+    random_weight = {
+        factor = 0
+        modifier = {
+            add = 100
+            has_government = gov_cunhu_zhenlie
+            is_yongheng_jixie_diguo_juexing = yes
+        }
+    }
+    format = "{[This.GetSpeciesAdj] {<shiluo_jixie_fumingr>}}"
+    adjective = "{[This.GetSpeciesAdj]}"
+}
+empire_name_parts_list = {
+    key = "shiluo_jixie_fumingr"
+    parts = {
+        shiluo_jixie_fuming_5 = 10
+        shiluo_jixie_fuming_6 = 10
+        shiluo_jixie_fuming_7 = 10
+    }
+}
