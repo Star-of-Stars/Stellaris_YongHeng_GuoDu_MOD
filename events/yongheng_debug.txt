@@ -416,7 +416,7 @@ country_event = {
         last_created_country = {
             set_variable = { which = sensor_range value = 0 }
             establish_communications_no_message = root
-            save_global_event_target_as = yongheng_mhqx_lhxy_jicheng_qibiao
+            save_global_event_target_as = yongheng_mhqx_lhxd_jicheng_qibiao
         }
         mhqx_lhxd_libang_chuangjian = yes
     }
@@ -459,7 +459,10 @@ country_event = {
     is_triggered_only = yes
 
     immediate = {
-        from = {
+        every_country = {
+            limit = {
+                is_synth_queen_country_type = yes
+            }
             random_situation = {
                 limit = {
                     is_situation_type = situation_synth_queen_doomclock

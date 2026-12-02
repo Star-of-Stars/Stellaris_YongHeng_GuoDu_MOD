@@ -1,4 +1,4 @@
-﻿#舰船映射表
+﻿#映射：舰船部件、舰船设计、舰队、舰船
 l_simp_chinese:
 #==========战舰部件==========#
   #通用
@@ -25,6 +25,8 @@ l_simp_chinese:
   NAME_yongheng_beiln_taitan_wanjia_sheji:"悖论泰坦"
   NAME_yongheng_shemi_zhanxun_wanjia_sheji:"神秘战巡"
   NAME_yongheng_miyv_huhang_wanjia_sheji:"密语护航"
+
+#==========舰队==========#
   NAME_yongneg_zhanzheng_jiandui_1:"中枢舰队"
   NAME_yongneg_zhanzheng_jiandui_2:"界元舰队"
   NAME_yongneg_zhanzheng_jiandui_3:"星雨舰队"

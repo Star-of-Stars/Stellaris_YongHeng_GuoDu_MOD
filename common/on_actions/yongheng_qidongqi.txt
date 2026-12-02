@@ -37,5 +37,6 @@ on_leader_death = {#领袖死亡
 on_custom_diplomacy = {#自定义外交事件
     events = {
         lingxiu.11
+        lianbang_jicheng.1
     }
 }

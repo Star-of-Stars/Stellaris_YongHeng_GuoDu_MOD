@@ -5,7 +5,12 @@ country_event = {#切换职能
     is_triggered_only = yes
     diplomatic = yes
     title = "lianbang_jicheng.1.t"
-    desc = "lianbang_jicheng.1.d"
+    desc = {
+        text =  "lianbang_jicheng.1.da"
+        trigger = { event_target:yongheng_xingxi_cunhu_zhe_qibiao = { is_yongheng_jixie_diguo_shiluo = yes } } } desc = {
+        text =  "lianbang_jicheng.1.db"
+        trigger = { event_target:yongheng_xingxi_cunhu_zhe_qibiao = { is_yongheng_jixie_diguo_juexing = yes } }
+    }
     picture_event_data = {
         room = galactic_custodian_room
     }

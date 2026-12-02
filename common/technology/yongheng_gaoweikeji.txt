@@ -253,7 +253,7 @@ tech_entropy_ord = {
 }
 
 tech_gaowei_daji_lilun = {
-    cost = 100000
+    cost = 200000
     area = physics
     tier = 5
     is_rare = yes

@@ -1,8 +1,0 @@
-#生息统筹官修正产出
-triggered_planet_modifier = {
-    potential = {
-        always = yes
-    }
-    logistic_growth_mult = 1
-    bonus_pop_growth_mult = 1
-}

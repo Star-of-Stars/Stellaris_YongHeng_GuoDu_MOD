@@ -1,8 +1,9 @@
-﻿#联邦映射
+﻿#映射：联邦
 l_simp_chinese:
   #基础
   lianhe_xieding:"联合协定"
   lianhe_xieding_desc:"协定各帝国彼此相依、互帮互助，形成了一个强大的联邦。"
+
   #修正
   tuanjie_yixin:"团结一心"
   tuanjie_yixin_desc:"该联邦团结一心、相互帮扶。"
@@ -47,3 +48,20 @@ l_simp_chinese:
   guofang_dixian:"国防底线"
   guofang_dixian_desc:""
   guofang_dixian_txt:"护盾承受值 §G+200%§!\n装甲值 §G+200%§!\n船体值 §G+200%§!\n舰船武器射速 §G+200%§!\n舰船武器伤害 §G+200%§!\n防御平台伤害 §G+200%§!"
+
+  #控制
+  lianbang_jicheng.1.t:"萌幻群星联合协定集成系统"
+  lianbang_jicheng.1.da:"§C相关模块暂未启用，仅提供天灾DEBUG。§!\n§Y联邦核心成员：§!\n[event_target:mhqx_lhxd_libang_lingxiu.GetName]\n§R？？？§!\n§R？？？§!\n§R？？？§!\n§R？？？§!\n§R？？？§!\n§R？？？§!\n萌幻群星联合协定集成"
+  lianbang_jicheng.1.db:"§C相关模块暂未启用，仅提供天灾DEBUG。§!\n§Y联邦核心成员：§!\n[event_target:mhqx_lhxd_libang_lingxiu.GetName]\n[event_target:yongheng_xingxi_cunhu_zhe_qibiao.GetName]\n§R？？？§!\n§R？？？§!\n§R？？？§!\n§R？？？§!\n§R？？？§!\n萌幻群星联合协定集成"
+  lianbang_jicheng.1b:"天灾出现BUG"
+  lianbang_jicheng.2.d:"选择出现BUG的天灾，MOD内置兜底可能存在误差什么的，条件允许建议通过原版事件结束天灾。\n§Y为了平衡和游戏体验，不建议通过这里直接杀死天灾。§!"
+  lianbang_jicheng.2a:"返回"
+  lianbang_jicheng.2b:"肃正协议"
+  lianbang_jicheng.2c:"高维恶魔"
+  lianbang_jicheng.2d:"虫群天灾"
+  lianbang_jicheng.2e:"合成女王"
+  lianbang_jicheng.10.d:"正常不应该出现bug\n你可以启动mod内置的事件去结束它？？？"
+  lianbang_jicheng.10a:"我看错了"
+  lianbang_jicheng.10b:"直接结束"
+  lianbang_jicheng.40.d:"塞塔娜啊，那正常，这可太TM正常了\n你可以启动mod内置的事件去结束她!"
+  lianbang_jicheng.40c:"只摧毁她的局势"

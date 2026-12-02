@@ -1,8 +1,0 @@
-starbase_level_rongyao = {
-    #舰船
-    ship_size = rongyao
-    #作为母港
-    potential_home_base = yes
-    #右侧显示空间站
-    show_in_outliner = no
-}
