@@ -1,0 +1,37 @@
+#岗位
+shengxi_tongchou_guan = {
+    #阶层
+    category = specialist
+    #条件
+    possible = {
+        exists = owner
+        owner = {
+            has_origin = origin_yinianyongheng
+        }
+    }
+    #上岗条件
+    possible_pre_triggers = {
+        has_owner = yes
+        is_being_purged = no
+        is_being_assimilated = no
+        is_sapient = yes
+    }possible_precalc = can_fill_specialist_job
+    #更换岗位
+    swappable_data = {
+        default = {
+            condition_string = shengxi_tongchou_guan_txt
+            building_icon = building_genomic_facility
+            icon = politician
+        }
+    }
+    #产出
+    resources = { category = planet_politicians
+        #消耗
+        upkeep = { consumer_goods = 0.4 }
+    }#内联脚本
+    inline_script = "output/yongheng_shengxi_tongchou_guan"
+    #标签
+    tags = { pop_growth pop_assembly amenities }
+    #权重
+    weight = { weight = 50 }
+}

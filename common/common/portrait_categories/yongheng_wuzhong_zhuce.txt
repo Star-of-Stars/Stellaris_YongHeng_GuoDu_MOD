@@ -1,0 +1,7 @@
+#物种注册_大类别
+SHOUERNIANG_CATE = {
+    #命名
+    name = "shouerniang_name"
+    #引入小类别注册
+    sets = { shouerniang_set }
+}

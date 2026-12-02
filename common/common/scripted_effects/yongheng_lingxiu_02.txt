@@ -1,0 +1,85 @@
+#领袖脚本：茉莉
+#行政官
+moli_leader_creator_1 = {
+    every_owned_leader = {
+        limit = { has_leader_flag = yongheng_moli_flag }
+        kill_leader = { show_notification = no }
+    }
+    create_leader = {
+        class = official
+        skill = 3
+        name = yongheng_moli
+        custom_catch_phrase = yongheng_moli_txt
+        immortal = yes
+        gender = female
+        species = owner_main_species
+        set_age = 20
+        event_leader = yes
+        traits = {
+            trait = leader_moli_xingzhengguan
+        }
+        effect = {
+            set_leader_flag = yongheng_moli_flag
+            set_leader_flag = yongheng_moli_xingzhengguan
+        }
+    }
+    last_created_leader = {
+        change_leader_portrait = NAMC_MOLI
+    }
+}
+#科学官
+moli_leader_creator_2 = {
+    every_owned_leader = {
+        limit = { has_leader_flag = yongheng_moli_flag }
+        kill_leader = { show_notification = no }
+    }
+    create_leader = {
+        class = scientist
+        skill = 3
+        name = yongheng_moli
+        custom_catch_phrase = yongheng_moli_txt
+        immortal = yes
+        gender = female
+        species = owner_main_species
+        set_age = 20
+        event_leader = yes
+        traits = {
+            trait = leader_moli_kexueguan
+        }
+        effect = {
+            set_leader_flag = yongheng_moli_flag
+            set_leader_flag = yongheng_moli_kexueguan
+        }
+    }
+    last_created_leader = {
+        change_leader_portrait = NAMC_MOLI
+    }
+}
+#指挥官
+moli_leader_creator_3 = {
+    every_owned_leader = {
+        limit = { has_leader_flag = yongheng_moli_flag }
+        kill_leader = { show_notification = no }
+    }
+    create_leader = {
+        class = commander
+        skill = 3
+        name = yongheng_moli
+        custom_catch_phrase = yongheng_moli_txt
+        immortal = yes
+        gender = female
+        species = owner_main_species
+        set_age = 20
+        event_leader = yes
+        traits = {
+            trait = leader_moli_zhihuiguan
+        }
+        effect = {
+            set_leader_flag = yongheng_moli_flag
+            set_leader_flag = yongheng_moli_zhihuiguan
+        }
+    }
+    last_created_leader = {
+        change_leader_portrait = NAMC_MOLI
+    }
+}

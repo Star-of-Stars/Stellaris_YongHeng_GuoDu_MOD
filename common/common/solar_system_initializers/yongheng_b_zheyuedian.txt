@@ -1,0 +1,125 @@
+#系内星系
+xineixingxi = {
+    name = xineixingxi
+    class = sc_a
+    usage = custom_empire
+    flags = { xingxi_0 }
+
+    init_effect = {
+        generate_home_system_resources = yes
+        save_global_event_target_as = yongheng_zheyue_xinei_qibiao
+        event_target:zheyue_xinei_hengxing = {
+            solar_system = {
+                spawn_megastructure = {
+                    type = zheyue_xingmen
+                    orbit_distance = 30
+                    orbit_angle = 225
+                }
+            }
+        }
+    }
+
+    planet = {
+        name = C0
+        class = pc_a_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+        init_effect = {
+            set_global_flag = xiwuai_xingxi_qidong
+            save_global_event_target_as = zheyue_xinei_hengxing
+        }
+    }
+
+    planet = {
+        name = C1
+        class = pc_gaia
+        orbit_distance = 90
+        orbit_angle = 0
+        size = 50
+        has_ring = no
+        starting_planet = yes
+        init_effect = {
+            set_planet_flag = zheyue_xinei
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C2
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C3
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C4
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C5
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C6
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C7
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+    planet = {
+        name = C8
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 45
+        size = 50
+        has_ring = no
+        init_effect = {
+            planet_event = { id = yongheng_debug.6 days = 1 }
+        }
+    }
+}

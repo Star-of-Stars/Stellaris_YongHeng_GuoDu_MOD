@@ -1,0 +1,11 @@
+#领袖图片注册（这给我干哪来了？）
+portraits = {
+    NAMC_XUANSHU = {
+        textureFile = "gfx/models/portraits/lingxiu/xuanshu.dds"
+    }
+}
+portraits = {
+    NAMC_MOLI = {
+        textureFile = "gfx/models/portraits/lingxiu/yongheng_moli.dds"
+    }
+}

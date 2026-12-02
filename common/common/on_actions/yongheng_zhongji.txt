@@ -1,0 +1,11 @@
+#中继
+on_kuaxingxi_daji = {
+    events = {
+        shijianl_zhichi.180
+    }
+}
+on_kuaxingxi_daji2 = {
+    events = {
+        shijianl_zhichi.181
+    }
+}

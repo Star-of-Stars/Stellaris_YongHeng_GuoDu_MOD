@@ -1,0 +1,23 @@
+#巨像武器效果
+#净界瞬裁
+on_destroy_planet_with_JINGJIE_SHUNCAI = {
+    events = {
+        jingjie_shuncai.1
+    }
+}
+#空着
+on_destroy_planet_with_JINGJIE_SHUNCAI_queued = {
+}
+on_destroy_planet_with_JINGJIE_SHUNCAI_unqueued = {
+}
+#正本归源
+on_destroy_planet_with_ZHENGBEN_GUIYUAN = {
+    events = {
+        zhengben_guiyuan.1
+    }
+}
+#空着
+on_destroy_planet_with_ZHENGBEN_GUIYUAN_queued = {
+}
+on_destroy_planet_with_ZHENGBEN_GUIYUAN_unqueued = {
+}

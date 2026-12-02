@@ -1,0 +1,9 @@
+#调用粒子特效文件
+objectTypes = {
+    pdxparticle = {
+        name = "guang_yun_huan"
+        type = "guangyun_huan_texiao"
+
+        scale = 1.0
+    }
+}

@@ -1,0 +1,32 @@
+#护卫舰
+ship_section_template = {#1X
+    key = "CV_JIZHONG_HEXIN"
+    ship_size = corvette
+    fits_on_slot = mid
+    should_draw_components = yes
+    #模型
+    entity = "corvette_S3_entity"
+    icon = "GFX_ship_part_core_mid"
+    ai_tags = { gunship artillery }
+    ai_weight = { weight = 1000 }
+    #武器槽位=1X
+    component_slot = {
+        name = "EXTRA_LARGE_01"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_01"
+    }
+    #防御功能槽位
+    large_utility_slots = 0
+    medium_utility_slots = 0
+    small_utility_slots = 10
+    aux_utility_slots = 10
+    #科技
+    prerequisites = { tech_spinal_frigate }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 400
+        }
+    }
+}

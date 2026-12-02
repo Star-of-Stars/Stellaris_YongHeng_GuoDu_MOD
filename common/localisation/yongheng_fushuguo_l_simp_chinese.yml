@@ -1,0 +1,23 @@
+﻿#附属国映射
+l_simp_chinese:
+  #附属国类型
+  preset_anquanqv:"安全区"
+  preset_anquanqv_desc:"需要绝对的安全，这是针对于你我双方的。"
+  preset_anquanqv_flavor_desc:"安全区是一种特殊的附属国类型，附属国应该为宗主国提供任何方面的援助。"
+  #附属国效果
+  specialist_anquanqv:"安全区类型"
+  #附属国修正
+  jiacheng_1A:"安全区加成"
+  jiacheng_1A-:"安全区惩罚"
+  jiacheng_1_z:"岗位产出资源§G+100%§!，忠诚度§G+20§!，抵消掉外交权重§R-50%§!的负面修正。"
+  jiacheng_1B:"安全区初期规划"
+
+  jiacheng_2A:"安全区加成"
+  jiacheng_2A-:"安全区惩罚"
+  jiacheng_2_z:"岗位产出资源§G+200%§!，忠诚§G+50§!，抵消掉外交权重§R-50%§!的负面修正。"
+  jiacheng_2B:"安全区基本完善"
+
+  jiacheng_3A:"安全区加成"
+  jiacheng_3A-:"安全区惩罚"
+  jiacheng_3_z:"岗位产出资源§G+400%§!，忠诚度§G+100§!，抵消掉外交权重§R-50%§!的负面修正。"
+  jiacheng_3B:"安全区成立"

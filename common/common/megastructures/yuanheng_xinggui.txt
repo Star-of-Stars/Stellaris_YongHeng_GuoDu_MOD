@@ -1,0 +1,272 @@
+#渊衡星轨系统
+yuanheng_xinggui_4= {
+    entity = "yuanheng_xinggui_0_mx"
+    portrait = "GFX_megastructure_construction_background"
+    potential = {
+        always = no
+    }
+}
+yuanheng_xinggui_1 = {
+    #实体模型
+    entity = "yuanheng_xinggui_1_mx"
+    construction_entity = "yuanheng_xinggui_1_mx"
+    portrait = "GFX_megastructure_construction_background"
+    #模型位置角度大小高度
+    entity_offset = { x = 0.1 y = 0.1 }
+    rotate_to_center = no
+    scale_offset = yes
+    place_entity_on_planet_plane = yes
+    #show_in_outliner = no
+    #资源判断
+    use_planet_resource = yes
+    #花费
+    build_time = 1080
+    resources = {
+        category = megastructures
+        cost = {
+            unity = 5000
+            alloys = 1000
+            sr_dark_matter = 20
+        }
+        upkeep = {
+            alloys = 50
+        }
+    }
+    #通常不能拆除
+    dismantle_time = 360
+    dismantle_potential = { always = no }
+    dismantle_possible = { always = no }
+    #升级
+    potential = { always = yes }
+    #悬浮提示
+    custom_tooltip = yuanheng_xinggui_1_xfms
+    #加成挂载
+    on_build_complete = {
+        set_star_flag = conduit_excluded
+        fromfrom.planet = {
+            add_modifier = {
+                modifier = yuanheng_xinggui_1_xz
+                days = -1
+            }
+            set_planet_flag = has_megastructure
+            if = {
+                limit = {
+                    has_orbital_station = yes
+                }
+                orbital_station = {
+                    dismantle = yes
+                }
+            }
+        }
+    }
+    #升级需要
+    upgrade_from = {
+        yuanheng_xinggui_4
+    }
+    prerequisites = { tech_mega_engineering }
+    country_modifier = {
+        add_base_country_intel = 20
+        ship_windup_mult = -0.2
+        intel_decryption_add = 10
+        country_physics_research_produces_mult = 0.5
+        country_society_research_produces_mult = 0.5
+        country_engineering_research_produces_mult = 0.5
+        country_unity_produces_mult = 0.5
+    }
+}
+yuanheng_xinggui_2 = {
+    #实体模型
+    entity = "yuanheng_xinggui_2_mx"
+    construction_entity = "yuanheng_xinggui_2_mx"
+    portrait = "GFX_megastructure_construction_background"
+    #模型位置角度大小高度
+    entity_offset = { x = 0.1 y = 0.1 }
+    rotate_to_center = no
+    scale_offset = yes
+    place_entity_on_planet_plane = yes
+    #show_in_outliner = no
+    #资源判断
+    use_planet_resource = yes
+    #花费
+    build_time = 1080
+    resources = {
+        category = megastructures
+        cost = {
+            unity = 1000
+            alloys = 20000
+            sr_dark_matter = 5000
+        }
+        upkeep = {
+            alloys = 100
+        }
+    }
+    #通常不能拆除
+    dismantle_time = 360
+    dismantle_potential = { always = no }
+    dismantle_possible = { always = no }
+    #不可建造
+    potential = { always = yes }
+    #悬浮提示
+    custom_tooltip = yuanheng_xinggui_2_xfms
+    #加成挂载
+    on_build_complete = {
+        set_star_flag = conduit_excluded
+        fromfrom.planet = {
+            remove_modifier = "yuanheng_xinggui_1_xz"
+            add_modifier = {
+                modifier = yuanheng_xinggui_2_xz
+                days = -1
+            }
+        }
+    }
+    #升级需要
+    upgrade_from = {
+        yuanheng_xinggui_1
+    }
+    prerequisites = { tech_mega_engineering }
+    country_modifier = {
+        add_base_country_intel = 50
+        ship_windup_mult = -0.3
+        intel_decryption_add = 20
+        country_physics_research_produces_mult = 1
+        country_society_research_produces_mult = 1
+        country_engineering_research_produces_mult = 1
+        country_unity_produces_mult = 1
+    }
+}
+yuanheng_xinggui_3 = {
+    #实体模型
+    entity = "yuanheng_xinggui_3_mx"
+    construction_entity = "yuanheng_xinggui_3_mx"
+    portrait = "GFX_yuanheng_xinggui"
+    #模型位置角度大小高度
+    entity_offset = { x = 0.1 y = 0.1 }
+    rotate_to_center = no
+    scale_offset = yes
+    place_entity_on_planet_plane = yes
+    #show_in_outliner = no
+    #资源判断
+    use_planet_resource = yes
+    #花费
+    build_time = 3
+    resources = {
+        category = megastructures
+        cost = {
+            unity = 200
+            alloys = 500
+            sr_dark_matter = 100
+        }
+        upkeep = {
+            alloys = 10
+        }
+    }
+    #通常不能拆除
+    dismantle_time = 360
+    dismantle_potential = { always = no }
+    dismantle_possible = { always = no }
+    #不可建造
+    potential = { always = yes }
+    #悬浮提示
+    custom_tooltip = yuanheng_xinggui_3_xfms
+    #加成挂载
+    on_build_complete = {
+        set_star_flag = conduit_excluded
+        fromfrom.planet = {
+            remove_modifier = "yuanheng_xinggui_2_xz"
+            add_modifier = {
+                modifier = yuanheng_xinggui_3_xz
+                days = -1
+            }
+        }
+    }
+    #升级需要
+    upgrade_from = {
+        yuanheng_xinggui_2
+    }
+    prerequisites = { tech_dyson_sphere }
+    country_modifier = {
+        add_base_country_intel = 100
+        ship_windup_mult = -0.5
+        intel_decryption_add = 50
+        country_physics_research_produces_mult = 2
+        country_society_research_produces_mult = 2
+        country_engineering_research_produces_mult = 2
+        country_unity_produces_mult = 2
+    }
+}
+
+#失落帝国的损坏巨构
+yongjiu_sunhui_de_xijie_daji= {
+    entity = "yongjiu_sunhui_de_xijie_daji_mx"
+    portrait = "GFX_megastructure_construction_background"
+    potential = {
+        always = no
+    }
+}
+yongheng_cunzai_sunshang_zhongyang_chuliqi = {
+    entity = "dyson_swarm_phase_2_entity"
+    portrait = "GFX_megastructure_construction_background"
+    potential = { always = no }
+}
+yongheng_zhongyang_chuliqi = {
+    entity = "dyson_swarm_phase_3_entity"
+    portrait = "GFX_megastructure_dyson_swarm_background"
+    potential = { always = no }
+}
+
+#DEBUG巨构
+shaobing_zhenlie_debugqian = {
+    entity = "spy_orb_destroyed_entity"
+    portrait = "GFX_megastructure_spy_orb_background"
+
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -15 y = -15 }
+
+    potential = {
+        always = no
+    }
+}
+shaobing_zhenlie_debug = {
+    entity = "spyorb_phase_04_entity"
+    construction_entity = "spyorb_phase_04_construction_entity"
+    portrait = "GFX_megastructure_spy_orb_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -15 y = -15 }
+    build_time = 1
+    resources = {
+        category = megastructures
+        upkeep = {
+            energy = 100
+        }
+    }
+    upgrade_from = {
+        shaobing_zhenlie_debugqian
+    }
+    on_build_start = {
+        fromfrom = {
+            set_graphical_culture = root.from
+        }
+    }
+    on_build_complete = {
+        every_system_ambient_object = {
+            limit = {
+                OR = {
+                    is_ambient_object_type = large_debris_object
+                    is_ambient_object_type = medium_debris_01_object
+                    is_ambient_object_type = medium_debris_02_object
+                    is_ambient_object_type = small_debris_object
+                }
+            }
+            destroy_ambient_object = this
+        }
+        owner = {
+            set_country_flag = has_built_or_repaired_megastructure
+            country_event = { id = utopia.2015 }
+        }
+    }
+    country_modifier = {
+        add_base_country_intel = 40
+        ship_windup_mult = -0.2
+        intel_decryption_add = 2
+    }
+}

@@ -1,0 +1,7 @@
+#物种注册_小类别
+shouerniang_set = {
+    #引入注册
+    species_class = shouerniang
+    #引入肖像
+    portraits = { shouerniang_00 }
+}

@@ -1,0 +1,343 @@
+namespace = anquanqv
+#安全区事件
+country_event = {
+    id = anquanqv.1
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1t"
+    desc = "anquanqv.1d"
+    immediate = { }
+    option = {
+        name = "anquanqv.1.a"
+        country_event = { id = anquanqv.2 days = 0 }
+    }
+    option = {
+        name = "anquanqv.1.b"
+        country_event = { id = anquanqv.3 days = 0 }
+    }
+    option = {
+        name = "anquanqv.1.c"
+        country_event = { id = anquanqv.4 days = 0 }
+    }
+}
+
+country_event = {
+    id = anquanqv.2
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.a"
+    desc = "anquanqv.2d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = chaoji_hengxingxi_hengxing
+            }
+            while = { count = 50 add_deposit = d_physics_10 }
+            while = { count = 50 add_deposit = d_society_10 }
+            while = { count = 50 add_deposit = d_engineering_10 }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.1 days = 0 }
+    }
+}
+country_event = {
+    id = anquanqv.3
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.b"
+    desc = "anquanqv.3d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        owner = {
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.1 days = 0 }
+    }
+    option = {
+        name = "anquanqv.2.c"
+        owner = {
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            planet_event = { id = yongheng_debug.4 days = 1 }
+        }
+    }
+}
+country_event = {
+    id = anquanqv.4
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.c"
+    desc = "anquanqv.4d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        owner_species = {
+            save_event_target_as = this_wuzui_shifang
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = yongheng_homeworld
+            }
+            create_pop_group = {
+                species = event_target:this_wuzui_shifang
+                size = 1000
+            }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.1 days = 0 }
+    }
+    option = {
+        name = "anquanqv.2.c"
+        owner_species = {
+            save_event_target_as = this_wuzui_shifang
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = yongheng_homeworld
+            }
+            create_pop_group = {
+                species = event_target:this_wuzui_shifang
+                size = 1000
+            }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            planet_event = { id = yongheng_debug.4 days = 1 }
+        }
+    }
+}
+#==========分界线==========#
+#安全区（系外版）
+country_event = {
+    id = anquanqv.11
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.11t"
+    desc = "anquanqv.11d"
+    immediate = { }
+    option = {
+        name = "anquanqv.1.a"
+        country_event = { id = anquanqv.12 days = 0 }
+    }
+    option = {
+        name = "anquanqv.1.b"
+        country_event = { id = anquanqv.13 days = 0 }
+    }
+    option = {
+        name = "anquanqv.1.d"
+        country_event = { id = anquanqv.14 days = 0 }
+    }
+}
+country_event = {
+    id = anquanqv.12
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.a"
+    desc = "anquanqv.12d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = xiwai_hexin_hengxing
+            }
+            while = { count = 100 add_deposit = d_physics_10 }
+            while = { count = 100 add_deposit = d_society_10 }
+            while = { count = 100 add_deposit = d_engineering_10 }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.1 days = 0 }
+    }
+}
+country_event = {
+    id = anquanqv.13
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.b"
+    desc = "anquanqv.13d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        owner = {
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.11 days = 0 }
+    }
+    option = {
+        name = "anquanqv.2.c"
+        owner = {
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = 120
+                min = 100000
+                max = 100000000
+            }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            planet_event = { id = yongheng_debug.4 days = 1 }
+        }
+    }
+}
+country_event = {
+    id = anquanqv.14
+    is_triggered_only = yes
+    picture = GFX_evt_board_meeting
+    title = "anquanqv.1.d"
+    desc = "anquanqv.14d"
+    immediate = { }
+    option = {
+        name = "anquanqv.2.a"
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            carrier_event = { id = planet_destruction.200 days = 0 }
+        }
+        owner = {
+            add_monthly_resource_mult = {
+                resource = unity
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+        }
+    }
+    option = {
+        name = "anquanqv.2.b"
+        country_event = { id = anquanqv.11 days = 0 }
+    }
+    option = {
+        name = "anquanqv.2.c"
+        owner = {
+            add_monthly_resource_mult = {
+                resource = unity
+                value = 120
+                min = 10000
+                max = 10000000
+            }
+        }
+        random_galaxy_planet = {
+            limit = {
+                has_planet_flag = anquanqv
+            }
+            planet_event = { id = yongheng_debug.4 days = 1 }
+        }
+    }
+}

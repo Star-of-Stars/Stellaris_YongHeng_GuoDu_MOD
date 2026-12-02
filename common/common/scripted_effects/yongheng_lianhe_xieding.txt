@@ -1,0 +1,18 @@
+#创建萌幻群星联合协定
+mhqx_lhxd_libang_chuangjian = {
+    random_country = {
+        limit = {
+            has_country_flag = xiwai_wanjia
+        }
+        save_global_event_target_as = mhqx_lhxd_libang_lingxiu
+        join_alliance = {
+            who = event_target:yongheng_mhqx_lhxy_jicheng_qibiao
+            name = "menghuan_qunxing_lianhe_xieding"
+            override_requirements = yes
+        }set_federation_leader = this
+        federation = {
+            set_federation_type = "lianhe_xieding"
+            save_global_event_target_as = mhqx_lhxd_libang_qibiao
+        }
+    }
+}

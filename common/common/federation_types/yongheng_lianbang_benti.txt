@@ -1,0 +1,107 @@
+#联邦本体
+lianhe_xieding = {
+    #基础情报
+    base_intel = 100
+    #图标
+    icon = "GFX_lianhe_xieding_lianbang"
+    #房间:gfx/interface/federation/lianhe_xieding_bg.dds（861*219）
+    #条件
+    potential = {
+        has_origin = origin_yinianyongheng
+        is_ai = no
+        NOT = { is_country_type = fallen_empire }
+        NOT = { is_country_type = awakened_fallen_empire }
+    }
+    #舰船限制
+    ownership_limits = default
+    #加入限制
+    allow = {
+        federation_check_for_subject_trigger = yes
+        custom_tooltip = {
+            fail_text = requires_actor_not_barbaric_despoilers
+            NOT = { has_valid_civic = civic_barbaric_despoilers }
+        }
+    }
+    #等级
+    levels = {
+        level_1 = {
+            experience = 500
+            perks = {
+                tuanjie_yixin
+            }
+        }
+
+        level_2 = {
+            experience = 1000
+            perks = {
+                gongtong_zhixiang
+                gaoxiao_diaodu
+                zhongyang_jiquan
+            }
+        }
+
+        level_3 = {
+            experience = 2000
+            perks = {
+                wuzhong_shengyou
+                zhanzheng_zichan
+                pengyou_dejiu
+            }
+        }
+
+        level_4 = {
+            experience = 4000
+            perks = {
+                zhanlue_sheshi
+                ziji_zizu
+                gaodeng_xingji_xinghao
+            }
+        }
+
+        level_5 = {
+            perks = {
+                tianming_jiding
+                xinghe_shouwang
+                guofang_dixian
+            }
+        }
+    }
+    on_create = {
+        #移除冷却
+        remove_federation_flag = enable_federation_cooldowns
+        #联邦集权
+        set_federation_law = centralization_minimal
+        #联邦轮换
+        set_federation_law = succession_type_strongest
+        #任期
+        set_federation_law = succession_term_years_40
+        #舰队贡献
+        set_federation_law = fleet_contribution_none
+        #舰队管理
+        set_federation_law = federation_build_fleets_only_leader
+        #投票权重
+        set_federation_law = vote_weight_diplomatic
+        #宣战
+        set_federation_law = declare_war_president_vote
+        #新成员
+        set_federation_law = invite_members_president_vote
+        #驱逐
+        set_federation_law = kick_members_president_vote
+        #移民
+        set_federation_law = free_migration_no
+        #独立外交协定
+        set_federation_law = treaties_separate_yes
+        #自动商贸
+        set_federation_law = commercial_pact_no
+        #自动科研协定
+        set_federation_law = research_pact_no
+        #允许附庸加入
+        set_federation_law = allow_subjects_to_join_yes
+        #官方思潮
+        set_federation_law = official_ideology_no
+        #标记：开始冷却
+        set_federation_flag = enable_federation_cooldowns
+    }
+    #ai加入意愿
+    ai_weight = { base = 100 }
+}

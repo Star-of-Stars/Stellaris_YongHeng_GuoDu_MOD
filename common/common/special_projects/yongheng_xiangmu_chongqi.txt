@@ -1,0 +1,228 @@
+#文明存续项目重启——复活失落帝国
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_01"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 180
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = { shipclass_constructor = 1 }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.204 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_02"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 360
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = {
+        shipclass_constructor = 1
+        shipclass_science_ship = 1
+        leader = scientist
+    }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.205 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_03"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 180
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = { shipclass_constructor = 1 }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.206 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_04"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 180
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = { shipclass_constructor = 1 }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.207 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_05"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 180
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = { shipclass_constructor = 1 }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.208 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_06"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 360
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = {
+        shipclass_constructor = 1
+        shipclass_science_ship = 1
+        leader = scientist
+    }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.210 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_07"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 360
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = {
+        shipclass_constructor = 1
+        shipclass_science_ship = 1
+        leader = scientist
+    }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.211 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_08"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 360
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = {
+        shipclass_constructor = 1
+        shipclass_science_ship = 1
+        leader = scientist
+    }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.212 days = 0 } }
+    }
+}
+special_project = {
+    key = "FUHUO_SHILUO_DIGUO_XM_09"
+    #归属事件链
+    event_chain = fuhuo_shiluo_diguo
+    #科研消耗
+    tech_department = physics_technology
+    cost = 0
+    #时间消耗
+    days_to_research = 720
+    #图片
+    picture = "GFX_evt_landing_ship"
+    icon = "gfx/interface/icons/situation_log/situation_log_federation.dds"
+    #类型：国家
+    event_scope = ship_event
+    #位置
+    location = yes
+    #要求
+    requirements = {
+        shipclass_constructor = 1
+        shipclass_science_ship = 1
+        leader = scientist
+    }
+    #成功事件
+    on_success = {
+        owner = { country_event = { id = shijianl_zhichi.216 days = 0 } }
+    }
+}

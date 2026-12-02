@@ -1,0 +1,44 @@
+#帝国好感度（关系）
+opinion_caijue_shouhaizhe = {
+    #变化
+    opinion = {
+        base = -800
+    }
+    #可否叠加
+    accumulative = yes
+    #变化极限
+    min = -4000
+    #随时间减弱
+    decay = {
+        base = 10
+    }
+}
+
+opinion_chongsu_shouhaizhe = {
+    #变化
+    opinion = {
+        base = -500
+    }
+    #可否叠加
+    accumulative = yes
+    #变化极限
+    min = -2000
+    #随时间减弱
+    decay = {
+        base = 5
+    }
+}
+
+opinion_shixi_moshengren = {
+    opinion = { base = 500 }
+    accumulative = yes
+    max = 500
+    decay = { base = 0 }
+}
+
+opinion_womenshi_tongzhi = {
+    opinion = { base = 1500 }
+    accumulative = yes
+    max = 1500
+    decay = { base = 0 }
+}

@@ -1,0 +1,405 @@
+namespace = lianbang_jicheng
+#萌幻群星联合协定集成
+country_event = {#切换职能
+    id = lianbang_jicheng.1
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.1.t"
+    desc = "lianbang_jicheng.1.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    trigger = {
+        has_country_flag = yongheng_mhqx_lhxd_jicheng_flag
+        from = { is_country_type = mhqx_lhxd_jicheng }
+        NOT = { has_active_event = { lianbang_jicheng.1 } }
+    }
+    option = {
+        name = "lingxiu.11a"
+        default_hide_option = yes
+    }
+    option = {
+        name = "lianbang_jicheng.1b"
+        hidden_effect = { country_event = { id = lianbang_jicheng.2 } }
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.2
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.1.t"
+    desc = "lianbang_jicheng.2.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    option = {
+        name = "lianbang_jicheng.2a"
+        default_hide_option = yes
+    }
+    option = {
+        name = "lianbang_jicheng.2b"
+        hidden_effect = { country_event = { id = lianbang_jicheng.10 } }
+    }
+    option = {
+        name = "lianbang_jicheng.2c"
+        hidden_effect = { country_event = { id = lianbang_jicheng.20 } }
+    }
+    option = {
+        name = "lianbang_jicheng.2d"
+        hidden_effect = { country_event = { id = lianbang_jicheng.30 } }
+    }
+    option = {
+        name = "lianbang_jicheng.2e"
+        hidden_effect = { country_event = { id = lianbang_jicheng.40 } }
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.10
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.2b"
+    desc = "lianbang_jicheng.10.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    option = {
+        name = "lianbang_jicheng.10a"
+        hidden_effect = { country_event = { id = lianbang_jicheng.2 } }
+    }
+    option = {
+        name = "lianbang_jicheng.10b"
+        country_event = { id = lianbang_jicheng.11 }
+    }
+}
+country_event = {
+    id = lianbang_jicheng.11
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = ai_invasion_defeated
+        event_target:final_machine_world_destroyer = { set_country_flag = does_not_compute }
+        event_target:final_machine_world_destroyer = { set_country_flag = with_great_power_achievement }
+        event_target:final_machine_world_destroyer = { save_event_target_as = final_machine_world_player_destroyer }
+        if = {
+            limit = {
+                exists = event_target:final_machine_world_player_destroyer
+            }
+            event_target:final_machine_world_player_destroyer = {
+                country_event = { id = crisis.2481 days = 10 random = 10 }
+            }
+        }
+        remove_global_flag = synth_terror
+        remove_global_flag = ai_ghost_signal
+        remove_global_flag = ai_invasion_ongoing
+        solar_system = {
+            random_system_ambient_object = {
+                limit = { has_ambient_object_flag = contingency_system_effect_2 }
+                destroy_ambient_object = this
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_1 }
+            remove_notification_modifier = ghost_signal_1
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_1" }
+                remove_modifier = "pop_ghost_signal_1"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_1"
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_2 }
+            remove_notification_modifier = ghost_signal_2
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_2" }
+                remove_modifier = "pop_ghost_signal_2"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_2"
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_3 }
+            remove_notification_modifier = ghost_signal_3
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_3" }
+                remove_modifier = "pop_ghost_signal_3"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_3"
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_4 }
+            remove_notification_modifier = ghost_signal_4
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_4" }
+                remove_modifier = "pop_ghost_signal_4"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_4"
+            }
+        }
+        every_country = {
+            limit = { has_notification_modifier = ghost_signal_5 }
+            remove_notification_modifier = ghost_signal_5
+            every_owned_pop_group = {
+                limit = { has_modifier = "pop_ghost_signal_5" }
+                remove_modifier = "pop_ghost_signal_5"
+            }
+            every_controlled_ship = {
+                limit = {
+                    has_sapient_combat_computer = yes
+                }
+                remove_modifier = "ship_ghost_signal_5"
+            }
+        }
+        every_country = {
+            limit = { has_event_chain = "ai_crisis_chain" }
+            end_event_chain = "ai_crisis_chain"
+        }
+        every_country = {
+            limit = { has_special_project = SYNTH_INFILTRATION_PROJECT }
+            abort_special_project = { type = SYNTH_INFILTRATION_PROJECT }
+        }
+        every_country = {
+            limit = { has_modifier = unity_reduction_crisis_2204 }
+            remove_modifier = unity_reduction_crisis_2204
+        }
+        random_country = { observer_event = { id = observer.51 } }
+        every_country = {
+            limit = {
+                OR = {
+                    is_country_type = default
+                    is_country_type = fallen_empire
+                    is_country_type = awakened_fallen_empire
+                }
+            }
+            country_event = { id = yongheng_debug.103 }
+            every_owned_planet = {
+                limit = { has_modifier = synth_planet_paranoia }
+                remove_modifier = synth_planet_paranoia
+            }
+        }
+        every_country = {
+            limit = {
+                is_fallen_empire_machine = yes
+            }
+            country_event = { id = fallen_machine_empire.3 days = 1 }
+        }
+        random_country = {
+            limit = { is_country_type = ai_empire }
+            destroy_country = yes # Destroy the Contingency
+            # should end their purges too
+        }
+        remove_global_flag = galactic_crisis_recently_fired
+        if = {
+            limit = {
+                has_global_flag = galactic_crisis_early_defeat_tracker_1
+            }
+            remove_global_flag = galactic_crisis_early_defeat_tracker_1
+            multiply_crisis_strength = 1.5
+        }
+        else_if = {
+            limit = {
+                has_global_flag = galactic_crisis_early_defeat_tracker_2
+            }
+            remove_global_flag = galactic_crisis_early_defeat_tracker_2
+            multiply_crisis_strength = 1.25
+        }
+        end_crisis = yes
+        if = {
+            limit = {
+                any_country = {
+                    has_event_chain = defender_of_the_galaxy_ending_chain
+                }
+            }
+            every_country = {
+                limit = {
+                    has_event_chain = defender_of_the_galaxy_ending_chain
+                }
+                add_event_chain_counter = {
+                    event_chain = "defender_of_the_galaxy_ending_chain"
+                    counter = "crisis_defeated"
+                    amount = 1
+                }
+            }
+        }
+
+        event_target:final_machine_world_destroyer = { set_country_flag = final_machine_world_destroyed }
+
+        # Cybrex
+        if = {
+            limit = {
+                has_global_flag = cybrex_resurface
+                NOT = { has_global_flag = cybrex_destroyed }
+            }
+            random_country = {
+                limit = { is_country_type = cybrex_empire }
+
+                # Cybrex recall expeditionary fleets
+                every_country = {
+                    limit = { has_country_flag = cybrex_donation }
+                    country_event = { id = crisis.2474 days = 20 random = 30 }
+                }
+
+                # Cybrex Depart Galaxy
+                country_event = { id = crisis.2406 days = 360 random = 800 }
+
+            }
+        }
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.20
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.2c"
+    desc = "lianbang_jicheng.10.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    option = {
+        name = "lianbang_jicheng.10a"
+        hidden_effect = { country_event = { id = lianbang_jicheng.2 } }
+    }
+    option = {
+        name = "lianbang_jicheng.10b"
+        country_event = { id = lianbang_jicheng.21 }
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.21
+    is_triggered_only = yes
+    hide_window = yes
+    immediate = {
+        set_global_flag = extradimensional_first_portal_destroyed
+        remove_point_of_interest = extradimensional_invasion_poi.1
+        set_global_flag = extradimensional_second_portal_destroyed
+        remove_point_of_interest = extradimensional_invasion_poi.2
+        set_global_flag = extradimensional_third_portal_destroyed
+        remove_point_of_interest = extradimensional_invasion_poi.3
+        set_country_flag = extradimensionals_expunged
+        random_system = {
+            limit = { has_star_flag = extradimensional_origin_system }
+            random_system_ambient_object = {
+                limit = { has_ambient_object_flag = extradimensional_system_effect_2 }
+                destroy_ambient_object = this
+            }
+        }
+        random_system = {
+            limit = { has_star_flag = extradimensional_origin_system }
+            random_system_ambient_object = {
+                limit = { has_ambient_object_flag = extradimensional_system_effect_2 }
+                destroy_ambient_object = this
+            }
+        }
+        random_system = {
+            limit = { has_star_flag = extradimensional_third_portal_system }
+            random_system_ambient_object = {
+                limit = { has_ambient_object_flag = extradimensional_system_effect_2 }
+                destroy_ambient_object = this
+            }
+        }
+        stop_crisis_sound = yes
+        country_event = { id = crisis.1250 days = 10 random = 10 }
+        set_country_flag = with_great_power_achievement
+        every_country = {
+            limit = {
+                OR = {
+                    is_country_type = extradimensional
+                    is_country_type = extradimensional_2
+                    is_country_type = extradimensional_3
+                }
+            }
+            every_owned_fleet = {
+                delete_fleet = this
+            }
+            every_owned_leader = {
+                kill_leader = {
+                    show_notification = no
+                }
+            }
+            destroy_country = yes
+        }
+        every_country = {
+            limit = {
+                has_event_chain = defender_of_the_galaxy_ending_chain
+            }
+            add_event_chain_counter = {
+                event_chain = "defender_of_the_galaxy_ending_chain"
+                counter = "crisis_defeated"
+                amount = 1
+            }
+        }end_crisis = yes
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.30
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.2d"
+    desc = "lianbang_jicheng.10.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    option = {
+        name = "lianbang_jicheng.10a"
+        hidden_effect = { country_event = { id = lianbang_jicheng.2 } }
+    }
+    option = {
+        name = "lianbang_jicheng.10b"
+        every_country = {
+            limit = { is_country_type = swarm }
+            country_event = { id = crisis.210 }
+            every_owned_fleet = { delete_fleet = this }
+            destroy_country = yes
+        }
+    }
+}
+country_event = {#切换职能
+    id = lianbang_jicheng.40
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "lianbang_jicheng.2e"
+    desc = "lianbang_jicheng.40.d"
+    picture_event_data = {
+        room = galactic_custodian_room
+    }
+    option = {
+        name = "lianbang_jicheng.10a"
+        hidden_effect = { country_event = { id = lianbang_jicheng.2 } }
+    }
+    option = {
+        name = "lianbang_jicheng.10b"
+        country_event = { id = yongheng_debug.100 }
+    }
+    option = {
+        name = "lianbang_jicheng.40c"
+        every_country = {
+            limit = {
+                is_synth_queen_country_type = yes
+            }
+            random_situation = {
+                limit = {
+                    is_situation_type = situation_synth_queen_doomclock
+                }
+                destroy_situation = this
+            }
+        }
+    }
+}

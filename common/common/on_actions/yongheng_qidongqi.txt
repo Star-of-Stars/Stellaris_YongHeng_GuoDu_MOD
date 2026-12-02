@@ -1,0 +1,42 @@
+empire_init_capital_colony = {#首都殖民地初始化
+    events = {
+        xiwai_xingxi.1
+    }
+}
+on_game_start_country = {#游戏开始时
+    events = {
+        xiwai_xingxi.3
+        xiwai_xingxi.2
+    }
+}
+on_press_begin = {#按下开始
+    events = {
+        yongheng_debug.3
+    }
+}
+on_colony_added = {#殖民地添加时
+    events = {
+        jiayuan_chongjian.4
+    }
+}
+on_colonized = {#殖民地化时
+    events = {
+        xunhuan_chufa.1
+    }
+}
+on_monthly_pulse = {#月脉冲
+    events = {
+        yongheng_debug.13
+    }
+}
+on_leader_death = {#领袖死亡
+    events = {
+        lingxiu.12
+    }
+}
+on_custom_diplomacy = {#自定义外交事件
+    events = {
+        lingxiu.11
+        lianbang_jicheng.1
+    }
+}

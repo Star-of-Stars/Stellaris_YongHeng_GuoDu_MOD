@@ -1,0 +1,268 @@
+#战列舰
+ship_section_template = {#10X
+    key = "BB_JIZHOU_JIANSHOU"
+    ship_size = battleship
+    fits_on_slot = bow
+    should_draw_components = yes
+    #模型
+    entity = "battleship_bow_XL1_entity"
+    icon = "GFX_ship_part_core_bow"
+    ai_tags = { artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=10X
+    component_slot = {
+        name = "EXTRA_LARGE_01"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_01"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_02"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_02"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_03"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_03"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_04"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_04"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_05"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_05"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_06"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_06"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_07"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_07"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_08"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_08"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_09"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_09"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_10"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_10"
+    }
+    #防御功能槽位
+    large_utility_slots = 20
+    medium_utility_slots = 0
+    small_utility_slots = 0
+    aux_utility_slots = 0
+    #科技
+    prerequisites = { tech_hull_brane_extend }
+    #资源消耗
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 6400
+        }
+    }
+}
+
+ship_section_template = {#10L 5P
+    key = "BB_ZHANGJIA_HEXIN"
+    ship_size = battleship
+    fits_on_slot = mid
+    should_draw_components = yes
+    entity = "battleship_mid_L3_entity"
+    icon = "GFX_ship_part_core_mid"
+    ai_tags = { artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=10L5P
+    component_slot = {
+        name = "LARGE_GUN_01"
+        template = "large_turret"
+        locatorname = "large_gun_01"
+    }
+    component_slot = {
+        name = "LARGE_GUN_02"
+        template = "large_turret"
+        locatorname = "large_gun_02"
+    }
+    component_slot = {
+        name = "LARGE_GUN_03"
+        template = "large_turret"
+        locatorname = "large_gun_03"
+    }
+    component_slot = {
+        name = "LARGE_GUN_04"
+        template = "large_turret"
+        locatorname = "large_gun_04"
+    }
+    component_slot = {
+        name = "LARGE_GUN_05"
+        template = "large_turret"
+        locatorname = "large_gun_05"
+    }
+    component_slot = {
+        name = "LARGE_GUN_06"
+        template = "large_turret"
+        locatorname = "large_gun_06"
+    }
+    component_slot = {
+        name = "LARGE_GUN_07"
+        template = "large_turret"
+        locatorname = "large_gun_07"
+    }
+    component_slot = {
+        name = "LARGE_GUN_08"
+        template = "large_turret"
+        locatorname = "large_gun_08"
+    }
+    component_slot = {
+        name = "LARGE_GUN_09"
+        template = "large_turret"
+        locatorname = "large_gun_09"
+    }
+    component_slot = {
+        name = "LARGE_GUN_10"
+        template = "large_turret"
+        locatorname = "large_gun_10"
+    }
+    component_slot = {
+        name = "SMALL_GUN_01"
+        template = "point_defence_turret"
+        locatorname = "small_gun_01"
+    }
+    component_slot = {
+        name = "SMALL_GUN_02"
+        template = "point_defence_turret"
+        locatorname = "small_gun_02"
+    }
+    component_slot = {
+        name = "SMALL_GUN_03"
+        template = "point_defence_turret"
+        locatorname = "small_gun_03"
+    }
+    component_slot = {
+        name = "SMALL_GUN_04"
+        template = "point_defence_turret"
+        locatorname = "small_gun_04"
+    }
+    component_slot = {
+        name = "SMALL_GUN_05"
+        template = "point_defence_turret"
+        locatorname = "small_gun_05"
+    }
+    large_utility_slots = 20
+    prerequisites = { tech_hull_brane_extend }
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 6400
+        }
+    }
+}
+
+ship_section_template = {#15L
+    key = "BB_ZHONGPAO_JIANWEI"
+    ship_size = battleship
+    fits_on_slot = stern
+    should_draw_components = yes
+    entity = "battleship_stern_L1_entity"
+    icon = "GFX_ship_part_core_stern"
+    ai_tags = { artillery }
+    ai_weight = { weight = 100 }
+    #武器槽位=15L
+    component_slot = {
+        name = "LARGE_GUN_01"
+        template = "large_turret"
+        locatorname = "large_gun_01"
+    }
+    component_slot = {
+        name = "LARGE_GUN_02"
+        template = "large_turret"
+        locatorname = "large_gun_02"
+    }
+    component_slot = {
+        name = "LARGE_GUN_03"
+        template = "large_turret"
+        locatorname = "large_gun_03"
+    }
+    component_slot = {
+        name = "LARGE_GUN_04"
+        template = "large_turret"
+        locatorname = "large_gun_04"
+    }
+    component_slot = {
+        name = "LARGE_GUN_05"
+        template = "large_turret"
+        locatorname = "large_gun_05"
+    }
+    component_slot = {
+        name = "LARGE_GUN_06"
+        template = "large_turret"
+        locatorname = "large_gun_06"
+    }
+    component_slot = {
+        name = "LARGE_GUN_07"
+        template = "large_turret"
+        locatorname = "large_gun_07"
+    }
+    component_slot = {
+        name = "LARGE_GUN_08"
+        template = "large_turret"
+        locatorname = "large_gun_08"
+    }
+    component_slot = {
+        name = "LARGE_GUN_09"
+        template = "large_turret"
+        locatorname = "large_gun_09"
+    }
+    component_slot = {
+        name = "LARGE_GUN_10"
+        template = "large_turret"
+        locatorname = "large_gun_10"
+    }
+    component_slot = {
+        name = "LARGE_GUN_11"
+        template = "large_turret"
+        locatorname = "large_gun_11"
+    }
+    component_slot = {
+        name = "LARGE_GUN_12"
+        template = "large_turret"
+        locatorname = "large_gun_12"
+    }
+    component_slot = {
+        name = "LARGE_GUN_13"
+        template = "large_turret"
+        locatorname = "large_gun_13"
+    }
+    component_slot = {
+        name = "LARGE_GUN_14"
+        template = "large_turret"
+        locatorname = "large_gun_14"
+    }
+    component_slot = {
+        name = "LARGE_GUN_15"
+        template = "large_turret"
+        locatorname = "large_gun_15"
+    }
+    large_utility_slots = 10
+    aux_utility_slots = 10
+    prerequisites = { tech_hull_brane_extend }
+    resources = {
+        category = ship_sections
+        cost = {
+            alloys = 6400
+        }
+    }
+}

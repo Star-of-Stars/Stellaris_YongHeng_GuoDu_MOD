@@ -1,0 +1,179 @@
+#核心恒星系
+hexinxingxi = {
+    name = hexinxingxi
+    class = sc_a
+    flags = { xingxi_1 }
+
+    init_effect = {
+        every_system_planet = {
+            prevent_anomaly = yes
+        }
+        every_system_planet = {
+            clear_deposits = yes
+        }
+        spawn_megastructure = {
+            type = orbital_ring_ruined
+            planet = event_target:zijianxinxi_shielded_huaihuan
+        }
+        spawn_megastructure = {
+            type = orbital_ring_ruined
+            planet = event_target:chaoji_xingxi_homeworld
+        }
+        event_target:zheyue_hexing_hengxing = {
+            solar_system = {
+                spawn_megastructure = {
+                    type = zheyue_xingmen
+                    orbit_distance = 30
+                    orbit_angle = 225
+                }
+            }
+        }
+        save_global_event_target_as = hexing_hengxingxi
+    }
+    #主恒星
+    planet = {
+        name = tianshu
+        class = pc_a_star
+        orbit_distance = 0
+        orbit_angle = 0
+        size = 25
+        has_ring = no
+        init_effect = {
+            set_planet_flag = xiwai_hexin_hengxing
+            save_global_event_target_as = zheyue_hexing_hengxing
+        }
+    }
+    #安全区屏障星球
+    planet = {
+        name = anquanqv
+        class = pc_gaia
+        orbit_distance = 40
+        orbit_angle = 180
+        size = 50
+        has_ring = no
+        flags = { ruined_orbital_ring_planet }
+        init_effect = {
+            set_planet_flag = anquanqv
+            prevent_anomaly = yes
+            save_global_event_target_as = zijianxinxi_shielded_huaihuan
+        }
+    }
+    #盖亚母星
+    #1天后触发延迟事件 yongheng_debug.1，游戏完全初始化后添加一产区划
+    planet = {
+        class = pc_gaia
+        orbit_distance = 0
+        orbit_angle = 180
+        size = 50
+        has_ring = no
+        flags = { ruined_orbital_ring_planet }
+        init_effect = {
+            set_planet_flag = yongheng_homeworld
+            set_planet_flag = xiwai_xingxi
+            prevent_anomaly = yes
+            save_global_event_target_as = chaoji_xingxi_homeworld
+            save_global_event_target_as = xiwai_xingxi
+            planet_event = { id = yongheng_debug.9 days = 1 }
+        }
+    }
+    #距离90：24个行星，全部绝对距离90，绝对角度0~345每15°一个
+    #第 一 个：相对距离90，相对角度0
+    #其余23个：相对距离90，相对角度15
+    planet = { name = A1  class = pc_volcanic        orbit_distance = 50 orbit_angle = 0  size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi01} }
+    planet = { name = B01 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi09} }
+    planet = { name = B02 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi10} }
+    planet = { name = A2  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi02} }
+    planet = { name = B03 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi11} }
+    planet = { name = B04 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi12} }
+    planet = { name = A3  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi03} }
+    planet = { name = B05 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi13} }
+    planet = { name = B06 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi14} }
+    planet = { name = A4  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi04} }
+    planet = { name = B07 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi15} }
+    planet = { name = B08 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi16} }
+    planet = { name = A5  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi05} }
+    planet = { name = B09 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi17} }
+    planet = { name = B10 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi18} }
+    planet = { name = A6  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi06} }
+    planet = { name = B11 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi19} }
+    planet = { name = B12 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi20} }
+    planet = { name = A7  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi07} }
+    planet = { name = B13 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi21} }
+    planet = { name = B14 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi22} }
+    planet = { name = A8  class = pc_volcanic        orbit_distance = 0 orbit_angle = 15 size = 36 has_ring = no init_effect = { planet_event = { id = yongheng_debug.2 days = 1 } } init_effect = { set_planet_flag = hexin_no_zhimingdi08} }
+    planet = { name = B15 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi23} }
+    planet = { name = B16 class = pc_ringworld_habitable orbit_distance = 0 orbit_angle = 15 size = 40 init_effect = { set_planet_flag = hexin_no_zhimingdi24} }
+    #外围星系控制系统
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 45 orbit_angle = 15 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai} }
+    planet = { name = "xingxi_kongzhi_xitong" class = pc_ringworld_tech_damaged orbit_distance = 0 orbit_angle = 10 size = 10 init_effect = { set_planet_flag = xingxi_chongzhi_canhai
+        while = { count = 5 create_ambient_object = { type = "medium_debris_01_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } }
+        while = { count = 5 create_ambient_object = { type = "medium_debris_02_object" entity_offset_height = { min = -0 max = -25 } location = this } last_created_ambient_object = { set_location = { target = prev distance = 15 angle = random } } } } }
+}

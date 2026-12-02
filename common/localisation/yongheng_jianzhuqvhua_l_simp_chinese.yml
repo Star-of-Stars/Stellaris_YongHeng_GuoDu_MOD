@@ -1,0 +1,39 @@
+﻿#建筑与区划
+l_simp_chinese:
+#==========建筑==========#
+#普通帝国
+  yongheng_zhiku:"智库"
+  yongheng_zhiku_desc:"战略研判机构，汇集各方信息推演局势，为帝国决策提供备选方案与风险评估。"
+  shengxi_tongchou_1:"生息调控站"
+  shengxi_tongchou_1_desc:"初级人口调控设施，协调基础抚育资源，为生息统筹官提供办公场地，小幅提升星球种群繁衍效率。"
+  shengxi_tongchou_2:"种群培育中心"
+  shengxi_tongchou_2_desc:"扩建的综合培育设施，配套观测与抚育模块，统筹资源调度，显著加速种群自然增长。"
+  shengxi_tongchou_3:"本源繁衍枢机"
+  shengxi_tongchou_3_desc:"帝国最高级的生息管控枢纽，根植文明本源，统筹全域种群抚育计划，最大化星球人口增殖潜力。"
+
+#失落帝国
+  #首府建筑
+  cunhu_shiluo_shoufu:"存护协议子线程"
+  cunhu_shiluo_shoufu_desc:"存护协议子线程是这个殖民地的控制中心。"
+  #普通
+  cunhu_shiluo_xietiao:"协调终端"
+  cunhu_shiluo_xietiao_desc:"一座先进的量子纠缠集线器，精确地处理并瞬间传输千万亿的信号。"
+
+#==========区化==========#
+#失落帝国
+  cunhu_shiluo_huanshij_zhuqvhua:"中枢区段"
+  cunhu_shiluo_huanshij_zhuqvhua_plural:"中枢区段"
+  cunhu_shiluo_huanshij_zhuqvhua_desc:"高效的区划填满了这个环形世界区段，无人机部署作业前，在这些集中区划中接受整修服务。"
+
+  cunhu_shiluo_jixieqiu_zhuqvhua:"中央枢纽"
+  cunhu_shiluo_jixieqiu_zhuqvhua_plural:"中央枢纽"
+  cunhu_shiluo_jixieqiu_zhuqvhua_desc:"被控制并部署到工作岗位的无人机来自于这些集中区划"
+
+#==========岗位==========#
+#普通帝国
+  #生息统筹官
+  job_shengxi_tongchou_guan:"生息统筹官"
+  job_shengxi_tongchou_guan_desc:"生息统筹官关系国家人口生育大计。"
+  shengxi_tongchou_guan_txt:"只能有帝国公民上岗"
+  mod_job_shengxi_tongchou_guan_add:"生息统筹官"
+  job_shengxi_tongchou_guan_plural:"生息统筹官"

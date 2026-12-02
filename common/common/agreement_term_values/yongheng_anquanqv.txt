@@ -1,0 +1,30 @@
+#附属国特化类型:安全区
+specialist_anquanqv = {
+    #特殊附属国协议
+    term = specialist_type
+    #条件满足：附属国忠诚度变化
+    triggered_loyalty_change = {
+        #条件
+        trigger = {
+            always = yes
+        }
+        #忠诚度变化
+        loyalty_change = 50
+        #AI签订意愿
+        ai_acceptance = {
+            subject = 2000
+        }
+    }
+    #启用协议时
+    activate_effect = {
+        #需要有等级
+        convert_to_specialist = specialist_anquanqv
+    }
+    #停用协议时
+    deactivate_effect = {
+        agreement_preset = preset_anquanqv
+    }
+    potential = {
+        agreement_preset = preset_anquanqv
+    }
+}

@@ -1,0 +1,545 @@
+namespace = lingxiu
+#领袖事件
+#玄枢
+country_event = {
+    id = lingxiu.1
+    #名字
+    title = "lingxiu.1.title"
+    #描述
+    desc = "lingxiu.1.desc"
+    is_triggered_only = yes
+    picture = GFX_leader_recruitment_bg_renowned
+    auto_opens = yes
+    #领袖招募弹窗
+    event_window_type = leader_recruit
+    immediate = {
+        xuanshu_leader_creator = {
+            #物种：生物
+            SPECIES_CLASS = random_non_machine
+            #图片
+            LEADER_PORTRAIT = NAMC_XUANSHU
+            #职责：指挥官
+            CLASS = commander
+            #传奇
+            TIER = leader_tier_legendary
+            #名字
+            NAME = NAME_XUANSHU
+            #起始等级
+            LEVEL = 4
+            #性别
+            GENDER = female
+            #不朽
+            IMMORTAL = yes
+            #思潮
+            ETHIC = militarist
+            #介绍
+            DESC = DESC_XUANSHU
+            #名言
+            CATCH_PHRASE = MY_XUANSHU
+        }
+        last_created_leader = {
+            add_trait = leader_trait_aggressive
+            add_trait = leader_trait_trickster
+            add_trait = leader_trait_annihilator_2
+            add_trait = leader_trait_corsair_2
+            add_trait = leader_trait_commanding_presence_2
+            add_trait = leader_caidan
+            set_age = 20
+        }
+    }
+    picture_event_data = {
+        portrait = event_target:ethic_leader
+        room = ethic_spaceship_room
+    }
+    #不招募（可是...为什么？）
+    option = {
+        name = DISMISS
+        tag = dismiss_leader
+        hidden_effect = {
+            remove_global_flag = xuanshu_leader_1 # Put this leader back into the pool, so player could still get him
+            xuanshu_leader_kill_effect = yes
+            set_country_flag = xuanshu_xenophile_leader_1
+        }
+    }
+    #蠢驴把对话写在忽略和招募中间肯定有它的大病！
+    option = {
+        name = xuanshu.1.an
+        response_text = xuanshu.1.ar
+        is_dialog_only = yes
+    }
+    option = {
+        name = xuanshu.1.bn
+        response_text = xuanshu.1.br
+        is_dialog_only = yes
+    }
+    option = {
+        name = xuanshu.1.cn
+        response_text = xuanshu.1.cr
+        is_dialog_only = yes
+    }
+    #招募
+    option = {
+        name = HIRE
+        tag = hire_leader
+        custom_tooltip = XUANSHU_JIARU
+        hidden_effect = {
+            xuanshu_leader_hire_effect = {
+                GLOBAL_EVENT_TARGET = xuanshu_xenophile1
+            }
+        }
+    }
+}
+country_event = {
+    id = lingxiu.2
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        #打上国家标记
+        if = {
+            limit = { NOT = { has_global_flag = flag_xuanchu_born } }
+            set_global_flag = flag_xuanchu_born
+            country_event = { id = lingxiu.1 }
+        }
+        set_country_flag = flag_yongheng_kill_luan
+    }
+}
+#茉莉
+country_event = {#建立通讯
+    id = lingxiu.10
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        #专属flag
+        set_country_flag = yongheng_mili_shuoyou
+        create_country = {
+            #创建国家
+            name = "yongheng_moli"
+            type = moli_diguo
+            flag = {
+                icon = {
+                    category = "human"
+                    file = "flag_human_12.dds"
+                }
+                background = {
+                    category = "backgrounds"
+                    file = "00_solid.dds"
+                }
+                colors = { "red" "red" "null" "null" }
+            }
+        }
+        last_created_country = {
+            establish_communications_no_message = root
+            create_leader = {
+                class = commander
+                species = root
+                name = yongheng_moli
+                custom_catch_phrase = yongheng_moli_txt
+                event_leader = yes
+                skill = 10
+                immortal = yes
+                hide_age = yes
+                gender = female
+                traits = {
+                    trait = leader_trait_sapient_AI_assistant
+                }
+                effect = {
+                    change_leader_portrait = NAMC_MOLI
+                }
+            }
+            set_leader = last_created_leader
+            #专属全局标记：现在没有用，以后可能有用，先占为敬
+            save_global_event_target_as = yongheng_moli_diguo_qibiao
+        }
+    }
+}
+country_event = {#切换职能
+    id = lingxiu.11
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.11.da"
+    desc = "lingxiu.11.db"
+    desc = "lingxiu.11.dc"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    trigger = {
+        has_country_flag = yongheng_mili_shuoyou
+        from = { is_country_type = moli_diguo }
+        NOT = { has_active_event = { lingxiu.11 } }
+    }
+    option = {
+        name = "lingxiu.11a"
+        default_hide_option = yes
+    }
+    option = {
+        name = "lingxiu.11b"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_xingzhengguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_1 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11c"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_kexueguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_2 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11d"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_zhihuiguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_3 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11e"
+        random_list = {
+            10 = { country_event = { id = lingxiu.13 } }
+            10 = { country_event = { id = lingxiu.14 } }
+            10 = { country_event = { id = lingxiu.15 } }
+        }
+    }
+}
+country_event = {#领袖死亡
+    id = lingxiu.12
+    is_triggered_only = yes
+    title = "lingxiu.12.t"
+    desc = "lingxiu.12.d"
+    picture = "GFX_evt_mysterious_signal"
+    trigger = {
+        has_country_flag = yongheng_mili_shuoyou
+        NOR = {
+            has_country_flag = yongheng_mili_shuoyou_r
+        }
+        from = {
+            OR = {
+                has_leader_flag = yongheng_moli_flag
+            }
+        }
+    }
+    immediate = {
+        add_modifier = {
+            modifier = moli_xvyaoxiuxi_miao
+            days = 60
+        }
+    }
+    option = {
+        name = "lingxiu.12a"
+    }
+}
+country_event = {#闲聊
+    id = lingxiu.13
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.13.da"
+    desc = "lingxiu.13.db"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.13a"
+        country_event = { id = lingxiu.18 }
+    }
+    option = {
+        name = "lingxiu.13b"
+        country_event = { id = lingxiu.18 }
+    }
+}
+country_event = {#闲聊
+    id = lingxiu.14
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.14.da"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.14a"
+        country_event = { id = lingxiu.18 }
+    }
+    option = {
+        name = "lingxiu.14b"
+        country_event = { id = lingxiu.18 }
+    }
+}
+country_event = {#闲聊
+    id = lingxiu.15
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.15.da"
+    desc = "lingxiu.15.db"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.15a"
+        country_event = { id = lingxiu.18 }
+    }
+    option = {
+        name = "lingxiu.15b"
+        country_event = { id = lingxiu.16 }
+    }
+}
+country_event = {#闲聊
+    id = lingxiu.16
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.16.da"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.16a"
+        country_event = { id = lingxiu.17 }
+    }
+}
+country_event = {#闲聊
+    id = lingxiu.17
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.17.da"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.17a"
+        country_event = { id = lingxiu.18 }
+    }
+}
+country_event = {#切换职能
+    id = lingxiu.18
+    is_triggered_only = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.11.da"
+    desc = "lingxiu.11.db"
+    picture = GFX_evt_mysterious_signal
+    picture_event_data = {
+        room = enclave_trader_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = "lingxiu.11a"
+        default_hide_option = yes
+    }
+    option = {
+        name = "lingxiu.11b"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_xingzhengguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_1 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11c"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_kexueguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_2 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11d"
+        response_text = "lingxiu.11b0"
+        trigger = {
+            NOR = {
+                has_modifier = moli_xvyaoxiuxi_miao
+                any_owned_leader = {
+                    has_leader_flag = yongheng_moli_zhihuiguan
+                }
+            }
+        }
+        hidden_effect = {
+            set_country_flag = yongheng_mili_shuoyou_r
+            moli_leader_creator_3 = yes
+            remove_country_flag = yongheng_mili_shuoyou_r
+        }
+    }
+    option = {
+        name = "lingxiu.11e"
+        random_list = {
+            10 = { country_event = { id = lingxiu.13 } }
+            10 = { country_event = { id = lingxiu.14 } }
+            10 = { country_event = { id = lingxiu.15 } }
+        }
+    }
+}
+country_event = {
+    id = lingxiu.20
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "lingxiu.20.t"
+    desc = "lingxiu.20.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.20a
+        country_event = { id = lingxiu.21 }
+    }
+}
+country_event = {
+    id = lingxiu.21
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.21.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.21a
+        country_event = { id = lingxiu.22 }
+    }
+}
+country_event = {
+    id = lingxiu.22
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.22.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.22a
+        country_event = { id = lingxiu.23 }
+    }
+}
+country_event = {
+    id = lingxiu.23
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.23.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.23a
+        country_event = { id = lingxiu.24 }
+    }
+}
+country_event = {
+    id = lingxiu.24
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.24.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.24a
+        country_event = { id = lingxiu.25 }
+    }
+    option = {
+        name = lingxiu.24b
+        country_event = { id = lingxiu.26 }
+    }
+}
+country_event = {
+    id = lingxiu.25
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.25.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+    option = {
+        name = lingxiu.25a
+        country_event = { id = lingxiu.10 }
+    }
+}
+country_event = {
+    id = lingxiu.26
+    is_triggered_only = yes
+    fire_only_once = yes
+    diplomatic = yes
+    title = "yongheng_moli"
+    desc = "lingxiu.26.d"
+    picture_event_data = {
+        room = personality_hegemonic_imperialists_room
+        portrait = NAMC_MOLI
+    }
+}

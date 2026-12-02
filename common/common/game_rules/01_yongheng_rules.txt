@@ -1,0 +1,7 @@
+#星系视野
+has_full_sensor_range = {
+	OR = {
+		has_megastructure = yuanheng_xinggui_3
+		has_megastructure = shaobing_zhenlie_debug
+	}
+}
