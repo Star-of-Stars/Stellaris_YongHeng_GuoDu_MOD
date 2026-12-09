@@ -6,7 +6,7 @@ mhqx_lhxd_libang_chuangjian = {
         }
         save_global_event_target_as = mhqx_lhxd_libang_lingxiu
         join_alliance = {
-            who = event_target:yongheng_mhqx_lhxy_jicheng_qibiao
+            who = event_target:yongheng_mhqx_lhxd_jicheng_qibiao
             name = "menghuan_qunxing_lianhe_xieding"
             override_requirements = yes
         }set_federation_leader = this

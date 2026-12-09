@@ -28,12 +28,11 @@ rongyao = {
         }
     }
     #模型
-    entity = "rongyao_moxing"
-    graphical_culture = no
+    entity = "juggernaut_core_section_entity"
     #战斗尺寸倍率
-    combat_size_multiplier = 200
+    combat_size_multiplier = 100
     #模型尺寸倍率
-    size_multiplier = 200
+    size_multiplier = 100
     #大地图图标
     map_counter_icon = ship_counter_128
     #舰船列表图标
@@ -46,11 +45,53 @@ rongyao = {
     }
     #解锁建造判定
     potential_construction = {
-        has_technology = tech_hull_brane_extend
+        OR = {
+            AND = {
+                is_scope_type = starbase
+                NOT = { has_starbase_size = juggernaut }
+                NOT = { has_starbase_size = rongyao }
+            }
+            AND = {
+                is_scope_type = megastructure
+                OR = {
+                    is_megastructure_type = mega_shipyard_3
+                    is_megastructure_type = mega_shipyard_restored
+                }
+            }
+        }
     }
     #建造判定
     possible_construction = {
-        has_starbase_building = capital_yards
+        if = {
+            limit = {
+                is_scope_type = megastructure
+            }
+            OR = {
+                is_megastructure_type = mega_shipyard_3
+                is_megastructure_type = mega_shipyard_restored
+            }
+        }
+        else_if = {
+            limit = {
+                is_arkship_starbase = yes
+            }
+            custom_tooltip = {
+                fail_text = arkship_capital_shipyard_trigger
+                has_starbase_module = arkship_capital_shipyard
+            }
+        }
+        else = {
+            custom_tooltip = {
+                fail_text = starbase_citadel_trigger
+                is_scope_type = starbase
+                has_starbase_size >= starbase_citadel
+            }
+            custom_tooltip = {
+                fail_text = starbase_capital_yards_trigger
+                is_scope_type = starbase
+                has_starbase_building = capital_yards
+            }
+        }
     }
     #目标挂载点？
     num_target_locators = 0
@@ -66,8 +107,6 @@ rongyao = {
     icon_frame = 7
     #舰船分类图标边框编号
     ship_class_icon_frame = 35
-    #可选用条件：拥有【联邦】DLC
-    selectable = { host_has_dlc = "Federations" }
     #默认AI行为：航母
     default_behavior = carrier
     #舰船定位
@@ -84,16 +123,12 @@ rongyao = {
     required_component_set = "combat_computers"
     required_component_set = "ftl_components"
     required_component_set = "thruster_components"
-    required_component_set = "ship_aura_components"
     #最低升级花费
     min_upgrade_cost = {
         alloys = 100
     }
     #AI用个蛋
-    ai_ship_data = {
-        min = 0
-        max = 0
-    }
+    ai_ship_data = { min = 0 max = 0 }
     #都能造...吗？
     available_to_everyone = yes
 }

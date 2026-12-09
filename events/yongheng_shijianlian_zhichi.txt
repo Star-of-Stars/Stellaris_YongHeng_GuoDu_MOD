@@ -2079,6 +2079,24 @@ country_event = {
             who = event_target:mhqx_lhxd_libang_qibiao
             override_requirements = yes
         }
+        event_target:mhqx_lhxd_libang_lingxiu = {
+            remove_opinion_modifier = {
+                who = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+                modifier =  opinion_shixi_moshengren
+            }
+            add_opinion_modifier = {
+                who = event_target:yongheng_xingxi_cunhu_zhe_qibiao
+                modifier =  opinion_womenshi_tongzhi
+            }
+        }
+        remove_opinion_modifier = {
+            who = event_target:mhqx_lhxd_libang_lingxiu
+            modifier =  opinion_shixi_moshengren
+        }
+        add_opinion_modifier = {
+            who = event_target:mhqx_lhxd_libang_lingxiu
+            modifier =  opinion_womenshi_tongzhi
+        }
     }
 }
 planet_event = {

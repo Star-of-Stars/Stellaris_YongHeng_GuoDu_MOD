@@ -35,9 +35,9 @@ misha_rongyao = {
     #初始恒星系
     initializer = xineixingxi
     #舰船样式
-    graphical_culture = "mammalian_01"
+    graphical_culture = "crusader_01"
     #城市图片
-    city_graphical_culture = "mammalian_01"
+    city_graphical_culture = "crusader_01"
     #失落帝国
     spawn_as_fallen = no
     #无视重复

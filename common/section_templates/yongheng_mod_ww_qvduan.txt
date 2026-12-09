@@ -1,15 +1,22 @@
-#荣耀
-ship_section_template = {#4T8X20H40L10P
-    key = "RY_YONGHENG_RONGYAO"
-    ship_size = rongyao
-    fits_on_slot = "core"
+#无畏舰
+ship_section_template = {#1W16T32X24H48L16G14P
+    key = "WW_WUWEI_JIAGOU"
+    ship_size = dreadnought
+    fits_on_slot = mid
     should_draw_components = yes
     #模型
-    entity = "rongyao_moxing"
+    entity = "colossus_ship_entity"
     icon = "GFX_ship_part_core_mid"
-    ai_tags = { carrier artillery }
-    ai_weight = { weight = 10000 }
-    #武器槽位=4T8X20H40L10P
+    ai_tags = { gunship artillery }
+    ai_weight = { weight = 1000 }
+    #武器槽位=1W16T32X24H48L16G13P
+    #W
+    component_slot = {
+        name = "PLANET_KILLER_GUN_01"
+        template = "invisible_planet_killer_fixed"
+        locatorname = "planet_killer_gun_01"
+    }
+    #T
     component_slot = {
         name = "TITANIC_01"
         template = "invisible_titanic_fixed"
@@ -30,6 +37,67 @@ ship_section_template = {#4T8X20H40L10P
         template = "invisible_titanic_fixed"
         locatorname = "xl_gun_04"
     }
+    component_slot = {
+        name = "TITANIC_05"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_05"
+    }
+    component_slot = {
+        name = "TITANIC_06"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_06"
+    }
+    component_slot = {
+        name = "TITANIC_07"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_07"
+    }
+    component_slot = {
+        name = "TITANIC_08"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_08"
+    }
+    component_slot = {
+        name = "TITANIC_09"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_09"
+    }
+    component_slot = {
+        name = "TITANIC_10"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_10"
+    }
+    component_slot = {
+        name = "TITANIC_11"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_11"
+    }
+    component_slot = {
+        name = "TITANIC_12"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_12"
+    }
+    component_slot = {
+        name = "TITANIC_13"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_13"
+    }
+    component_slot = {
+        name = "TITANIC_14"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_14"
+    }
+    component_slot = {
+        name = "TITANIC_15"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_15"
+    }
+    component_slot = {
+        name = "TITANIC_16"
+        template = "invisible_titanic_fixed"
+        locatorname = "xl_gun_16"
+    }
+    #X
     component_slot = {
         name = "EXTRA_LARGE_01"
         template = "invisible_extra_large_fixed"
@@ -70,6 +138,127 @@ ship_section_template = {#4T8X20H40L10P
         template = "invisible_extra_large_fixed"
         locatorname = "xl_gun_08"
     }
+    component_slot = {
+        name = "EXTRA_LARGE_09"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_09"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_10"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_10"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_11"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_11"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_12"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_12"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_13"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_13"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_14"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_14"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_15"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_15"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_16"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_16"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_17"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_17"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_18"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_18"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_19"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_19"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_20"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_20"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_21"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_21"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_22"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_22"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_23"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_23"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_24"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_24"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_25"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_25"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_26"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_26"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_27"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_27"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_28"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_28"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_29"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_29"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_30"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_30"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_31"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_31"
+    }
+    component_slot = {
+        name = "EXTRA_LARGE_32"
+        template = "invisible_extra_large_fixed"
+        locatorname = "xl_gun_32"
+    }
+    #H
     component_slot = {
         name = "STRIKE_CRAFT_01"
         template = "large_strike_craft"
@@ -190,6 +379,31 @@ ship_section_template = {#4T8X20H40L10P
         rotation = 90
         locatorname = "strike_craft_locator_20"
     }
+    component_slot = {
+        name = "STRIKE_CRAFT_21"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_21"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_22"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_22"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_23"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_23"
+    }
+    component_slot = {
+        name = "STRIKE_CRAFT_24"
+        template = "large_strike_craft"
+        rotation = 90
+        locatorname = "strike_craft_locator_24"
+    }
+    #L
     component_slot = {
         name = "LARGE_GUN_01"
         template = "large_turret"
@@ -391,6 +605,128 @@ ship_section_template = {#4T8X20H40L10P
         locatorname = "large_gun_40"
     }
     component_slot = {
+        name = "LARGE_GUN_41"
+        template = "large_turret"
+        locatorname = "large_gun_41"
+    }
+    component_slot = {
+        name = "LARGE_GUN_42"
+        template = "large_turret"
+        locatorname = "large_gun_42"
+    }
+    component_slot = {
+        name = "LARGE_GUN_43"
+        template = "large_turret"
+        locatorname = "large_gun_43"
+    }
+    component_slot = {
+        name = "LARGE_GUN_44"
+        template = "large_turret"
+        locatorname = "large_gun_44"
+    }
+    component_slot = {
+        name = "LARGE_GUN_45"
+        template = "large_turret"
+        locatorname = "large_gun_45"
+    }
+    component_slot = {
+        name = "LARGE_GUN_46"
+        template = "large_turret"
+        locatorname = "large_gun_46"
+    }
+    component_slot = {
+        name = "LARGE_GUN_47"
+        template = "large_turret"
+        locatorname = "large_gun_47"
+    }
+    component_slot = {
+        name = "LARGE_GUN_48"
+        template = "large_turret"
+        locatorname = "large_gun_48"
+    }
+    #G
+    component_slot = {
+        name = "TORPEDO_01"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_01"
+    }
+    component_slot = {
+        name = "TORPEDO_02"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_02"
+    }
+    component_slot = {
+        name = "TORPEDO_03"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_03"
+    }
+    component_slot = {
+        name = "TORPEDO_04"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_04"
+    }
+    component_slot = {
+        name = "TORPEDO_05"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_05"
+    }
+    component_slot = {
+        name = "TORPEDO_06"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_06"
+    }
+    component_slot = {
+        name = "TORPEDO_07"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_07"
+    }
+    component_slot = {
+        name = "TORPEDO_08"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_08"
+    }
+    component_slot = {
+        name = "TORPEDO_09"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_09"
+    }
+    component_slot = {
+        name = "TORPEDO_10"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_10"
+    }
+    component_slot = {
+        name = "TORPEDO_11"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_11"
+    }
+    component_slot = {
+        name = "TORPEDO_12"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_12"
+    }
+    component_slot = {
+        name = "TORPEDO_13"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_13"
+    }
+    component_slot = {
+        name = "TORPEDO_14"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_14"
+    }
+    component_slot = {
+        name = "TORPEDO_15"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_15"
+    }
+    component_slot = {
+        name = "TORPEDO_16"
+        template = "medium_missile_turret"
+        locatorname = "medium_gun_16"
+    }
+    #P
+    component_slot = {
         name = "SMALL_GUN_01"
         template = "point_defence_turret"
         locatorname = "small_gun_01"
@@ -440,18 +776,33 @@ ship_section_template = {#4T8X20H40L10P
         template = "point_defence_turret"
         locatorname = "small_gun_10"
     }
+    component_slot = {
+        name = "SMALL_GUN_11"
+        template = "point_defence_turret"
+        locatorname = "small_gun_11"
+    }
+    component_slot = {
+        name = "SMALL_GUN_12"
+        template = "point_defence_turret"
+        locatorname = "small_gun_12"
+    }
+    component_slot = {
+        name = "SMALL_GUN_13"
+        template = "point_defence_turret"
+        locatorname = "small_gun_13"
+    }
     #防御功能槽位
-    large_utility_slots = 120
+    large_utility_slots = 128
     medium_utility_slots = 0
     small_utility_slots = 0
-    aux_utility_slots = 30
+    aux_utility_slots = 32
     #科技
     prerequisites = { tech_hull_brane_extend }
     #资源消耗
     resources = {
         category = ship_sections
         cost = {
-            alloys = 20000
+            alloys = 160000
         }
     }
 }

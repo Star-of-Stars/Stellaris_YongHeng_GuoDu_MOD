@@ -151,7 +151,7 @@ ship_section_template = {#5L5M
         locatorname = "medium_gun_01"
     }
     component_slot = {
-        name = "MEDIUM_GUN_01"
+        name = "MEDIUM_GUN_02"
         template = "medium_turret"
         locatorname = "medium_gun_02"
     }
@@ -290,7 +290,7 @@ ship_section_template = {#5M
         locatorname = "medium_gun_01"
     }
     component_slot = {
-        name = "MEDIUM_GUN_01"
+        name = "MEDIUM_GUN_02"
         template = "medium_turret"
         locatorname = "medium_gun_02"
     }

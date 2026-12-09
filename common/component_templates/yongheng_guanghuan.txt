@@ -8,11 +8,19 @@ utility_component_template = {
     #能源
     power = -100
     #限制
-    #空着试试?
+    potential = {
+        OR = {
+            ship_uses_juggernaut_components = yes
+            ship_uses_dsc_components = yes
+            is_dreadnought = yes
+        }
+    }
+    prerequisites = { tech_entropy_ord }
     #注册
     component_set = "ship_aura_components"
     #修正
     hostile_aura = {#对敌方
+        name = "GH_HUOKONG_GANSHE_TXT"
         #范围及目标
         radius = 200
         apply_on = ships
@@ -28,6 +36,7 @@ utility_component_template = {
             ship_fire_rate_mult = -0.5
         }
     }
+    ai_weight = { weight = 10 }
 }
 
 utility_component_template = {
@@ -40,11 +49,19 @@ utility_component_template = {
     #能源
     power = -100
     #限制
-    #空着试试?
+    potential = {
+        OR = {
+            ship_uses_juggernaut_components = yes
+            ship_uses_dsc_components = yes
+            is_dreadnought = yes
+        }
+    }
+    prerequisites = { tech_entropy_ord }
     #注册
     component_set = "ship_aura_components"
     #修正
     friendly_aura = {#对友方
+        name = "GH_JIANDUI_WEIHU_TXT"
         #范围及目标
         radius = 200
         apply_on = ships

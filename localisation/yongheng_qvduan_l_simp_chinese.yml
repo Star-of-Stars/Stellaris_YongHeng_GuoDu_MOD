@@ -35,13 +35,13 @@ l_simp_chinese:
   DS_XINGYAO_TIANBAO_I:"星耀天堡"
   DS_XINGYAO_TIANBAO_II:"星耀天堡"
   DS_XINGYAO_TIANBAO_III:"星耀天堡"
-# #==========MOD==========#
-#   #无畏舰
-#   dreadnought:"无畏舰"
-#   WW_WUWEI_JIAGOU:"无畏架构"
-#   #荣耀
-#   _yongheng_rongyao:"荣耀"
-#   RY_YONGHENG_RONGYAO:"永恒荣耀"
+#==========MOD==========#
+  #无畏舰
+  WW_WUWEI_JIAGOU:"无畏架构"
+  #荣耀
+  RY_YONGHENG_RONGYAO:"永恒荣耀"
+  #方舟
+  FZ_YONGHENG_FANGZHOU:"永恒方舟"
 #==========文灾船==========#
   #密语护航舰
   RE_XUNHU_KUANGJIA:"巡护框架"

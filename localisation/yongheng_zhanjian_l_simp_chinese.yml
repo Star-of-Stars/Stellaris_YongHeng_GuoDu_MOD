@@ -16,7 +16,11 @@ l_simp_chinese:
   ZZDN_PIMHTAI:"平台阵列"
   #光环
   GH_HUOKONG_GANSHE:"火控干涉系统"
+  GH_HUOKONG_GANSHE_DESC:"火控干涉系统"
+  GH_HUOKONG_GANSHE_TXT:"火控干涉系统"
   GH_JIANDUI_WEIHU:"舰队维护系统"
+  GH_JIANDUI_WEIHU_DESC:"舰队维护系统"
+  GH_JIANDUI_WEIHU_TXT:"舰队维护系统"
 
 #==========战舰设计==========#
   NAME_yongheng_miyv_huhang_sheji:"防卫泰坦"
@@ -32,3 +36,18 @@ l_simp_chinese:
   NAME_yongneg_zhanzheng_jiandui_3:"星雨舰队"
   NAME_yongneg_zhanzheng_jiandui_4:"破碎舰队"
   NAME_yongneg_zhanzheng_jiandui_5:"岁月舰队"
+
+#==========舰船==========#
+  #无畏舰
+  dreadnought:"无畏舰"
+  dreadnought_plural:"无畏舰"
+  dreadnought_cap:"无畏舰"
+  #荣耀
+  rongyao:"荣耀"
+  rongyao_plural:"荣耀"
+  rongyao_cap:"荣耀"
+  SHIP_GRAPHICS_RONGYAO_DESC:"永恒荣耀是一种集成多种功能的超级舰船，作为帝国的移动造船厂，她拥有不俗的自卫火力与装甲，强大的造船能力让舰队可以在前线快速得到补充。"
+  #方舟
+  yongheng_fangzhou:"永恒方舟"
+  yongheng_fangzhou_plyral:"永恒方舟"
+  yongheng_fangzhou_cap:"永恒方舟"

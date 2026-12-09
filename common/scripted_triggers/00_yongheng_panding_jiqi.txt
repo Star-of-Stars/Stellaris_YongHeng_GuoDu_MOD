@@ -18,3 +18,6 @@ is_yongheng_guodu_wanjian = {
     has_origin = origin_yinianyongheng
     has_country_flag = xiwai_wanjia
 }
+is_dreadnought = {
+    is_ship_size = dreadnought
+}

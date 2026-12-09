@@ -30,15 +30,15 @@ opinion_chongsu_shouhaizhe = {
 }
 
 opinion_shixi_moshengren = {
-    opinion = { base = 500 }
+    opinion = { base = 300 }
     accumulative = yes
-    max = 500
+    max = 300
     decay = { base = 0 }
 }
 
 opinion_womenshi_tongzhi = {
-    opinion = { base = 1500 }
+    opinion = { base = 1000 }
     accumulative = yes
-    max = 1500
+    max = 1000
     decay = { base = 0 }
 }
