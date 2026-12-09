@@ -1,7 +1,7 @@
 entity = {
     name = "yuanheng_xinggui_0_mx"
     pdxmesh = "dyson_sphere_destroyed_mesh"
-    scale = 60
+    scale = 50
 
     default_state = "idle"
     state = {
@@ -17,7 +17,7 @@ entity = {
         shader = "PdxMeshShip"
     }
     game_data = {
-        size = 200
+        size = 100
     }
 }
 entity = {

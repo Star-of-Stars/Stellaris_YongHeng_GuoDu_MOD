@@ -1248,7 +1248,7 @@ yinghe_zhizhang = {
         has_ring = no
         init_effect = {
             set_planet_flag = shangheng_hexing
-            planet_event = { id = yongheng_debug.8 days = 1 }
+            planet_event = { id = yongheng_debug.8 days = 2 }
             save_global_event_target_as = shangheng_0
         }
         #残骸带
