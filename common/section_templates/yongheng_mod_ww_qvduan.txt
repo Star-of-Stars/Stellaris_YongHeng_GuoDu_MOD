@@ -1,5 +1,5 @@
 #无畏舰
-ship_section_template = {#1W16T32X24H48L16G14P
+ship_section_template = {#16T32X24H48L16G14P
     key = "WW_WUWEI_JIAGOU"
     ship_size = dreadnought
     fits_on_slot = mid
@@ -9,13 +9,7 @@ ship_section_template = {#1W16T32X24H48L16G14P
     icon = "GFX_ship_part_core_mid"
     ai_tags = { gunship artillery }
     ai_weight = { weight = 1000 }
-    #武器槽位=1W16T32X24H48L16G13P
-    #W
-    component_slot = {
-        name = "PLANET_KILLER_GUN_01"
-        template = "invisible_planet_killer_fixed"
-        locatorname = "planet_killer_gun_01"
-    }
+    #武器槽位=16T32X24H48L16G13P
     #T
     component_slot = {
         name = "TITANIC_01"
@@ -790,6 +784,11 @@ ship_section_template = {#1W16T32X24H48L16G14P
         name = "SMALL_GUN_13"
         template = "point_defence_turret"
         locatorname = "small_gun_13"
+    }
+    component_slot = {
+        name = "SMALL_GUN_14"
+        template = "point_defence_turret"
+        locatorname = "small_gun_14"
     }
     #防御功能槽位
     large_utility_slots = 128

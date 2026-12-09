@@ -1,5 +1,5 @@
 #荣耀
-ship_section_template = {#8T16X40H60L16P
+ship_section_template = {#1W8T16X40H60L16P
     key = "RY_YONGHENG_RONGYAO"
     ship_size = rongyao
     fits_on_slot = "core"
@@ -9,7 +9,12 @@ ship_section_template = {#8T16X40H60L16P
     icon = "GFX_ship_part_core_mid"
     ai_tags = { carrier artillery }
     ai_weight = { weight = 10000 }
-    #武器槽位=8T16X40H60L16P
+    #武器槽位=1W8T16X40H60L16P
+    component_slot = {
+        name = "PLANET_KILLER_GUN_01"
+        template = "invisible_planet_killer_fixed"
+        locatorname = "planet_killer_gun_01"
+    }
     #T
     component_slot = {
         name = "TITANIC_01"
@@ -749,11 +754,6 @@ ship_section_template = {#8T16X40H60L16P
         name = "SMALL_GUN_15"
         template = "point_defence_turret"
         locatorname = "small_gun_15"
-    }
-    component_slot = {
-        name = "SMALL_GUN_16"
-        template = "point_defence_turret"
-        locatorname = "small_gun_16"
     }
     #防御功能槽位
     large_utility_slots = 120
