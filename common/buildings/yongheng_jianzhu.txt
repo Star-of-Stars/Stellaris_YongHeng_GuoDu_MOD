@@ -64,7 +64,7 @@ shengxi_tongchou_1 = {
     can_be_ruined = yes
     can_be_disabled = no
     position_priority = 5
-    base_buildtime = 36
+    base_buildtime = 360
     icon = building_medical_1
     potential = { owner = { is_ai = no } }
     building_sets = {
@@ -99,7 +99,7 @@ shengxi_tongchou_2 = {
     can_demolish = yes
     can_be_ruined = yes
     can_be_disabled = no
-    base_buildtime = 36
+    base_buildtime = 360
     icon = building_medical_2
     potential = { owner = { is_ai = no } }
     building_sets = {
@@ -134,7 +134,7 @@ shengxi_tongchou_3 = {
     can_demolish = yes
     can_be_ruined = yes
     can_be_disabled = no
-    base_buildtime = 36
+    base_buildtime = 360
     icon = building_medical_3
     potential = { owner = { is_ai = no } }
     building_sets = {
