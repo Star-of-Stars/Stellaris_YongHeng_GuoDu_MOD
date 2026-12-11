@@ -8,14 +8,7 @@ utility_component_template = {
     #能源
     power = -100
     #限制
-    potential = {
-        OR = {
-            ship_uses_juggernaut_components = yes
-            ship_uses_dsc_components = yes
-            is_dreadnought = yes
-        }
-    }
-    prerequisites = { tech_entropy_ord }
+    requisites = { tech_entropy_ord }
     #注册
     component_set = "ship_aura_components"
     #修正
@@ -49,13 +42,6 @@ utility_component_template = {
     #能源
     power = -100
     #限制
-    potential = {
-        OR = {
-            ship_uses_juggernaut_components = yes
-            ship_uses_dsc_components = yes
-            is_dreadnought = yes
-        }
-    }
     prerequisites = { tech_entropy_ord }
     #注册
     component_set = "ship_aura_components"
