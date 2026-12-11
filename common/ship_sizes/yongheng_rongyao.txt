@@ -123,6 +123,7 @@ rongyao = {
     required_component_set = "combat_computers"
     required_component_set = "ftl_components"
     required_component_set = "thruster_components"
+    required_component_set = "ship_aura_components"
     #最低升级花费
     min_upgrade_cost = {
         alloys = 100

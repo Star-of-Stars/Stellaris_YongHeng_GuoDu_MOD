@@ -128,6 +128,7 @@ utility_component_template = {
         }
         OR = {
             ship_uses_line_role = yes
+            is_ship_size = dreadnought
         }
     }
     component_set = "combat_computers"
@@ -164,6 +165,7 @@ utility_component_template = {
         OR = {
             ship_uses_artillery_role = yes
             is_ship_size = rongyao
+            is_ship_size = dreadnought
         }
     }
     component_set = "combat_computers"
@@ -199,6 +201,7 @@ utility_component_template = {
         OR = {
             ship_uses_carrier_role = yes
             is_ship_size = rongyao
+            is_ship_size = dreadnought
         }
     }
     component_set = "combat_computers"
