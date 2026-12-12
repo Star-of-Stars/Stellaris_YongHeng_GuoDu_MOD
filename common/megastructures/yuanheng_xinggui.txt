@@ -149,7 +149,7 @@ yuanheng_xinggui_3 = {
     #资源判断
     use_planet_resource = yes
     #花费
-    build_time = 3
+    build_time = 1080
     resources = {
         category = megastructures
         cost = {

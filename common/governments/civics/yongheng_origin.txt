@@ -38,6 +38,7 @@ origin_yinianyongheng ={
         planet_building_build_speed_mult = 4
         pop_bonus_workforce_mult = 4
         logistic_growth_mult = 1
+        empire_size_pops_mult = -0.6
         pop_happiness = 1
         planet_crime_add = -50
         planet_army_build_speed_mult = 1

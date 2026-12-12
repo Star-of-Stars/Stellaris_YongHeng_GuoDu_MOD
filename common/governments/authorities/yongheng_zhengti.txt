@@ -26,8 +26,9 @@ yongheng_shengquan = {
     negative_description = "yongheng_shengquan_f"
     #政体修正
     country_modifier = {
-        empire_size_mult = -0.2
+        empire_size_mult = -0.5
         country_government_civic_points_add = 5
+        PLANET_DECISION_ENACT_SPEED_MULT = 4
     }
     #统治者修正
     ruler_council_position = councilor_ruler_shengquan

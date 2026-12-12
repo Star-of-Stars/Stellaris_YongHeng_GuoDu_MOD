@@ -27,8 +27,13 @@ zhongyang_jiquan = {
 }
 #3
 wuzhong_shengyou = {
-    leader_modifier = {
+    federation_modifier = {
         description = wuzhong_shengyou_txt
+        federation_fleet_cap_add = 1000000
+        federation_fleet_contribution_factor = 0.5
+    }
+    members_modifier = {
+        description = wuzhong_shengyoua_txt
         country_federation_fleet_contribution_naval_cap_reduction_discount = 1
     }
 }
@@ -62,7 +67,7 @@ ziji_zizu = {
 gaodeng_xingji_xinghao = {
     members_modifier = {
         description = gaodeng_xingji_xinghao_txt
-        federation_naval_cap_contribution_mult = 10
+        ship_fire_rate_mult = 2
     }
 }
 #5

@@ -20,8 +20,9 @@ l_simp_chinese:
   zhongyang_jiquan_txt:"每位联邦成员贡献 §G100%§! 的外交权重给联邦主席"
 
   wuzhong_shengyou:"无中生有"
-  wuzhong_shengyou_desc:"主席国在联邦中的作用极其重要，不容有失。"
-  wuzhong_shengyou_txt:"联邦主席国无需消减自身海军容量"
+  wuzhong_shengyou_desc:"海军实力在联邦中的作用极其重要，不容有失。"
+  wuzhong_shengyou_txt:"联邦成员贡献 §G50%§! 的海军容量给联邦"
+  wuzhong_shengyoua_txt:"但成员国不减少海军容量"
   zhanzheng_zichan:"战争资产"
   zhanzheng_zichan_desc:"战争是国防的最后底线，是帝国安全的重要支撑。"
   zhanzheng_zichan_txt:"舰船与陆军初始经验 §G+5000§!\n舰船建造速度 §G+100%§!"
@@ -37,7 +38,7 @@ l_simp_chinese:
   ziji_zizu_txt:"每月贸易 §G+100%§!"
   gaodeng_xingji_xinghao:"高等星际信号"
   gaodeng_xingji_xinghao_desc:"联邦成员拥有统一的通讯模式，建立起高效协做的后勤系统。"
-  gaodeng_xingji_xinghao_txt:"联邦成员贡献的海军容量 §G+1000%§!"
+  gaodeng_xingji_xinghao_txt:"舰队武器射速 §G+200%§!"
 
   tianming_jiding:"天命既定"
   tianming_jiding_desc:"我们联盟的日益紧密将在我们人民的繁荣和精神福祉中结出硕果。"
