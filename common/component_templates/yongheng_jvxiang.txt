@@ -20,7 +20,7 @@ weapon_component_template = {
     #准确性
     accuracy = 1
     #限制
-    size_restriction = { colossus }
+    size_restriction = { colossus rongyao }
     # tags = { TAG标签 }
     #特效
     planet_destruction_gfx = "neutron_planet_gfx"
@@ -38,7 +38,7 @@ weapon_component_template = {
     windup = { min = 20 max = 20 }
     total_fire_time = 10
     accuracy = 1
-    size_restriction = { colossus }
+    size_restriction = { colossus rongyao }
     # tags = { TAG标签 }
     planet_destruction_gfx = "neutron_planet_gfx"
 }
