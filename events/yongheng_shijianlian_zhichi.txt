@@ -1299,7 +1299,7 @@ country_event = {
         room = event_target:yongheng_xingxi_cunhu_zhe_qibiao.ruler
     }
     immediate = {
-        country_event = { id = shijianl_zhichi.201 days = 7 }
+        country_event = { id = shijianl_zhichi.201 days = 720 }
     }
     option = {
         name = "shijianl_zhichi.200a"

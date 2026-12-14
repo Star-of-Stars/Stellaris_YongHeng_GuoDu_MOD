@@ -52,8 +52,8 @@ country_event = {
     immediate = {
         if = {
             limit = {
-                has_tech_option = tech_mega_engineering
-                has_tech_option = tech_gaowei_lilun
+                has_technology = tech_mega_engineering
+                has_technology = tech_gaowei_lilun
             }
             country_event = { id = panduanqi.3 }
         } else = { country_event = { id = panduanqi.2 days = 30 } }
