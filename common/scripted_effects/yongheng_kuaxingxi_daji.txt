@@ -267,6 +267,11 @@ kuaxingxi_daji_4 = {
         }
         change_pc = pc_black_hole
     }
+    every_starbase_in_system = {
+        fleet = {
+            delete_fleet = this
+        }
+    }
     #6.行星与殖民地抹除
     #肃正适配
     every_system_planet ={

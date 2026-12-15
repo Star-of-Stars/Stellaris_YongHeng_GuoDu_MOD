@@ -395,20 +395,23 @@ country_event = {
         name = shijianl_zhichi.121a
         allow = { has_resource = { type = energy amount >= 20000 }
             has_resource = { type = minerals amount >= 2000 }
-        } hidden_effect = { change_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value = 1 }
-            add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
+        } hidden_effect = {
+            change_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value = 1 }
+            add_event_chain_counter = {
+                event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
                 counter = "danyao_zhongzi" amount = 1
             } country_event = { id = shijianl_zhichi.121 }
-            add_resource = { energy = -20000 minerals = -2000 } }
+        } add_resource = { energy = -20000 minerals = -2000 }
     } option = { name = shijianl_zhichi.121b
         allow = { has_resource = { type = energy amount >= 40000 }
             has_resource = { type = minerals amount >= 4000 }
         } hidden_effect = {
             change_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value = 2 }
-        add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
-            counter = "danyao_zhongzi" amount = 2
-        } country_event = { id = shijianl_zhichi.121 }
-        add_resource = { energy = -40000 minerals = -4000 } }
+            add_event_chain_counter = {
+                event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
+                counter = "danyao_zhongzi" amount = 2
+            } country_event = { id = shijianl_zhichi.121 }
+        } add_resource = { energy = -40000 minerals = -4000 }
     } option = {
         name = shijianl_zhichi.121c
         allow = { has_resource = { type = energy amount >= 100000 }
@@ -417,7 +420,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = 5
         } country_event = { id = shijianl_zhichi.121 }
-        add_resource = { energy = -100000 minerals = -10000 } }
+        } add_resource = { energy = -100000 minerals = -10000 }
     } option = {
         name = shijianl_zhichi.121d
         allow = { has_resource = { type = energy amount >= 200000 }
@@ -426,7 +429,7 @@ country_event = {
             add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = 10
         } country_event = { id = shijianl_zhichi.121 }
-        add_resource = { energy = -200000 minerals = -20000 } }
+        } add_resource = { energy = -200000 minerals = -20000 }
     }
 }
 country_event = {
@@ -446,7 +449,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = -1
         } country_event = { id = shijianl_zhichi.122 }
-        add_resource = { energy = 18000 minerals = 1800 } }
+        } add_resource = { energy = 18000 minerals = 1800 }
     } option = {
         name = shijianl_zhichi.121b
         trigger = { check_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value >= 2 }}
@@ -454,7 +457,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = -2
         } country_event = { id = shijianl_zhichi.122 }
-        add_resource = { energy = 36000 minerals = 3600 } }
+        } add_resource = { energy = 36000 minerals = 3600 }
     } option = {
         name = shijianl_zhichi.121c
         trigger = { check_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value >= 5 }}
@@ -462,7 +465,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = -5
         } country_event = { id = shijianl_zhichi.122 }
-        add_resource = { energy = 90000 minerals = 9000 } }
+        } add_resource = { energy = 90000 minerals = 9000 }
     } option = {
         name = shijianl_zhichi.121d
         trigger = { check_variable = { which = GWGX_TKXT_ZHONGZI_DANYAO value >= 10 }}
@@ -470,7 +473,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_zhongzi" amount = -10
         } country_event = { id = shijianl_zhichi.122 }
-        add_resource = { energy = 180000 minerals = 18000 } }
+        } add_resource = { energy = 180000 minerals = 18000 }
     }
 }
 #相位崩解 弹药储备
@@ -511,28 +514,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = 1
         } country_event = { id = shijianl_zhichi.126 }
-        add_resource = { energy = -100000 } } } option = {
+        } add_resource = { energy = -100000 } } option = {
         name = shijianl_zhichi.121b
         allow = { has_resource = { type = energy amount >= 200000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = 2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = 2
         } country_event = { id = shijianl_zhichi.126 }
-        add_resource = { energy = -200000 } } } option = {
+        } add_resource = { energy = -200000 } } option = {
         name = shijianl_zhichi.121c
         allow = { has_resource = { type = energy amount >= 500000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = 5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = 5
         } country_event = { id = shijianl_zhichi.126 }
-        add_resource = { energy = -500000 } } } option = {
+        } add_resource = { energy = -500000 } } option = {
         name = shijianl_zhichi.121d
         allow = { has_resource = { type = energy amount >= 1000000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = 10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = 10
         } country_event = { id = shijianl_zhichi.126 }
-        add_resource = { energy = -1000000 } }
+        } add_resource = { energy = -1000000 }
     }
 }
 country_event = {
@@ -552,28 +555,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = -1
         } country_event = { id = shijianl_zhichi.127 }
-        add_resource = { energy = 90000 } } } option = {
+        } add_resource = { energy = 90000 } } option = {
         name = shijianl_zhichi.121b
         trigger = { check_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value >= 2 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = -2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = -2
         } country_event = { id = shijianl_zhichi.127 }
-        add_resource = { energy = 180000 } } } option = {
+        } add_resource = { energy = 180000 } } option = {
         name = shijianl_zhichi.121c
         trigger = { check_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value >= 5 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = -5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = -5
         } country_event = { id = shijianl_zhichi.127 }
-        add_resource = { energy = 450000 } } } option = {
+        } add_resource = { energy = 450000 } } option = {
         name = shijianl_zhichi.121d
         trigger = { check_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value >= 10 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_XIANGWEI_DANYAO value = -10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_xiangwei" amount = -10
         } country_event = { id = shijianl_zhichi.127 }
-        add_resource = { energy = 900000 } }
+        } add_resource = { energy = 900000 }
     }
 }
 #恒焰焚灭 弹药储备
@@ -614,28 +617,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = 1
         } country_event = { id = shijianl_zhichi.131 }
-        add_resource = { energy = -10000 } } } option = {
+        } add_resource = { energy = -10000 } } option = {
         name = shijianl_zhichi.121b
         allow = { has_resource = { type = energy amount >= 20000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = 2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = 2
         } country_event = { id = shijianl_zhichi.131 }
-        add_resource = { energy = -20000 } } } option = {
+        } add_resource = { energy = -20000 } } option = {
         name = shijianl_zhichi.121c
         allow = { has_resource = { type = energy amount >= 50000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = 5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = 5
         } country_event = { id = shijianl_zhichi.131 }
-        add_resource = { energy = -50000 } } } option = {
+        } add_resource = { energy = -50000 } } option = {
         name = shijianl_zhichi.121d
         allow = { has_resource = { type = energy amount >= 100000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = 10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = 10
         } country_event = { id = shijianl_zhichi.131 }
-        add_resource = { energy = -100000 } }
+        } add_resource = { energy = -100000 }
     }
 }
 country_event = {
@@ -655,28 +658,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = -1
         } country_event = { id = shijianl_zhichi.132 }
-        add_resource = { energy = 9000 } } } option = {
+        } add_resource = { energy = 9000 } } option = {
         name = shijianl_zhichi.121b
         trigger = { check_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value >= 2 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = -2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = -2
         } country_event = { id = shijianl_zhichi.132 }
-        add_resource = { energy = 18000 } } } option = {
+        } add_resource = { energy = 18000 } } option = {
         name = shijianl_zhichi.121c
         trigger = { check_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value >= 5 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = -5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = -5
         } country_event = { id = shijianl_zhichi.132 }
-        add_resource = { energy = 45000 } } } option = {
+        } add_resource = { energy = 45000 } } option = {
         name = shijianl_zhichi.121d
         trigger = { check_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value >= 10 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_NENGLIANG_DANYAO value = -10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_nengliang" amount = -10
         } country_event = { id = shijianl_zhichi.132 }
-        add_resource = { energy = 90000 } }
+        } add_resource = { energy = 90000 }
     }
 }
 #坍缩陨星 弹药储备
@@ -717,28 +720,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = 1
         } country_event = { id = shijianl_zhichi.136 }
-        add_resource = { sr_dark_matter = -10000 } } } option = {
+        } add_resource = { sr_dark_matter = -10000 } } option = {
         name = shijianl_zhichi.121b
         allow = { has_resource = { type = sr_dark_matter amount >= 20000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = 2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = 2
         } country_event = { id = shijianl_zhichi.136 }
-        add_resource = { sr_dark_matter = -20000 } } } option = {
+        } add_resource = { sr_dark_matter = -20000 } } option = {
         name = shijianl_zhichi.121c
         allow = { has_resource = { type = sr_dark_matter amount >= 50000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = 5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = 5
         } country_event = { id = shijianl_zhichi.136 }
-        add_resource = { sr_dark_matter = -50000 } } } option = {
+        } add_resource = { sr_dark_matter = -50000 } } option = {
         name = shijianl_zhichi.121d
         allow = { has_resource = { type = sr_dark_matter amount >= 100000 } }
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = 10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = 10
         } country_event = { id = shijianl_zhichi.136 }
-        add_resource = { sr_dark_matter = -100000 } }
+        } add_resource = { sr_dark_matter = -100000 }
     }
 }
 country_event = {
@@ -758,28 +761,28 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = -1
         } country_event = { id = shijianl_zhichi.137 }
-        add_resource = { sr_dark_matter = 9000 } } } option = {
+        } add_resource = { sr_dark_matter = 9000 } } option = {
         name = shijianl_zhichi.121b
         trigger = { check_variable = { which = GWGX_TKXT_YUNXING_DANYAO value >= 2 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = -2 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = -2
         } country_event = { id = shijianl_zhichi.137 }
-        add_resource = { sr_dark_matter = 18000 } } } option = {
+        } add_resource = { sr_dark_matter = 18000 } } option = {
         name = shijianl_zhichi.121c
         trigger = { check_variable = { which = GWGX_TKXT_YUNXING_DANYAO value >= 5 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = -5 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = -5
         } country_event = { id = shijianl_zhichi.137 }
-        add_resource = { sr_dark_matter = 45000 } } } option = {
+        } add_resource = { sr_dark_matter = 45000 } } option = {
         name = shijianl_zhichi.121d
         trigger = { check_variable = { which = GWGX_TKXT_YUNXING_DANYAO value >= 10 }}
         hidden_effect = { change_variable = { which = GWGX_TKXT_YUNXING_DANYAO value = -10 }
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_yunxing" amount = -10
         } country_event = { id = shijianl_zhichi.137 }
-        add_resource = { sr_dark_matter = 90000 } }
+        } add_resource = { sr_dark_matter = 90000 }
     }
 }
 #奇点坍灭 弹药储备
@@ -821,7 +824,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = 1
         } country_event = { id = shijianl_zhichi.141 }
-        add_resource = { energy = -20000 sr_dark_matter = -20000 } }
+        } add_resource = { energy = -20000 sr_dark_matter = -20000 }
     } option = {
         name = shijianl_zhichi.121b
         allow = { has_resource = { type = energy amount >= 40000 }
@@ -830,7 +833,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = 2
         } country_event = { id = shijianl_zhichi.141 }
-        add_resource = { energy = -40000 sr_dark_matter = -40000 } }
+        } add_resource = { energy = -40000 sr_dark_matter = -40000 }
     } option = {
         name = shijianl_zhichi.121c
         allow = { has_resource = { type = energy amount >= 50000 }
@@ -839,7 +842,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = 5
         } country_event = { id = shijianl_zhichi.141 }
-        add_resource = { energy = -100000 sr_dark_matter = -100000 } }
+        } add_resource = { energy = -100000 sr_dark_matter = -100000 }
     } option = {
         name = shijianl_zhichi.121d
         allow = { has_resource = { type = energy amount >= 100000 }
@@ -848,7 +851,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = 10
         } country_event = { id = shijianl_zhichi.141 }
-        add_resource = { energy = -200000 sr_dark_matter = -200000 } }
+        } add_resource = { energy = -200000 sr_dark_matter = -200000 }
     }
 }
 country_event = {
@@ -868,7 +871,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = -1
         } country_event = { id = shijianl_zhichi.142 }
-        add_resource = { energy = -18000 sr_dark_matter = -18000 } }
+        } add_resource = { energy = -18000 sr_dark_matter = -18000 }
     } option = {
         name = shijianl_zhichi.121b
         trigger = { check_variable = { which = GWGX_TKXT_JIDIAN_DANYAO value >= 2 }}
@@ -876,7 +879,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = -2
         } country_event = { id = shijianl_zhichi.142 }
-        add_resource = { energy = 36000 sr_dark_matter = 36000 } }
+        } add_resource = { energy = 36000 sr_dark_matter = 36000 }
     } option = {
         name = shijianl_zhichi.121c
         trigger = { check_variable = { which = GWGX_TKXT_JIDIAN_DANYAO value >= 5 }}
@@ -884,7 +887,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = -5
         } country_event = { id = shijianl_zhichi.142 }
-        add_resource = { energy = 90000 sr_dark_matter = 90000 } }
+        } add_resource = { energy = 90000 sr_dark_matter = 90000 }
     } option = {
         name = shijianl_zhichi.121d
         trigger = { check_variable = { which = GWGX_TKXT_JIDIAN_DANYAO value >= 10 }}
@@ -892,7 +895,7 @@ country_event = {
         add_event_chain_counter = { event_chain = gaowei_ganshe_tongkong_xitong_kongzhi
             counter = "danyao_jidian" amount = -10
         } country_event = { id = shijianl_zhichi.142 }
-        add_resource = { energy = 180000 sr_dark_matter = 180000 } }
+        } add_resource = { energy = 180000 sr_dark_matter = 180000 }
     }
 }
 #火控系统
@@ -919,11 +922,8 @@ country_event = {
     option = {
         name = shijianl_zhichi.110zh
         #重新载入控制器
-        enable_special_project = {
-            name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2
-            owner = root
-        }
-    }option = {
+        enable_special_project = { name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2 owner = root }
+    } option = {
         name = shijianl_zhichi.110a
         country_event = { id = shijianl_zhichi.150 }
     } option = {
@@ -938,6 +938,12 @@ country_event = {
     } option = {
         name = shijianl_zhichi.110e
         country_event = { id = shijianl_zhichi.170 }
+    } option = {
+        name = shijianl_zhichi.115a
+        trigger = { NOT = { check_variable = { which = GWGX_TKXT_HUOKONG value = 0 } } }
+        hidden_effect = { set_variable = { which = GWGX_TKXT_HUOKONG value = 0 } }
+        #重新载入控制器
+        enable_special_project = { name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2 owner = root }
     }
 }
 country_event = {
@@ -963,10 +969,7 @@ country_event = {
     option = {
         name = shijianl_zhichi.110zh
         #重新载入控制器
-        enable_special_project = {
-            name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2
-            owner = root
-        }
+        enable_special_project = { name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2 owner = root }
     } option = {
         name = shijianl_zhichi.110a
         country_event = { id = shijianl_zhichi.150 }
@@ -982,6 +985,12 @@ country_event = {
     } option = {
         name = shijianl_zhichi.110e
         country_event = { id = shijianl_zhichi.170 }
+    } option = {
+        name = shijianl_zhichi.115a
+        trigger = { NOT = { check_variable = { which = GWGX_TKXT_HUOKONG value = 0 } } }
+        hidden_effect = { set_variable = { which = GWGX_TKXT_HUOKONG value = 0 } }
+        #重新载入控制器
+        enable_special_project = { name = GAOWEI_GANSHE_KONGZHI_MIANBAN_2 owner = root }
     }
 }
 country_event = {
