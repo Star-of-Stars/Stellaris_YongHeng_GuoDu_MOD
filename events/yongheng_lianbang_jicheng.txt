@@ -391,6 +391,7 @@ country_event = {#切换职能
     }
     option = {
         name = "lianbang_jicheng.10b"
+        set_country_flag = YONGHENG_SAITANA_DEBUG
         country_event = { id = yongheng_debug.100 }
     }
     option = {

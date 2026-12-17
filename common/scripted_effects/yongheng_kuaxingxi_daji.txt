@@ -536,6 +536,11 @@ kuaxingxi_daji_5 = {
     #5.恒星转化为黑洞
     set_star_flag = star_cracked
     set_star_class = sc_black_hole
+    every_starbase_in_system = {
+        fleet = {
+            delete_fleet = this
+        }
+    }
     every_system_planet = {
         limit = { is_star = yes }
         remove_planet = yes

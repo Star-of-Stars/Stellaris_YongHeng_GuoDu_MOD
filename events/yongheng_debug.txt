@@ -452,7 +452,10 @@ country_event = {
 country_event = {
     id = yongheng_debug.100
     title = "yongheng_debug.100.n"
-    desc = "yongheng_debug.100.d"
+    desc = { text = "yongheng_debug.100.d"
+        trigger = { NOT = { has_country_flag = YONGHENG_SAITANA_DEBUG } } }
+    desc = { text = "yongheng_debug.100.d2"
+        trigger = { has_country_flag = YONGHENG_SAITANA_DEBUG } }
     picture = GFX_evt_debris
     show_sound = event_celebration
 
@@ -469,7 +472,10 @@ country_event = {
                 }
                 destroy_situation = this
             }
-        }
+        } remove_country_flag = YONGHENG_SAITANA_DEBUG
+        every_country = {
+            limit = { is_country_type = synth_queen_outposts }
+        } destroy_country = yes
     }
 
     option = {
