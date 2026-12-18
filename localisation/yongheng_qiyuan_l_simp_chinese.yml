@@ -4,7 +4,7 @@ l_simp_chinese:
   #永恒国度
   origin_yinianyongheng:"永恒国度"
   origin_yinianyongheng_desc:"我们的文明相信，群星之间不应只有征服与沉默。\n从家园到星海，从分裂到统一，我们一路走来，始终追寻一种更宏大的秩序——让文明在群星间延续，让不同的世界找到共存的可能。\n如今，新的星域在前方展开。无论我们来自何处，永恒国度的道路都指向同一片未来。"
-  yonghengguoduxiuzheng:"—$HOMEWORLD$['concept_pc_gaia']（规模：£planetsize£50）\n母星系：超级恒星系 / 系外星系\n拥有额外£pop£§Y人口:§!§G+2000§!\n§R由于蠢驴在本地化映射中不支持判断，以及难以区分多个各属性相同的玩家帝国，在多人游戏中只建议一名玩家使用该起源。§!"
+  yonghengguoduxiuzheng:"—$HOMEWORLD$['concept_pc_gaia']（规模：£planetsize£50）\n母星系：超级恒星系 / 系外星系\n拥有额外£pop£§Y人口:§!§G+2000§!\n§Y始终持有宪法豁免§!\n§R由于蠢驴在本地化映射中不支持判断，以及难以区分多个各属性相同的玩家帝国，在多人游戏中只建议一名玩家使用该起源。§!"
   #起源开局
   YONGHENGGUODU_CHAOJIHENGXINGXING_KAIJVTANCHUANG_0:"曾经，我们[GetSpeciesName]在[GetHomeWorldName]的深水疆域之中生根。在漫长的纷争与融合之后，整个文明归于一统。"
   YONGHENGGUODU_CHAOJIHENGXINGXING_KAIJVTANCHUANG_1:"依托世代积淀的知识与工业根基，我们将稳步向外拓殖，在星海之中建立连片领地，秉持自身的信念守望银河。"

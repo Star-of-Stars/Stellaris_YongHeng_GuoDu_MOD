@@ -1,0 +1,6 @@
+﻿#映射：政策与法令
+l_simp_chinese:
+  #====================政策====================#
+  #====================法令====================#
+  edict_yongheng_mod_zhuanshu_keji_qiyong:"§Y启用专属科技§!"
+  edict_yongheng_mod_zhuanshu_keji_qiyong_desc:"启用§B永恒国度MOD§!的专属科技§E（不包含循环科技，这是所有玩家可以研究的）§!\n§R一旦启用就不能关闭（因为关闭不会收回以获得的效果）§!"

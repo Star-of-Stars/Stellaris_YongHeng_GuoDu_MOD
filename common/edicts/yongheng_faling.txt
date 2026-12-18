@@ -1,0 +1,12 @@
+#法令
+yongheng_mod_zhuanshu_keji_qiyong = {
+    #生效时间
+    length = 3600000
+    #图标
+    icon = "GFX_edict_type_policy"
+    #条件
+    potential = { is_ai = no }
+    effect = { set_country_flag = yongheng_mod_wanjia }
+    #ai权重
+    ai_weight = { weight = 0 }
+}

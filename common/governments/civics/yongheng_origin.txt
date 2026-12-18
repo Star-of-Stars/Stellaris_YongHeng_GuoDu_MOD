@@ -58,5 +58,6 @@ origin_yinianyongheng ={
     flags = {
         #起源flag
         custom_start_screen
+        constitutional_immunity
     }
 }

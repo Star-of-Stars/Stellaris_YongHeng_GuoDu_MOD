@@ -67,3 +67,12 @@ l_simp_chinese:
   WEIOEA1:"我们现在拥有研究跨星际打击武器的能力了"
   WEIOEA2:"舰船武器平台注定只能在恒星系内发挥作用，依托巨构武器平台，我们有能力跨恒星系进行打击。"
   tech_gaowei_daji_lilun_desc:"舰船武器平台注定只能在恒星系内发挥作用，依托巨构武器平台，我们有能力跨恒星系进行打击。"
+
+  tech_physics_quanxunhuan:"物理学循环集成"
+  XUNOA1:"依托强大的科研能力，我们得以高效的研究循环科技"
+  XUNOA2:"依托强大的科研能力，我们得以高效的研究循环科技"
+  tech_physics_quanxunhuan_desc:"依托强大的科研能力，我们得以高效的研究循环科技"
+  tech_society_quanxunhuan:"社会学循环集成"
+  tech_society_quanxunhuan_desc:"依托强大的科研能力，我们得以高效的研究循环科技"
+  tech_engineering_quanxunhuan:"工程学循环集成"
+  tech_engineering_quanxunhuan_desc:"工程学循环集成"

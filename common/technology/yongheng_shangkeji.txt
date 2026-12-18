@@ -20,7 +20,10 @@ tech_shang_lilun = {
     is_dangerous = no
     #限制
     potential = {
-        has_authority = yongheng_shengquan
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
         is_ai = no
         NOT = { is_country_type = fallen_empire }
         NOT = { is_country_type = awakened_fallen_empire }
