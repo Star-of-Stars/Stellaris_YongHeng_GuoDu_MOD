@@ -31,6 +31,8 @@ l_simp_chinese:
   JG_WUJIN_ZHUZAI:"无尽主宰"
   #防御平台
   DP_ZHUFANG_KJZQD:"驻防空间站区段"
+  #离子加农炮台
+  IC_HUIMIE_PINGTAI:"离子毁灭炮台区段"
   #深空擎天堡
   DS_XINGYAO_TIANBAO_I:"星耀天堡"
   DS_XINGYAO_TIANBAO_II:"星耀天堡"
