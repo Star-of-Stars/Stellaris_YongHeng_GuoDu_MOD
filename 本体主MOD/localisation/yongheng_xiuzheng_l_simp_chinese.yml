@@ -1,0 +1,16 @@
+﻿#映射：修正、决议与议程
+l_simp_chinese:
+#==========#----------修正----------#==========#
+  yuanheng_xinggui_1_xz:"渊衡星轨系统·节点修复"
+  yuanheng_xinggui_2_xz:"渊衡星轨系统·主体修复"
+  yuanheng_xinggui_3_xz:"渊衡星轨系统"
+  cunhu_zhiling:"存护指令"
+  buyaun_canyv_xinghai_shiwu:"不愿参与星海事务"
+
+#==========#----------决议----------#==========#
+  yongheng_jianzao_fangzhou:"§Y建造方舟舰§!"
+  yongheng_jianzao_fangzhou_desc:"庞大的工程将在我们的首都启动，建造一艘永恒方舟舰。"
+#==========#----------议程----------#==========#
+  council_agenda_agenda_yongheng_fangzhou_qianzhi_name:"永恒方舟筹备"
+  council_agenda_agenda_yongheng_fangzhou_qianzhi_desc:"统筹工程资源、完成巨型船体前置论证与生态自持方案推演。这项议程将为永恒方舟的建造工程扫清前置障碍，解锁对应的巨型工程科技。"
+  council_agenda_agenda_yongheng_fangzhou_qianzhi_txt:"解锁科技：§Y永恒方舟工程§!"

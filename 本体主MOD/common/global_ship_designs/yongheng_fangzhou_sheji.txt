@@ -1,0 +1,270 @@
+#==========永恒方舟==========#
+ship_design = {
+    name = "NAME_yongheng_yongheng_fangzhou_sheji"
+    ship_size = yongheng_fangzhou
+    section = {
+        template = "FZ_YONGHENG_FANGZHOU"
+        slot = "mid"
+
+        component = { slot = "TITANIC_01" template = "COMP_ENTROPY_LANCE" }
+        component = { slot = "TITANIC_02" template = "COMP_ENTROPY_LANCE" }
+        component = { slot = "TITANIC_03" template = "COMP_ENTROPY_LANCE" }
+        component = { slot = "TITANIC_04" template = "COMP_ENTROPY_LANCE" }
+
+        component = { slot = "EXTRA_LARGE_01" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_02" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_03" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_04" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_05" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_06" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_07" template = "YONGHENG_X_GUANGMIAO" }
+        component = { slot = "EXTRA_LARGE_08" template = "YONGHENG_X_GUANGMIAO" }
+
+        component = { slot = "STRIKE_CRAFT_01" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_02" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_03" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_04" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_05" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_06" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_07" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_08" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_09" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_10" template = "YONGHENG_H_ZHANDOUJI" }
+
+        component = { slot = "STRIKE_CRAFT_11" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_12" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_13" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_14" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_15" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_16" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_17" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_18" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_19" template = "YONGHENG_H_ZHANDOUJI" }
+        component = { slot = "STRIKE_CRAFT_20" template = "YONGHENG_H_ZHANDOUJI" }
+
+        component = { slot = "LARGE_GUN_01" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_02" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_03" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_04" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_05" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_06" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_07" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_08" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_09" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_10" template = "YONGHENG_L_HUOPAO" }
+
+        component = { slot = "LARGE_GUN_11" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_12" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_13" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_14" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_15" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_16" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_17" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_18" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_19" template = "YONGHENG_L_HUOPAO" }
+        component = { slot = "LARGE_GUN_20" template = "YONGHENG_L_HUOPAO" }
+
+        component = { slot = "LARGE_GUN_21" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_22" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_23" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_24" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_25" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_26" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_27" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_28" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_29" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_30" template = "YONGHENG_L_JIGUANG" }
+
+        component = { slot = "LARGE_GUN_31" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_32" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_33" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_34" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_35" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_36" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_37" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_38" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_39" template = "YONGHENG_L_JIGUANG" }
+        component = { slot = "LARGE_GUN_40" template = "YONGHENG_L_JIGUANG" }
+
+        component = { slot = "SMALL_GUN_01" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_02" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_03" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_04" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_05" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_06" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_07" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_08" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_09" template = "YONGHENG_P_FANGKONG" }
+        component = { slot = "SMALL_GUN_10" template = "YONGHENG_P_FANGKONG" }
+
+        component = { slot = "LARGE_UTILITY_1" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_2" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_3" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_4" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_5" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_6" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_7" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_8" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_9" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_10" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_11" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_12" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_13" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_14" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_15" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_16" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_17" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_18" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_19" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_20" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_21" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_22" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_23" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_24" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_25" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_26" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_27" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_28" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_29" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_30" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_31" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_32" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_33" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_34" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_35" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_36" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_37" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_38" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_39" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_40" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_41" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_42" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_43" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_44" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_45" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_46" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_47" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_48" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_49" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_50" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_51" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_52" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_53" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_54" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_55" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_56" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_57" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_58" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_59" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_60" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_61" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_62" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_63" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_64" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_65" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_66" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_67" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_68" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_69" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_70" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_71" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_72" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_73" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_74" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_75" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_76" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_77" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_78" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_79" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_80" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_91" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_92" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_93" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_94" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_95" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_96" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_97" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_98" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_99" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_100" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_101" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_102" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_103" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_104" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_105" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_106" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_107" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_108" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_109" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_110" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_111" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_112" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_113" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_114" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_115" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_116" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_117" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_118" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_119" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_120" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "LARGE_UTILITY_121" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_122" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_123" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_124" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_125" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_126" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_127" template = "YONGHENG_L_FUHEDUNJIA" }
+        component = { slot = "LARGE_UTILITY_128" template = "YONGHENG_L_FUHEDUNJIA" }
+
+        component = { slot = "AUX_UTILITY_1" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_2" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_3" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_4" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_5" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_6" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_7" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_8" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_9" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_10" template = "YONGHENG_A_ZHICHI_JIQUN" }
+
+        component = { slot = "AUX_UTILITY_11" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_12" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_13" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_14" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_15" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_16" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_17" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_18" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_19" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_20" template = "YONGHENG_A_ZHICHI_JIQUN" }
+
+        component = { slot = "AUX_UTILITY_21" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_22" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_23" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_24" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_25" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_26" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_27" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_28" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_29" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_30" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_31" template = "YONGHENG_A_ZHICHI_JIQUN" }
+        component = { slot = "AUX_UTILITY_32" template = "YONGHENG_A_ZHICHI_JIQUN" }
+    }
+    required_component = "SHANG_FANYINGDUI"
+    required_component = "SHANG_YUEQIAN"
+    required_component = "YONGHENG_ZZDN_JVXIANG"
+    required_component = "SHANG_TUIJINGQI"
+    required_component = "SHANG_CHUANGANQI"
+}

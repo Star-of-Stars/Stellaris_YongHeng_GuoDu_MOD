@@ -1,0 +1,152 @@
+#==========起源==========#
+spriteTypes = {
+    #起源大图
+    spriteType = {
+        name = "GFX_yinianyongheng"
+        texturefile = "gfx/interface/event_pictures/yinianyongheng.dds"
+    }
+}
+#==========议程==========#
+spriteTypes = {
+    #方舟舰筹备
+    spriteType = {
+        name = "GFX_council_agenda_icon_agenda_yongheng_fangzhou_qianzhi"
+        textureFile = "gfx/interface/icons/agenda_icons/yongheng_fangzhou_qianzhi.dds"
+    }
+}
+#==========联邦==========#
+spriteTypes = {
+    #联合协定
+    spriteType = {
+        name = "GFX_lianhe_xieding_lianbang"
+        textureFile = "gfx/interface/icons/federation/federation_types/lianhe_xieding_tubiao.dds"
+    }
+}
+#==========事件==========#
+spriteTypes = {
+    #DEBUG设施验收
+    spriteType = {
+        name = "GFX_sheshiyanshou"
+        texturefile = "gfx/interface/event_pictures/sheshiyanshou.dds"
+        masking_texture = "gfx/interface/situation_log/event_mask.dds"
+        alwaystransparent = yes
+    }
+    #哈气1
+    spriteType = {
+        name = "GFX_text_YHHAQIA"
+        textureFile = gfx/interface/icons/cutefe_message/yhhaqia.dds
+    }
+}
+#==========巨构==========#
+spriteTypes = {
+    #渊衡星轨系统
+    spriteType = {
+        name = "GFX_yuanheng_xinggui"
+        texturefile = "gfx/interface/planetview/megastructure_background/yuanheng_xinggui.dds"
+    }
+    #高维干涉透孔系统
+    spriteType = {
+        name = "GFX_gaowei_ganshe"
+        texturefile = "gfx/interface/planetview/megastructure_background/gaowei_ganshe.dds"
+    }
+}
+#==========战舰侧边栏==========#
+spriteTypes = {
+    #熵态立场反应堆
+    spriteType = {
+        name = "GFX_shangfanyingdui"
+        texturefile = "gfx/interface/ship_parts/fanyingdui.dds"
+    }
+    #高维矢量推进器
+    spriteType = {
+        name = "GFX_shangtuijingqi"
+        texturefile = "gfx/interface/ship_parts/tuijingqi.dds"
+    }
+    #膜熵隧跃迁引擎
+    spriteType = {
+        name = "GFX_yueqianyingqing"
+        texturefile = "gfx/interface/ship_parts/yueqianyingqing.dds"
+    }
+    #熵扰动相空间探测器
+    spriteType = {
+        name = "GFX_shangchuanganqi"
+        texturefile = "gfx/interface/ship_parts/chuanganqi.dds"
+    }
+}
+#==========作战电脑==========#
+spriteTypes = {
+    #蜂拥
+    spriteType = {
+        name = "GFX_fengyong_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/swarm.png"
+    }
+    #攻城
+    spriteType = {
+        name = "GFX_gongchneg_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/torpedo.png"
+    }
+    #哨戒
+    spriteType = {
+        name = "GFX_shaojie_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/picket.png"
+    }
+    #线列
+    spriteType = {
+        name = "GFX_xianlie_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/line.png"
+    }
+    #炮击
+    spriteType = {
+        name = "GFX_paoji_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/artillery.png"
+    }
+    #航母
+    spriteType = {
+        name = "GFX_hangmu_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/carrier.png"
+    }
+    #平台
+    spriteType = {
+        name = "GFX_pingtai_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/platform.png"
+    }
+    #平台
+    spriteType = {
+        name = "GFX_zhihui_zhenlie"
+        texturefile = "gfx/interface/icons/ship_parts/computers/colossus.png"
+    }
+}
+#光环
+spriteTypes = {
+    #火控干涉
+    spriteType = {
+        name = "GFX_huokong_ganshe"
+        texturefile = "gfx/interface/icons/ship_parts/huokongganshe.png"
+    }
+    #舰队维护
+    spriteType = {
+        name = "GFX_jiandui_weihu"
+        texturefile = "gfx/interface/icons/ship_parts/jianduiweihu.png"
+    }
+}
+#武器
+spriteTypes = {
+    #动能武器
+    spriteType = {
+        name = "GFX_YONGHENG_SML_HUOPAO"
+        texturefile = "gfx/interface/icons/ship_parts/YONGHENG_SML_HUOPAO.png"
+    }
+    #能量武器
+    spriteType = {
+        name = "GFX_YONGHENG_SML_JIGUANG"
+        texturefile = "gfx/interface/icons/ship_parts/YONGHENG_SML_JIGUANG.png"
+    }
+}
+#盾甲
+spriteTypes = {
+    #护盾+装甲
+    spriteType   = {
+        name = "GFX_YONGHENG_SML_FUHEDUNJIA"
+        texturefile = "gfx/interface/icons/ship_parts/YONGHENG_SML_FUHEDUNJIA.png"
+    }
+}

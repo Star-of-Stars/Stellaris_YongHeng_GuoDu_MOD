@@ -1,0 +1,274 @@
+#方舟舰建筑：防御
+yongheng_arkship_armor = {
+    #图标
+    icon = "GFX_arkship_archaeo_armor"
+    #限制
+    starbase_type = arkship
+    #时间
+    construction_days = 180
+    #类型
+    category = sm_defense_cat
+    #生效数量
+    starbase_limit = { base = -1 }
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技
+    show_in_tech = "tech_entropy_ord"
+    #显示
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+        has_technology = tech_entropy_ord
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+        }
+    }
+    #添加
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    equipped_component = YONGHENG_L_FUHEDUNJIA
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_arkship_armor_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_arkship_zhichi_jiqun = {
+    #图标
+    icon = "GFX_ship_part_nanite_repair_system_synth_queen"
+    #限制
+    starbase_type = arkship
+    #时间
+    construction_days = 180
+    #类型
+    category = sm_defense_cat
+    #生效数量
+    starbase_limit = { base = -1 }
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技
+    show_in_tech = "tech_entropy_ord"
+    #显示
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+        has_technology = tech_entropy_ord
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+        }
+    }
+    #添加
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    equipped_component = YONGHENG_A_ZHICHI_JIQUN
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_arkship_zhichi_jiqun_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_arkship_huokong_ganshe = {
+    #图标
+    icon = "GFX_huokong_ganshe"
+    #限制
+    starbase_type = arkship
+    #时间
+    construction_days = 180
+    #类型
+    category = sm_aura_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技
+    show_in_tech = "tech_entropy_ord"
+    #显示
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+        has_technology = tech_entropy_ord
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+        }
+    }
+    #添加
+    equipped_component = GH_HUOKONG_GANSHE
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_arkship_jiandui_weihu = {
+    #图标
+    icon = "GFX_jiandui_weihu"
+    #限制
+    starbase_type = arkship
+    #时间
+    construction_days = 180
+    #类型
+    category = sm_aura_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技
+    show_in_tech = "tech_entropy_ord"
+    #显示
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+        has_technology = tech_entropy_ord
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+        }
+    }
+    #添加
+    equipped_component = GH_JIANDUI_WEIHU
+    #ai权重
+    ai_weight = { weight = 0 }
+}

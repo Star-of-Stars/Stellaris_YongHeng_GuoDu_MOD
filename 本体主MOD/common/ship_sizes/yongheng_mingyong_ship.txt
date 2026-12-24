@@ -1,0 +1,87 @@
+#民用舰船
+yongheng_wuzhuang_science = {
+    #速度
+    max_speed = 160
+    #加速与转向
+    acceleration = 0.3
+    rotation_speed = 0.2
+    #血条
+    max_hitpoints = 50000
+    #修正
+    modifier = { ship_evasion_add = 50 }
+    ship_modifier = { ship_hyperlane_range_add = 10 }
+    #尺寸
+    size_multiplier = 1
+    fleet_slot_size = 1
+    #图标
+    map_counter_icon = ship_counter_4
+    icon = ship_size_science
+    #模型
+    entity = "science_ship_entity"
+    #区段
+    section_slots = { "mid" = { locator = "part1" } }
+    num_target_locators = 0
+    #空间站
+    is_space_station = no
+    #建造时间
+    base_buildtime = 60
+    #脱战
+    combat_disengage_chance = 2.0
+    #默认设计
+    enable_default_design = yes
+    enable_3dview_in_ship_browser = yes
+    #玩家设计
+    is_designable = yes
+    components_add_to_cost = no
+    #前置科技
+    prerequisites = { "tech_destroyers" }
+    #民用船
+    is_civilian = yes
+    #类型
+    class = shipclass_science_ship
+    #建造场所
+    construction_type = { starbase_shipyard starbase_beastport }
+    #组件
+    required_component_set = "power_core"
+    required_component_set = "ftl_components"
+    required_component_set = "thruster_components"
+    required_component_set = "sensor_components"
+    #主动模式？
+    valid_target_aggressive_stance = no
+    #自动升级
+    auto_upgrade = yes
+    #资源
+    resources = {
+        category = ships
+        cost = {
+            alloys = 200
+        }
+        upkeep = {
+            energy = 1
+        }
+    }
+    #拥有？
+    potential_country = {
+        is_mercenary = no
+        NOT = { is_country_type = mindwarden_enclave }
+        OR = {
+            has_technology = tech_hyper_drive_1
+            has_technology = tech_hyper_drive_2
+            has_technology = tech_hyper_drive_3
+            has_technology = tech_jump_drive_1
+            has_technology = tech_psi_jump_drive_1
+        }
+        OR = {
+            has_origin = origin_yinianyongheng
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #都可解锁？
+    available_to_everyone = yes
+    #ai逻辑
+    ai_ship_data = {
+        min = value:desired_science_ships
+        system_mult = value:desired_science_ships_system_mult
+        max = value:max_science_ships
+    }
+}

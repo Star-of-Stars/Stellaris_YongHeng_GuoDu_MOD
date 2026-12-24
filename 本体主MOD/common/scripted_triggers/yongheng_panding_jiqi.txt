@@ -1,0 +1,39 @@
+#是本模组的机械失落帝国
+is_yongheng_jixie_diguo = {
+    OR = {
+        is_country_type = fallen_empire
+        is_country_type = awakened_fallen_empire
+    }
+    has_authority = shouwang_xiancheng_jvzhen
+}
+is_yongheng_jixie_diguo_shiluo = {
+    is_country_type = fallen_empire
+    has_authority = shouwang_xiancheng_jvzhen
+}
+is_yongheng_jixie_diguo_juexing = {
+    is_country_type = awakened_fallen_empire
+    has_authority = shouwang_xiancheng_jvzhen
+}
+is_yongheng_guodu_wanjian = {
+    has_origin = origin_yinianyongheng
+    has_country_flag = xiwai_wanjia
+}
+is_dreadnought = {
+    is_ship_size = dreadnought
+}
+#是方舟
+is_yongheng_fangzhou_and_stellaris = {
+    OR = {
+        has_starbase_size = civilian_arkship_tier_1
+        has_starbase_size = civilian_arkship_tier_2
+        has_starbase_size = civilian_arkship_tier_3
+        has_starbase_size = science_arkship_tier_1
+        has_starbase_size = science_arkship_tier_2
+        has_starbase_size = science_arkship_tier_3
+        has_starbase_size = military_arkship_tier_1
+        has_starbase_size = military_arkship_tier_2
+        has_starbase_size = military_arkship_tier_3
+        has_starbase_size = yongheng_fangzhou
+
+    }
+}

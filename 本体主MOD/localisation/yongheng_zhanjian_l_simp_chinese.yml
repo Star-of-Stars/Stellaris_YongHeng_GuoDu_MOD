@@ -1,0 +1,39 @@
+﻿#映射：舰船设计、舰队、舰船
+l_simp_chinese:
+#==========战舰设计==========#
+  NAME_yongheng_miyv_huhang_sheji:"防卫泰坦"
+  NAME_yongheng_shemi_zhanxun_sheji:"防卫战巡"
+  NAME_yongheng_beiln_taitan_sheji:"防卫护航"
+  NAME_yongheng_beiln_taitan_wanjia_sheji:"悖论泰坦"
+  NAME_yongheng_shemi_zhanxun_wanjia_sheji:"神秘战巡"
+  NAME_yongheng_miyv_huhang_wanjia_sheji:"密语护航"
+  NAME_yongheng_yongheng_fangzhou_sheji:"永恒方舟"
+
+#==========舰队==========#
+  NAME_yongneg_zhanzheng_jiandui_1:"中枢舰队"
+  NAME_yongneg_zhanzheng_jiandui_2:"界元舰队"
+  NAME_yongneg_zhanzheng_jiandui_3:"星雨舰队"
+  NAME_yongneg_zhanzheng_jiandui_4:"破碎舰队"
+  NAME_yongneg_zhanzheng_jiandui_5:"岁月舰队"
+
+#==========舰船==========#
+  #无畏舰
+  dreadnought:"无畏舰"
+  dreadnought_plural:"无畏舰"
+  dreadnought_cap:"无畏舰"
+  SHIP_GRAPHICS_DREADNOUGHT_DESC:"无畏舰是一种超级泰坦，她不需要昂贵我维护容量，却拥有比肩悖论泰坦的实力。"
+  #荣耀
+  rongyao:"荣耀"
+  rongyao_plural:"荣耀"
+  rongyao_cap:"荣耀"
+  SHIP_GRAPHICS_RONGYAO_DESC:"永恒荣耀是一种集成多种功能的超级舰船，作为帝国的移动造船厂，她拥有不俗的自卫火力与装甲，强大的造船能力让舰队可以在前线快速得到补充。"
+  #方舟
+  yongheng_fangzhou:"永恒方舟"
+  yongheng_fangzhou_plyral:"永恒方舟"
+  yongheng_fangzhou_cap:"永恒方舟"
+  SHIP_GRAPHICS_YONGHENG_FANGZHOU_DESC:"永恒方舟堪称工程学奇迹，她的舰载殖民地拥有庞大的人口承载能力与生产力，同时拥有不俗的自卫火力。"
+  #民用船
+  yongheng_wuzhuang_science:"武装科研船"
+  yongheng_wuzhuang_science_plural:"武装科研船"
+  yongheng_wuzhuang_science_cap:"武装科研船"
+  SHIP_GRAPHICS_YONGHENG_WUZHUANG_SCIENCE_DESC:"承载科考人员与传感阵列的武装载体。它将求知的目光投向未知星域，同时备有自卫武备，在危机四伏的深空之中守护文明的探索之路。"

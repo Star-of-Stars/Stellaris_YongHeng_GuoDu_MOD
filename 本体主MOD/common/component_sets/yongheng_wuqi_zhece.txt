@@ -1,0 +1,70 @@
+#武器注册
+component_set = {
+    key = "COMP_ENTROPY_LANCE_ZHUCE"
+    icon = "GFX_ship_part_perdition_beam"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_T_JUEWANG_ZHUCE"
+    icon = "GFX_ship_part_arkship_devastator"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_X_GUANGMIAO_ZHUCE"
+    icon = "GFX_ship_part_beholder_cloud_weapon"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_SML_HUOPAO_ZHUCE"
+    icon = "GFX_YONGHENG_SML_HUOPAO"
+    icon_frame = 1
+}
+component_set = {
+    key = "YONGHENG_SML_JIGUANG_ZHUCE"
+    icon = "GFX_YONGHENG_SML_JIGUANG"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_H_ZHANDOUJI_ZHUCE"
+    icon = "GFX_ship_part_psionic_bombers"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_G_XINGLEI_ZHUCE"
+    icon = "GFX_ship_part_space_whale_weapon_1"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_P_FANGKONG_ZHUCE"
+    icon = "GFX_ship_part_flak_batteries_4"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_SML_FUHEDUNJIA_ZHUCE"
+    icon = "GFX_YONGHENG_SML_FUHEDUNJIA"
+    icon_frame = 1
+}
+
+component_set = {
+    key = "YONGHENG_A_ZHICHI_JIQUN_ZHUCE"
+    icon = "GFX_ship_part_nanite_repair_system_synth_queen"
+    icon_frame = 1
+}
+
+component_set = {
+    KEY = "JINGJIE_SHUNCAI_ZHUCE"
+    icon = "GFX_ship_part_deluge"
+    icon_frame = 1
+}
+component_set = {
+    KEY = "ZHENGBEN_GUIYUAN_ZHUCE"
+    icon = "GFX_ship_part_nanobot_diffuser"
+    icon_frame = 1
+}

@@ -1,0 +1,44 @@
+#决议
+yongheng_jianzao_fangzhou = {
+    #有归属（是殖民地/有人）
+    owned_planets_only = yes
+    #音效
+    sound = event_administrative_work
+    #图标
+    icon = "yongheng_jianzao_fangzhou"
+    #资源
+    resources = {
+        category = decisions#决议
+        cost = {
+            influence = 500
+            alloys = 100000
+            energy = 10000
+            unity = 5000
+            volatile_motes = 5000
+            exotic_gases = 5000
+            rare_crystals = 5000
+            sr_living_metal = 100
+            sr_dark_matter = 500
+        }
+    }
+    #耗时
+    enactment_time = 720
+    #条件
+    potential = {
+        this = { is_capital = yes }
+        owner = {
+            OR = {
+                has_origin = origin_yinianyongheng
+                has_country_flag = yongheng_mod_wanjia
+            }
+            is_ai = no
+            has_technology = tech_yongheng_fangzhou_jianzao
+        }
+    }
+    #执行
+    effect = {
+        yongheng_fangzhou = yes
+    }
+    #ai权重
+    ai_weight = { weight = 0 }
+}

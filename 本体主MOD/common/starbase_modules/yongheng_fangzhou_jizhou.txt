@@ -1,0 +1,57 @@
+#方舟舰模块：基轴
+yongheng_arkship_spinal_devastator_mount = {
+    #图标
+    icon = "GFX_arkship_spinal_devastator_mount"
+    #位置
+    section = "YONGHENG_FANGZHOU_JIZHOU_QVHUA"
+    #建造
+    construction_days = 720
+    #限制：方舟
+    starbase_type = arkship
+    #分类
+    category = sm_spinal_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }
+        OR = {
+            has_starbase_size = civilian_arkship_tier_3
+            has_starbase_size = science_arkship_tier_3
+            has_starbase_size = military_arkship_tier_3
+            has_starbase_size = yongheng_fangzhou
+
+        }
+    }
+    #科技显示
+    show_in_tech = "tech_entropy_ord"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #安装于基轴
+    fits_on_slots = { spinal_mount_1 }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 10000
+            rare_crystals = 1000
+            unity = 1000
+        }
+    }
+    component_set = YONGHENG_T_JUEWANG_ZHUCE
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_arkship_spinal_devastator_mount_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+

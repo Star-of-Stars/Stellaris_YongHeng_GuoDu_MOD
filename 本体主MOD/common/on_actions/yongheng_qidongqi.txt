@@ -1,0 +1,44 @@
+#首都殖民地初始化
+empire_init_capital_colony = {
+    events = {
+        xiwai_xingxi.1
+    }
+}
+#游戏开始时
+on_game_start_country = {
+    events = {
+        xiwai_xingxi.3
+        xiwai_xingxi.2
+    }
+}
+#按下开始
+on_press_begin = {
+    events = {
+        yongheng_debug.3
+    }
+}
+#月脉冲
+on_monthly_pulse = {
+    events = {
+        yongheng_debug.13
+    }
+}
+#领袖死亡
+on_leader_death = {
+    events = {
+        lingxiu.12
+    }
+}
+#自定义外交事件
+on_custom_diplomacy = {
+    events = {
+        lingxiu.11
+        lianbang_jicheng.1
+    }
+}
+#共同体议案通过时
+on_resolution_passed = {
+    events = {
+        yongheng_debug.16
+    }
+}

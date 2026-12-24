@@ -1,0 +1,180 @@
+#方舟舰模块：通用
+yongheng_arkship_engineering = {
+    #图标
+    icon = "GFX_arkship_engineering_bay"
+    #位置
+    section = "YONGHENG_FANGZHOU_MOKUAI_QVHUA"
+    #建造
+    construction_days = 180
+    #限制：方舟
+    starbase_type = arkship
+    #分类
+    category = sm_naval_support_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_hull_brane_extend
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #冲突
+    possible = {
+        count_starbase_modules = {
+            type = arkship_beastport
+            count < 1
+            include_being_constructed = yes
+        }
+    }
+    #科技显示
+    show_in_tech = "tech_hull_brane_extend"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #不能安装在基轴上
+    cannot_fit_on_slots = { spinal_mount_1 }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+        }
+        upkeep = {
+            energy = 2
+        }
+    }
+    #修正
+    station_modifier = {
+        show_only_custom_tooltip = no
+        megastructure_build_speed_mult = 0.2
+    }
+    planet_modifier = {
+        planet_building_capacity_add = 10
+    }
+    #可以造船
+    on_finished = {
+        set_ship_construction_type = starbase_shipyard
+    }
+    on_destroyed = { }
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+
+yongheng_arkship_habitation_module = {
+    #图标
+    icon = "GFX_arkship_habitation_module"
+    #位置
+    section = "YONGHENG_FANGZHOU_MOKUAI_QVHUA"
+    #建造
+    construction_days = 180
+    #限制：方舟
+    starbase_type = arkship
+    #分类
+    category = sm_utility_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_hull_brane_extend
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技显示
+    show_in_tech = "tech_hull_brane_extend"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #不能安装在基轴上
+    cannot_fit_on_slots = { spinal_mount_1 }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            influence = 200
+            exotic_gases = 50
+        }
+        upkeep = {
+            energy = 2
+            exotic_gases = 1
+        }
+    }
+    #修正
+    planet_modifier = {
+        planet_max_districts_add = 50
+        pop_environment_tolerance = 0.2
+    }
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+
+yongheng_arkship_sensor_array = {
+    #图标
+    icon = "GFX_arkship_sensor_array"
+    #位置
+    section = "YONGHENG_FANGZHOU_MOKUAI_QVHUA"
+    #建造
+    construction_days = 180
+    #限制：方舟
+    starbase_type = arkship
+    #分类
+    category = sm_utility_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_hull_brane_extend
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技显示
+    show_in_tech = "tech_hull_brane_extend"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #不能安装在基轴上
+    cannot_fit_on_slots = { spinal_mount_1 }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            influence = 200
+            exotic_gases = 50
+        }
+        upkeep = {
+            energy = 2
+            exotic_gases = 1
+        }
+    }
+    #修正
+    station_modifier = {
+        ship_sensor_range_add = 10
+        ship_hyperlane_range_add = 10
+        science_ship_survey_speed = 1
+    }
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+

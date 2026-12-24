@@ -1,0 +1,784 @@
+#====================#     T     #====================#
+weapon_component_template = {
+    #KEY
+    key = "COMP_ENTROPY_LANCE"
+    #槽位：T
+    size = titanic
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_ship_part_perdition_beam"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "COMP_ENTROPY_LANCE_ZHUCE"
+    #发射特效
+    projectile_gfx = "perdition_beam"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy t_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 10000
+            volatile_motes = 2000
+            exotic_gases = 2000
+            rare_crystals = 2000
+            sr_living_metal = 100
+            sr_dark_matter = 1000
+            astral_threads = 500
+        }
+        upkeep = {
+            #维护费用
+            alloys = 100
+            volatile_motes = 20
+            exotic_gases = 20
+            rare_crystals = 20
+        }
+    }
+    #能源
+    power = -500
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 270
+    #伤害
+    damage = { min = 5000 max = 10000 }
+    #射程
+    range = 500 min_range = 10
+    #开火时间:一天=10
+    total_fire_time = 100
+    #护盾穿透
+    shield_penetration = 0.5
+    #装甲穿透
+    armor_penetration = 0.5
+    #护盾，护甲，船体伤害
+    #armor_damage = 8000 hull_damage = 8000 shield_damage = 8000
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #升级费用
+    #upgrades_to = ???
+    #武器模型：灵爆
+    entity = "large_space_cloud_weapon_entity"
+    #连带伤害及范围
+    collateral_damage = 500
+    collateral_range = 50
+}
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_T_JUEWANG"
+    #槽位：T
+    size = titanic
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_ship_part_arkship_devastator"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_T_JUEWANG_ZHUCE"
+    #发射特效
+    projectile_gfx = "arkship_01_devastator_laser"
+    #影藏
+    hidden = yes
+    #武器标签（武器类型）
+    tags = { weapon_type_energy t_slot weapon_role_artillery }
+    #限制
+    potential = { is_ship_size = yongheng_fangzhou }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        upkeep = {
+            #维护费用
+            alloys = 100
+            volatile_motes = 20
+            exotic_gases = 20
+            rare_crystals = 20
+        }
+    }
+    #能源
+    power = -100
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 270
+    #伤害
+    damage = { min = 10000 max = 20000 }
+    #射程
+    range = 500 min_range = 10
+    #开火时间:一天=10
+    total_fire_time = 100
+    #护盾穿透
+    shield_penetration = 0.8
+    #装甲穿透
+    armor_penetration = 0.8
+    #护盾伤害
+    shield_damage = 5
+    #装甲伤害
+    armor_damage = 3
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.8
+    #精度
+    accuracy = 0.9
+    #升级费用
+    #upgrades_to = ???
+    #武器模型：灵爆
+    entity = "large_space_cloud_weapon_entity"
+    #连带伤害及范围
+    collateral_damage = 10000
+    collateral_range = 200
+}
+
+#====================#     X     #====================#
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_X_GUANGMIAO"
+    #槽位：X
+    size = extra_large
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_ship_part_beholder_cloud_weapon"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_X_GUANGMIAO_ZHUCE"
+    #发射特效
+    projectile_gfx = "tachyon_lance"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy x_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 5000
+            volatile_motes = 1000
+            exotic_gases = 1000
+            rare_crystals = 1000
+            sr_living_metal = 50
+            sr_dark_matter = 100
+            astral_threads = 100
+        }
+        upkeep = {
+            #维护费用
+            alloys = 50
+            volatile_motes = 10
+            exotic_gases = 10
+            rare_crystals = 10
+        }
+    }
+    #能源
+    power = -100
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 1000 max = 2000 }
+    #射程
+    range = 400
+    #开火时间:一天=10
+    total_fire_time = 30
+    #护盾穿透
+    shield_penetration = 0.8
+    #装甲穿透
+    armor_penetration = 0.8
+    #护盾伤害
+    shield_damage = 5
+    #装甲伤害
+    armor_damage = 3
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆
+    entity = "large_space_cloud_weapon_entity"
+}
+
+#====================#     L     #====================#
+#==========动能==========#
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_S_HUOPAO"
+    #槽位：L
+    size = small
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_HUOPAO"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_HUOPAO_ZHUCE"
+    #发射特效
+    projectile_gfx = "gauss_cannon_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_kinetic s_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 1000
+            volatile_motes = 100
+        }
+        upkeep = {
+            #维护费用
+            alloys = 25
+            volatile_motes = 5
+        }
+    }
+    #能源
+    power = -50
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 300 max = 600 }
+    #射程
+    range = 200
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 2
+    #装甲伤害
+    armor_damage = 0.8
+    #船体伤害
+    hull_damage = 0.8
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_M_HUOPAO"
+    #槽位：L
+    size = medium
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_HUOPAO"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_HUOPAO_ZHUCE"
+    #发射特效
+    projectile_gfx = "gauss_cannon_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_kinetic m_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 800
+            volatile_motes = 80
+        }
+        upkeep = {
+            #维护费用
+            alloys = 20
+            volatile_motes = 4
+        }
+    }
+    #能源
+    power = -20
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 400 max = 800 }
+    #射程
+    range = 250
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 2
+    #装甲伤害
+    armor_damage = 0.8
+    #船体伤害
+    hull_damage = 0.8
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_L_HUOPAO"
+    #槽位：L
+    size = large
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_HUOPAO"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_HUOPAO_ZHUCE"
+    #发射特效
+    projectile_gfx = "gauss_cannon_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_kinetic l_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 600
+            volatile_motes = 60
+        }
+        upkeep = {
+            #维护费用
+            alloys = 15
+            volatile_motes = 3
+        }
+    }
+    #能源
+    power = -10
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 600 max = 1000 }
+    #射程
+    range = 300
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 2
+    #装甲伤害
+    armor_damage = 0.8
+    #船体伤害
+    hull_damage = 0.8
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+#==========能量==========#
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_S_JIGUANG"
+    #槽位：L
+    size = small
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_JIGUANG"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_JIGUANG_ZHUCE"
+    #发射特效
+    projectile_gfx = "gamma_laser_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy s_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 1000
+            rare_crystals = 100
+        }
+        upkeep = {
+            #维护费用
+            alloys = 25
+            rare_crystals = 5
+        }
+    }
+    #能源
+    power = -50
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 300 max = 600 }
+    #射程
+    range = 200
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 0.8
+    #装甲伤害
+    armor_damage = 2
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_M_JIGUANG"
+    #槽位：L
+    size = medium
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_JIGUANG"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_JIGUANG_ZHUCE"
+    #发射特效
+    projectile_gfx = "gamma_laser_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy m_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 800
+            rare_crystals = 80
+        }
+        upkeep = {
+            #维护费用
+            alloys = 20
+            rare_crystals = 4
+        }
+    }
+    #能源
+    power = -20
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 400 max = 800 }
+    #射程
+    range = 250
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 0.8
+    #装甲伤害
+    armor_damage = 2
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_L_JIGUANG"
+    #槽位：L
+    size = large
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_YONGHENG_SML_JIGUANG"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_SML_JIGUANG_ZHUCE"
+    #发射特效
+    projectile_gfx = "gamma_laser_l"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy l_slot weapon_role_artillery }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 600
+            rare_crystals = 60
+        }
+        upkeep = {
+            #维护费用
+            alloys = 15
+            rare_crystals = 3
+        }
+    }
+    #能源
+    power = -10
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 600 max = 1000 }
+    #射程
+    range = 300
+    #开火时间:一天=10
+    total_fire_time = 20
+    #护盾伤害
+    shield_damage = 0.8
+    #装甲伤害
+    armor_damage = 2
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+
+#====================#     H     #====================#
+strike_craft_component_template = {
+    #KEY
+    key = "YONGHENG_H_ZHANDOUJI"
+    #槽位：H
+    size = LARGE
+    #图片
+    icon = "GFX_ship_part_psionic_bombers"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_H_ZHANDOUJI_ZHUCE"
+    #标签
+    tags = { weapon_type_strike_craft }
+    #攻击实体
+    entity = "bomber_entity"
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 100
+            exotic_gases = 50
+        }
+        upkeep = {
+            #维护费用
+            alloys = 1
+            exotic_gases = 1
+        }
+    }
+    #能源
+    power = -10
+    #AI权重
+    ai_weight = { weight = 1000 }
+    ai_tags = { carrier }
+    #=====战斗机编队=====#
+    #飞机初始数量
+    count = 10
+    #飞机补充数量
+    regeneration_per_day = 5
+    #出击准备时间
+    launch_time = 10
+    #飞机伤害
+    damage = { min = 50 max = 100 }
+    #冷却
+    cooldown = 5
+    #发射距离
+    range = 50
+    #攻击距离
+    engagement_range = 1000
+    #=====战斗机性能=====#
+    #追踪
+    tracking = 1
+    #精度
+    accuracy = 1
+    #血条
+    health = 10000
+    #装甲
+    armor = 5000
+    #护盾
+    shield = 5000
+    #闪避
+    evasion = 0.9
+    #速度
+    speed = 500
+    #旋转
+    rotation_speed = 1
+    #加速
+    acceleration = 1
+    #护盾穿透
+    shield_penetration = 0.8
+    #装甲穿透
+    armor_penetration = 0.8
+    #护盾伤害
+    shield_damage = 2
+    #装甲伤害
+    armor_damage = 2
+    #船体伤害
+    hull_damage = 2
+    #行为
+    ship_behavior = bombers_behavior
+    weapon_type = instant
+    #攻击特效
+    projectile_gfx = "tachyon_lance"
+}
+#====================#     G     #====================#
+
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_G_XINGLEI"
+    #槽位：G
+    size = torpedo
+    #类型
+    type = instant
+    #图片
+    icon = "GFX_ship_part_space_whale_weapon_1"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_G_XINGLEI_ZHUCE"
+    #发射特效
+    projectile_gfx = "gatebuilder_titan_weapon"
+    #武器标签（武器类型）
+    tags = { weapon_type_energy weapon_type_explosive g_slot }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 1000
+            exotic_gases = 100
+            astral_threads = 50
+        }
+        upkeep = {
+            #维护费用
+            alloys = 5
+            exotic_gases = 1
+        }
+    }
+    #能源
+    power = -10
+    #AI权重
+    ai_weight = { weight = 1000 }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 5000 max = 10000 }
+    #射程
+    range = 500
+    #开火时间:一天=10
+    total_fire_time = 60
+    #护盾穿透
+    shield_penetration = 5
+    #装甲穿透
+    armor_penetration = 5
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #船体形倍伤
+    size_damage_factor = 2
+    #武器模型：灵爆？
+    entity = "large_space_cloud_weapon_entity"
+}
+
+#====================#     P     #====================#
+weapon_component_template = {
+    #KEY
+    key = "YONGHENG_P_FANGKONG"
+    #槽位：P
+    size = point_defence
+    #类型
+    type = point_defence
+    #图片
+    icon = "GFX_ship_part_flak_batteries_4"
+    icon_frame = 1
+    #科技
+    prerequisites = { tech_entropy_ord }
+    #武器注册
+    component_set = "YONGHENG_P_FANGKONG_ZHUCE"
+    #发射特效
+    projectile_gfx = "white_laser_pd"
+    #武器标签（武器类型）
+    tags = { weapon_type_point_defense weapon_type_energy }
+    #资源
+    resources = {
+        #种类:武器
+        category = ship_components
+        cost = {
+            #建造费用
+            alloys = 1000
+            volatile_motes = 50
+            exotic_gases = 50
+            rare_crystals = 50
+        }
+        upkeep = {
+            #维护费用
+            alloys = 10
+            volatile_motes = 1
+            exotic_gases = 1
+            rare_crystals = 1
+        }
+    }
+    #能源
+    power = -100
+    #AI权重
+    ai_weight = { weight = 1000 }
+    ai_tags = { weapon_role_point_defense screen }
+    #开火角度
+    firing_arc = 360
+    #伤害
+    damage = { min = 100 max = 200 }
+    #射程
+    range = 100
+    #开火时间:一天=10
+    total_fire_time = 5
+    #拦截范围
+    point_defence_targets = { "missile" "strike_craft" }
+    #护盾穿透
+    shield_penetration = 0.8
+    #装甲穿透
+    armor_penetration = 0.8
+    #护盾伤害
+    shield_damage = 5
+    #装甲伤害
+    armor_damage = 3
+    #船体伤害
+    hull_damage = 2
+    #追踪
+    tracking = 0.5
+    #精度
+    accuracy = 0.8
+    #武器模型：灵爆
+    entity = "large_space_cloud_weapon_entity"
+}

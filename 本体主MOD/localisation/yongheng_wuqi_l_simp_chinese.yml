@@ -1,0 +1,203 @@
+﻿#映射：武器、盾甲、辅助模块、空间站模块、建筑
+l_simp_chinese:
+#==========----------武器----------==========#
+  #T
+  COMP_ENTROPY_LANCE:"高维熵变湮灭长枪"
+  COMP_ENTROPY_LANCE_ZHUCE:"高维熵变湮灭长枪"
+  COMP_ENTROPY_LANCE_ZHUCE_DESC:"定向投射束缚负熵场束，命中瞬间破坏目标局部时空稳态，急速放大物质熵增，同步瓦解护盾与舰船装甲结构。"
+
+  YONGHENG_T_JUEWANG:"绝望之裁决"
+  YONGHENG_T_JUEWANG_ZHUCE:"绝望之裁决"
+  YONGHENG_T_JUEWANG_ZHUCE_DESC:"方舟搭载的巨型长轴能量炮，一道灼热光束横贯星海。被它锁定的目标，几乎没有逃离的余地。"
+
+  #X
+  YONGHENG_X_GUANGMIAO:"结构溃灭光矛"
+  YONGHENG_X_GUANGMIAO_ZHUCE:"结构溃灭光矛"
+  YONGHENG_X_GUANGMIAO_ZHUCE_DESC:"这门巨型长轴武器射出的能量束会在命中点诱发物质连锁失稳。装甲、框架、支撑结构依次崩解，让大型目标在持续的结构性破坏下迅速瓦解。"
+
+  #SML
+  YONGHENG_S_HUOPAO:"重质冲击炮"
+  YONGHENG_M_HUOPAO:"重质冲击炮"
+  YONGHENG_L_HUOPAO:"重质冲击炮"
+  YONGHENG_SML_HUOPAO_ZHUCE:"重质冲击炮"
+  YONGHENG_SML_HUOPAO_ZHUCE_DESC:"大型加速炮，将高密度弹丸推送至极高速度，依靠纯粹动能冲击撕碎护盾，对装甲目标效果有限。"
+
+  YONGHENG_S_JIGUANG:"聚能熔解光炮"
+  YONGHENG_M_JIGUANG:"聚能熔解光炮"
+  YONGHENG_L_JIGUANG:"聚能熔解光炮"
+  YONGHENG_SML_JIGUANG_ZHUCE:"聚能熔解光炮"
+  YONGHENG_SML_JIGUANG_ZHUCE_DESC:"收敛高能粒子束，烧蚀敌方装甲与舰体结构，对护盾效果有限。"
+
+  #H
+  YONGHENG_H_ZHANDOUJI:"熵巡机"
+  YONGHENG_H_ZHANDOUJI_ZHUCE:"熵巡机"
+  YONGHENG_H_ZHANDOUJI_ZHUCE_DESC:"依托高维熵变军械学框架打造的重型舰载机，借由时空扰动效应放大攻击效能，在对抗各类舰船防护时表现出独特的倾向。"
+
+  #G
+  YONGHENG_G_XINGLEI:"断界重型鱼雷"
+  YONGHENG_G_XINGLEI_ZHUCE:"断界重型鱼雷"
+  YONGHENG_G_XINGLEI_ZHUCE_DESC:"一款大质量制导弹药，搭载特制的力场解调战斗部。弹体可以穿透敌方能量屏障直接接触舰体，依靠剧烈的内部能量释放撕裂大型舰船的装甲结构。"
+
+  #P
+  YONGHENG_P_FANGKONG:"熵序拦截阵列"
+  YONGHENG_P_FANGKONG_ZHUCE:"熵序拦截阵列"
+  YONGHENG_P_FANGKONG_ZHUCE_DESC:"依托高维熵变军械学搭建的近距防御阵列，调控局部时空秩序，在近距离范围内对接近的目标进行拦截。"
+
+  #W
+  JINGJIE_SHUNCAI:"净界瞬裁"
+  JINGJIE_SHUNCAI_ZHUCE:"净界瞬裁"
+  JINGJIE_SHUNCAI_ZHUCE_DESC:"刹那间肃清星球一切智慧生灵，基础设施基本完好留存，裁决一瞬落定。"
+  JINGJIE_SHUNCAI_ACTION:"裁决"
+  FLEETORDER_DESTROY_PLANET_WITH_JINGJIE_SHUNCAI:"正在裁决$PLANET|Y$"
+  MESSAGE_DESC_FOR_JINGJIE_SHUNCAI:"被裁决"
+
+  ZHENGBEN_GUIYUAN:"正本归源"
+  ZHENGBEN_GUIYUAN_ZHUCE:"正本归源"
+  ZHENGBEN_GUIYUAN_ZHUCE_DESC:"抹去目标星球原有族群，以帝国创始物种取而代之，并将殖民地主权移交本国。"
+  ZHENGBEN_GUIYUAN_ACTION:"重塑"
+  FLEETORDER_DESTROY_PLANET_WITH_ZHENGBEN_GUIYUAN:"正在重塑$PLANET|Y$"
+  MESSAGE_DESC_FOR_ZHENGBEN_GUIYUAN:"被重塑"
+
+  jvxiang_foujue.1:"会出BUG的！"
+  jvxiang_foujue.2:"你打哪呢？"
+
+#==========----------盾甲----------==========#
+  #SML
+  YONGHENG_S_FUHEDUNJIA:"合界衬层"
+  YONGHENG_M_FUHEDUNJIA:"合界衬层"
+  YONGHENG_L_FUHEDUNJIA:"合界衬层"
+  YONGHENG_SML_FUHEDUNJIA_ZHUCE:"合界衬层"
+  YONGHENG_SML_FUHEDUNJIA_ZHUCE_DESC:"将能量屏障生成基底整合进舰体承力衬层的复合防护体系。力场与实体结构不再相互独立，在受击过程中动态分配承受的压力。"
+
+#==========----------辅助----------==========#
+#A
+  YONGHENG_A_ZHICHI_JIQUN:"集群战术协调模块"
+  YONGHENG_A_ZHICHI_JIQUN_ZHUCE:"集群战术协调模块"
+  YONGHENG_A_ZHICHI_JIQUN_ZHUCE_DESC:"一套适配编队作战的舰载辅助组件。它同步优化本舰的防护回流、损伤代偿与火控演算流程，在多舰协同交火环境下发挥全部设计潜力。"
+#侧槽
+  #通用
+  SHANG_FANYINGDUI:"熵态立场反应堆"
+  SHANG_YUEQIAN:"膜熵隧跃迁引擎"
+  SHANG_TUIJINGQI:"高维矢量推进器"
+  SHANG_CHUANGANQI:"熵扰动相空间探测器"
+  #作战电脑
+  ZZDN_FENGYONG:"蜂拥阵列"
+  ZZDN_GONGCHENG:"攻城阵列"
+  ZZDN_SHAOJIE:"哨戒阵列"
+  ZZDN_XIANLIE:"线列阵列"
+  ZZDN_PAOJI:"炮击阵列"
+  ZZDN_HANGMU:"航母阵列"
+  ZZDN_PIMHTAI:"平台阵列"
+  YONGHENG_ZZDN_JVXIANG:"智慧阵列"
+  #光环
+  GH_HUOKONG_GANSHE:"火控干涉系统"
+  GH_HUOKONG_GANSHE_DESC:"火控链路遭到持续干扰，武器追踪校准失效、命中修正偏移，武器的开火节奏被强制拉长。"
+  GH_HUOKONG_GANSHE_TXT:"火控干涉系统"
+  GH_JIANDUI_WEIHU:"舰队维护系统"
+  GH_JIANDUI_WEIHU_DESC:"舰船接入方舟的维护网络，船体与装甲的再生速率得到提升。"
+  GH_JIANDUI_WEIHU_TXT:"舰队维护系统"
+
+#==========----------模块----------==========#
+#方舟舰
+  #基轴
+  sm_yongheng_arkship_spinal_devastator_mount:"毁灭者主炮"
+  sm_yongheng_arkship_spinal_devastator_mount_desc:"毁灭者desc"
+  sm_yongheng_arkship_spinal_devastator_mount_txt:"$ARKSHIP_COMPONENTS$\n$t$额外£ship_t_slot£武器槽：§G+1§!\n$t$该轴基挂载装配了§Y$YONGHENG_T_JUEWANG$§!。"
+  #模块
+  #修正
+  sm_yongheng_arkship_engineering:"方舟工程中枢"
+  sm_yongheng_arkship_engineering_desc:"工程中枢统筹方舟上全部建造产能，强化巨型构造的建造效率，拓展殖民地建筑承载上限，让这艘移动要塞拥有持续造舰的能力。"
+  sm_yongheng_arkship_habitation_module:"居住模块"
+  sm_yongheng_arkship_habitation_module_desc:"扩建居住区提升了方舟舰的承载能力。走廊也许很狭窄，但这里是家。"
+  sm_yongheng_arkship_sensor_array:"传感系统"
+  sm_yongheng_arkship_sensor_array_desc:"遍布船体的传感器集群，扫视范围内的整片星海。周遭太空里的一切，都无处遁形。"
+  #武器
+  #X
+  sm_yongheng_arkship_lance_battery:"$YONGHENG_X_GUANGMIAO_ZHUCE$"
+  sm_yongheng_arkship_lance_battery_desc:"能量导管噼啪作响，仿佛随时准备释放能无视常规防御的定向能量束。"
+  sm_yongheng_arkship_lance_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_xl_slot£武器槽：§G+16§!\n$t$这些机库将会用于部署§Y$YONGHENG_X_GUANGMIAO_ZHUCE$§!"
+  #L
+  sm_yongheng_arkship_mass_driver_battery:"$YONGHENG_SML_HUOPAO_ZHUCE$"
+  sm_yongheng_arkship_mass_driver_battery_desc:"动能炮台，可靠而无情。最古老的武器依然是最有效的武器之一。"
+  sm_yongheng_arkship_mass_driver_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£武器槽：§G+40§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_HUOPAO_ZHUCE$!"
+  sm_yongheng_arkship_laser_battery:"$YONGHENG_L_JIGUANG$阵列"
+  sm_yongheng_arkship_laser_battery_desc:"成排的$YONGHENG_L_JIGUANG$分布在外层船体上，以机械般的精准度循环锁定目标。"
+  sm_yongheng_arkship_laser_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_L_JIGUANG$§!"
+  #H
+  sm_yongheng_arkship_hangar_bay:"熵巡机机库"
+  sm_yongheng_arkship_hangar_bay_desc:"庞大的机库容纳着随时待命紧急出击的飞行中队。我们的打击范围远超舰体本身。"
+  sm_yongheng_arkship_hangar_bay_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_h_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_H_ZHANDOUJI$§!"
+  #G
+  sm_yongheng_arkship_particle_launcher:"$YONGHENG_G_XINGLEI_ZHUCE$"
+  sm_yongheng_arkship_particle_launcher_desc:"长程粒子发射器对敌人造成毁灭性伤害，在威胁逼近至攻击距离之前将其消灭。"
+  sm_yongheng_arkship_particle_launcher_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_g_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_G_XINGLEI_ZHUCE$§!"
+
+#==========----------建筑----------==========#
+  #L
+  sm_yongheng_arkship_armor:"$YONGHENG_SML_FUHEDUNJIA_ZHUCE$"
+  sm_yongheng_arkship_armor_desc:"交织的力场与致密基材融合为一体，不分彼此。它同时承接冲击、分散能量，将装甲与护盾的防护效能融为一体。代价是持续的负荷对舰体供能与结构提出严苛要求，而方舟舰的体量足以承载这份沉重的防御。"
+  sm_yongheng_arkship_armor_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£通用槽位：§G+80§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_FUHEDUNJIA_ZHUCE$§!"
+  #A
+  sm_yongheng_arkship_zhichi_jiqun:"$YONGHENG_A_ZHICHI_JIQUN_ZHUCE$"
+  sm_yongheng_arkship_zhichi_jiqun_desc:"方舟内置的协同调度设施，统筹防护回流、损伤代偿与火控演算，在多舰协同交火之时，将方舟作为编队核心的全部潜力发挥出来。"
+  sm_yongheng_arkship_zhichi_jiqun_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_a_slot£通用槽位：§G+10§!\n$t$这些机库将会用于部署§Y$YONGHENG_A_ZHICHI_JIQUN_ZHUCE$§!"
+  #光环
+  sm_yongheng_arkship_huokong_ganshe:"$GH_HUOKONG_GANSHE$"
+  sm_yongheng_arkship_huokong_ganshe_desc:"方舟舰搭载的大功率干涉阵列，持续向外播撒广域干扰场。庞大的能源储备支撑它稳定覆盖大片空域，瓦解敌方舰队的协同火控。"
+  sm_yongheng_arkship_jiandui_weihu:"$GH_JIANDUI_WEIHU$"
+  sm_yongheng_arkship_jiandui_weihu_desc:"方舟舰内置的自动化抢修阵列，持续向舰队友舰输送修复指令与补给能量。在它的支援范围内，友方舰船的船体与装甲损伤能够快速自愈。"
+
+  #对原版的修改（兼容性适配）
+  sm_yongheng_arkship_energy_hub: "超导线圈"
+  sm_yongheng_arkship_energy_hub_desc: "超导电缆网格贯穿船体，消除了电阻损耗，并最大化了向各个系统的电力输送。"
+  sm_yongheng_arkship_food_hub: "气候优化控制站"
+  sm_yongheng_arkship_food_hub_desc: "将每一个种植舱和水培甲板推至运行极限的环境控制系统。"
+  sm_yongheng_arkship_hydroponics_bay: "扩建栽培甲板"
+  sm_yongheng_arkship_hydroponics_bay_desc: "船体的部分区段被改造用于大规模水培种植。"
+  sm_yongheng_arkship_harvest_processing_arrays: "采集品处理阵列"
+  sm_yongheng_arkship_harvest_processing_arrays_desc: "专用处理阵列与舱外活动整备设施，显著增强了方舟船在轨道沉积物收集与提炼方面的作业能力。"
+  sm_yongheng_arkship_trade_hub: "外部后勤系统"
+  sm_yongheng_arkship_trade_hub_desc: "外部舰体上的货运轨道与磁力对接系统优化了方舟舰与合作舰船之间的资源传输。"
+  sm_yongheng_arkship_bureaucracy_hub: "行政协调中心"
+  sm_yongheng_arkship_bureaucracy_hub_desc: "行政处理中心分布在多个甲板上，让我们的治理运作如同引擎般顺畅。"
+  sm_yongheng_arkship_synapse_hub: "突触中继器"
+  sm_yongheng_arkship_synapse_hub_desc: "加速方舟舰上共享意识决策的神经中继集群。"
+  sm_yongheng_arkship_maintenance_hub: "维护中枢"
+  sm_yongheng_arkship_maintenance_hub_desc: "专用维修舱确保每个部件在出现问题之前都能得到监控、维护和更换。在太空中，小故障与灾难之间只有一线之隔。"
+  sm_yongheng_arkship_consumer_goods_hub: "产业装配线"
+  sm_yongheng_arkship_consumer_goods_hub_desc: "装配线被重新用于消费品生产，在满足民众基本需求的同时，提供他们想要的商品。"
+  sm_yongheng_arkship_alloys_hub: "高能熔炉"
+  sm_yongheng_arkship_alloys_hub_desc: "合金熔炼设施的运行已达到船体所能安全承受的极限。"
+  sm_yongheng_arkship_psi_corps: "灵能军团"
+  sm_yongheng_arkship_psi_corps_desc: "这座设施深藏于方舟舰的船体深处，与人口聚居的环形区域相隔绝，专门用于训练具有灵能天赋的个体，使灵能军团得以对全体居民保持密切监视。\n\n§Y灵能军团是你的朋友。信任军团。§!\n\n£job_telepath£ $job_telepath_plural$可产出£unity£ §Y$unity$§!，降低 £crime£ §Y$PLANET_CRIME_TITLE$§!，并提升$mod_psionic_pop_bonus_workforce_mult$。\n"
+  sm_yongheng_arkship_shield_generator: "护盾增幅器"
+  sm_yongheng_arkship_shield_generator_desc: "强化主护盾网的次级发射器阵列，为船体增加了另一层保护。"
+  sm_yongheng_arkship_galactic_stock_exchange: "证券交易所"
+  sm_yongheng_arkship_galactic_stock_exchange_desc: "一个全天候运作的交易大厅，将我们的市场与我们途经的每一个帝国的市场连接起来。"
+  sm_yongheng_arkship_embassy_complex: "使馆综合体"
+  sm_yongheng_arkship_embassy_complex_desc: "接待来自星系各地使节的外交套房与接待大厅。好客之道，四海皆通。"
+  sm_yongheng_arkship_noble_estates: "贵族庄园"
+  sm_yongheng_arkship_noble_estates_desc: "专为贵族保留的镀金居住区，其财富与权势随船同行。"
+  sm_yongheng_arkship_slave_processing_facility: "轨道奴隶处理中心"
+  sm_yongheng_arkship_slave_processing_facility_desc: "用于管理奴隶人口的处理设施，确保在我们访问的每一个星系中都能保持高效的劳动力分配。"
+  sm_yongheng_arkship_resource_silo: "资源仓库"
+  sm_yongheng_arkship_resource_silo_desc: "巨大的资源仓储设施，可以安全地保存大量资源。"
+  sm_yongheng_arkship_listening_post: "监听哨站"
+  sm_yongheng_arkship_listening_post_desc: "监听哨站驻有一队专门分析超空间回响的操作员，这有效地扩展了恒星基地传感器的作用范围。"
+  sm_yongheng_arkship_fleet_academy: "舰队学院"
+  sm_yongheng_arkship_fleet_academy_desc: "为了能让新招募的船员准备应对战斗，必须有能干的长官来领导他们。舰队学院将确保这些长官充分理解最新的学说，并熟练掌握星际战争。"
+  sm_yongheng_arkship_deep_space_black_site: "深空黑点"
+  sm_yongheng_arkship_deep_space_black_site_desc: "这座恒星基地的大部分都被划为官方否认其存在的秘密基地。整个星系都受到其严密监控，而情报人员则小心地操纵当地媒体与社交活动。"
+  sm_yongheng_arkship_irassian_naval_yards: "伊拉斯人海军船坞"
+  sm_yongheng_arkship_irassian_naval_yards_desc: "伊拉斯人的太空海军传统在其时代可谓无与伦比。海军舰船和商船如同流水般从其船坞中汩汩涌出，这可能也招致了他们自身的衰弱。由于伊拉斯人制造了如此海量的舰船并又对其极度依赖，他们完全无力控制疫情最终毁灭了整个帝国。"
+  sm_yongheng_arkship_yuht_detection_array: "尤特天文干涉仪"
+  sm_yongheng_arkship_yuht_detection_array_desc: "尤特文明是一个充满矛盾的社会，他们一方面痴迷于寻找其他感性物种的念头，另一方面又拒绝接受自己并不孤单的事实。他们竭尽全力证伪所有的外星生命，他们的偏见也渗入入了科技当中。然而，通过合适的调整，我们确实可以修复他们强大的探测阵列。"
+  sm_yongheng_arkship_archaeo_overcharger: "远古护盾超频器"
+  sm_yongheng_arkship_archaeo_overcharger_desc: "得益于远古稳定化线圈和阻尼器，护盾可以安全地进行超频。除了产生的力场更强以外，这也可以直接汽化掉部分来袭的弹丸。"
+  sm_yongheng_arkship_warp_fluctuator: "超空间航道登记处"
+  sm_yongheng_arkship_warp_fluctuator_desc: "通过辨别进入超空间的理想条件并优化其行程路线，来协助系内友方舰船的超光速航行。"
+  sm_yongheng_arkship_detection_array: "探测阵列"
+  sm_yongheng_arkship_detection_array_desc: "一套强大的外部传感器，能够探测隐形舰队。"
+  sm_yongheng_arkship_dark_matter_detector: "暗物质共振室"
+  sm_arkship_dark_matter_detector_desc: "通过将暗物质激发到共振态，这个舱室能够大幅增强我们的探测阵列。"
+

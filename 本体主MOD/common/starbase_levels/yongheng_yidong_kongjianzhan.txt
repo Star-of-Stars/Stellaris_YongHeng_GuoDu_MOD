@@ -1,0 +1,26 @@
+#移动空间站
+#荣耀
+starbase_level_rongyao = {
+    #舰船
+    ship_size = rongyao
+    #作为母港
+    potential_home_base = yes
+    #右侧显示空间站
+    show_in_outliner = no
+}
+#永恒方舟
+starbase_level_yongheng_fangzhou = {
+    ship_size = yongheng_fangzhou
+    starbase_capacity_used = 1
+    picture = "GFX_arkship_blueprint_military_tier_3"
+    show_in_outliner = yes
+    display_shipyard_button = no
+    ai_weight = { weight = 5 }
+    potential_home_base = yes
+    downgrade_potential = { always = no }
+    module_slots = {
+        1 2 3 4 5 6
+        spinal_mount_1
+    }
+    building_slots = { 1 2 3 4 5 6 7 8 lower_1 lower_2 lower_3 lower_4 }
+}
