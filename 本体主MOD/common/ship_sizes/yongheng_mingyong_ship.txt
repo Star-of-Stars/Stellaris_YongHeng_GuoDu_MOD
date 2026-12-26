@@ -28,7 +28,7 @@ yongheng_wuzhuang_science = {
     #脱战
     combat_disengage_chance = 2.0
     #默认设计
-    enable_default_design = yes
+    enable_default_design = no
     enable_3dview_in_ship_browser = yes
     #玩家设计
     is_designable = yes

@@ -1,0 +1,13 @@
+﻿#映射：物种权力相关
+l_simp_chinese:
+#==========#——————————生活标准——————————==========#
+#完整公民权
+  living_standard_yongheng_wutuobang_shehui:"乌托邦社会"
+  living_standard_yongheng_wutuobang_shehui_tooltip:"乌托邦社会确保这个物种所有人口的几乎任何奢侈需求都得到满足。\n\n除非£consumer_goods£§Y消费品§!出现供给不足，否则§Y人口§!会获得§G+50%§!£happiness£ §Y幸福度§!\n\n$CIVILIANS_PRODUCE_UNITY_RESEARCH$"
+  living_standard_yongheng_wutuobang_shehui_tooltip_delayed:"§L我们可能无法真正的实现按需分配，但是至少我们可以尝试。§!"
+#奴役
+  living_standard_yongheng_livestock:"受欢迎族群"
+  living_standard_yongheng_livestock_tooltip:"这些人口不会被分配至普通岗位。他们作为独特的族群，为其余人口所接纳。"
+  living_standard_yongheng_livestock_tooltip_delayed:"§L挺养眼，不是吗？§!"
+  living_standard_yongheng_livestock_pop_tooltip:"受欢迎的族群"
+  living_standard_yongheng_livestock_no_trait_noxious:"剧毒人口不能成为$living_standard_yongheng_livestock_pop_tooltip$"

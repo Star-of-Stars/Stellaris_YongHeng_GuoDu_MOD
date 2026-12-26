@@ -3,5 +3,6 @@ has_full_sensor_range = {
 	OR = {
 		has_megastructure = yuanheng_xinggui_3
 		has_megastructure = shaobing_zhenlie_debug
+		has_country_flag = yongheng_xingxi_shiye_xvke
 	}
 }

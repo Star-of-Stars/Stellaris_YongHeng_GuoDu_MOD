@@ -80,6 +80,10 @@ l_simp_chinese:
   SHANG_YUEQIAN:"膜熵隧跃迁引擎"
   SHANG_TUIJINGQI:"高维矢量推进器"
   SHANG_CHUANGANQI:"熵扰动相空间探测器"
+  YONGHENG_WZKY_FYD:"武装科研船反应堆"
+  YONGHENG_WZKY_FTL:"武装科研船 FTL "
+  YONGHENG_WZKY_TJQ:"武装科研船推进器"
+  YONGHENG_WZKY_CGQ:"武装科研船传感器"
   #作战电脑
   ZZDN_FENGYONG:"蜂拥阵列"
   ZZDN_GONGCHENG:"攻城阵列"

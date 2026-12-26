@@ -263,6 +263,7 @@ shaobing_zhenlie_debug = {
         owner = {
             set_country_flag = has_built_or_repaired_megastructure
             country_event = { id = utopia.2015 }
+            set_country_flag = yongheng_xingxi_shiye_xvke
         }
     }
     country_modifier = {

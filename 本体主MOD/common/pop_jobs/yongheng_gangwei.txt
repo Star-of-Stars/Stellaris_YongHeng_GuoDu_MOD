@@ -6,7 +6,7 @@ shengxi_tongchou_guan = {
     possible = {
         exists = owner
         owner = {
-            has_origin = origin_yinianyongheng
+            is_ai = no
         }
     }
     #上岗条件
@@ -34,4 +34,51 @@ shengxi_tongchou_guan = {
     tags = { pop_growth pop_assembly amenities }
     #权重
     weight = { weight = 50 }
+}
+
+yongheng_huoti_chenshe = {
+    #阶层
+    category = specialist
+    #无上限
+    is_capped_by_modifier = no
+    #条件
+    possible = {
+        exists = owner
+        owner = {
+            is_ai = no
+        }
+        has_living_standard = {
+            type = living_standard_yongheng_livestock
+            country = owner
+        }
+        is_lithoid = no
+        is_infernal = no
+    }
+    #上岗条件
+    possible_pre_triggers = {
+        is_sapient = yes
+    }possible_precalc = can_fill_specialist_job
+    #更换岗位
+    swappable_data = {
+        default = {
+            condition_string = yongheng_huoti_chenshe_txt
+            building_icon = yongheng_huoti_chenshe
+            icon = entertainer
+        }
+    }
+    #产出
+    resources = { category = planet_politicians
+        #消耗
+        upkeep = { consumer_goods = 0.2 }
+    }
+    triggered_planet_modifier = {
+        potential = {
+            always = yes
+        }
+        pop_bonus_workforce_mult = 0.01
+    }
+    #标签
+    tags = { happiness entertainer }
+    #权重
+    weight = { weight = 1000000 }
 }
