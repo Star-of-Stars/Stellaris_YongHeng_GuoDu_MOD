@@ -1,3 +1,4 @@
+#修正文件
 #巨构
 yuanheng_xinggui_1_xz = {
     station_gatherers_produces_mult = 10
@@ -58,4 +59,47 @@ buyaun_canyv_xinghai_shiwu = {
 #茉莉
 moli_xvyaoxiuxi_miao = {
     icon = "gfx/interface/icons/planet_modifiers/pm_celestial_tear.dds"
+}
+#在轨裁决
+planet_zaigui_caijue_no = {
+    icon = "gfx/interface/icons/planet_modifiers/pm_shattered_planet.dds"
+    pop_happiness = -0.5
+    planet_stability_add = -50
+    planet_crime_no_happiness_add = 50
+    planet_crime_add = 50
+    logistic_growth_mult = -1
+    planet_resettlement_unemployed_destination_mult = -1
+    planet_jobs_produces_mult = -1
+    pop_government_ethic_attraction = -0.5
+    pop_environment_tolerance = -0.1
+    planet_housing_mult = -1
+    planet_building_build_speed_mult = -0.5
+    planet_max_districts_mult = -0.5
+    planet_districts_cost_mult = 1
+    planet_structures_cost_mult = 1
+    planet_structures_upkeep_mult = 0.2
+    army_morale = -0.5
+    planet_orbital_bombardment_damage = 0.5
+    planet_pops_upkeep_mult = 0.1
+}
+planet_zaigui_caijue = {
+    icon = "gfx/interface/icons/planet_modifiers/pm_shattered_planet.dds"
+    pop_happiness = -1
+    planet_stability_add = -100
+    planet_crime_no_happiness_add = 100
+    planet_crime_add = 100
+    logistic_growth_mult = -10
+    planet_resettlement_unemployed_destination_mult = -10
+    planet_jobs_produces_mult = -10
+    pop_government_ethic_attraction = -5
+    pop_environment_tolerance = -2
+    planet_housing_mult = -1
+    planet_building_build_speed_mult = -2
+    planet_max_districts_mult = -1
+    planet_districts_cost_mult = 10
+    planet_structures_cost_mult = 10
+    planet_structures_upkeep_mult = 2
+    army_morale = -5
+    planet_orbital_bombardment_damage = 5
+    planet_pops_upkeep_mult = 5
 }

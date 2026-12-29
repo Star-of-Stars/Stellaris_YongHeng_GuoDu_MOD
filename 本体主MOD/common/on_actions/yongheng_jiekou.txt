@@ -1,0 +1,7 @@
+#接口
+on_planet_bombarded = {#轨道轰炸
+    events = {
+        yongheng_hongzha.1
+        yongheng_hongzha.2
+    }
+}

@@ -1,0 +1,133 @@
+namespace = yongheng_hongzha
+#轨道轰炸
+planet_event = {
+    id = yongheng_hongzha.1
+    hide_window = yes
+    is_triggered_only = yes
+    trigger = {
+        has_orbital_bombardment = yes
+        has_orbital_bombardment_stance = yongheng_zaigui_shenpan
+        planet_devastation >= 50
+    }
+    immediate = {
+        #杀死人口
+        random_owned_pop_group = {
+            kill_pop_group = {
+                pop_group = this
+                amount = 10
+            }
+        }
+    }
+}
+planet_event = {
+    id = yongheng_hongzha.2
+    hide_window = yes
+    is_triggered_only = yes
+    trigger = {
+        has_orbital_bombardment = yes
+        has_orbital_bombardment_stance = yongheng_zaigui_caijue
+    }
+    immediate = {
+        #轰炸前期
+        if = {
+            limit = { planet_devastation < 60 }
+            random_owned_pop_group = {
+                kill_pop_group = {
+                    pop_group = this
+                    amount = 10
+                }
+            }
+        }
+        #轰炸后期
+        if = {
+            limit = { planet_devastation >= 60 planet_devastation < 99 }
+            random_owned_pop_group = {
+               kill_pop_group = {
+                   pop_group = this
+                   amount = 30
+               }
+            }
+            add_modifier = { modifier = planet_zaigui_caijue_no days = 1800 }
+        }
+        #轰炸末期
+        if = {
+            limit = { planet_devastation >= 99 }
+            if = {
+                limit = { NOT = { has_planet_flag = yongheng_planet_zaigui_caijue_count_yes } }
+                set_variable = { which = yongheng_planet_zaigui_caijue_count value = 0 }
+            }
+            #轰炸中
+            set_timed_planet_flag = { flag = yongheng_planet_zaigui_caijue_count_yes days = 30 }
+            #杀死人口
+            random_owned_pop_group = {
+                kill_pop_group = {
+                    pop_group = this
+                    amount = 100
+                }
+            }
+            #添加行星修正
+            add_modifier = { modifier = planet_zaigui_caijue days = -1 }
+            #计数器
+            change_variable = {
+                which = yongheng_planet_zaigui_caijue_count
+                value = 1
+            }
+        }
+        #斩杀
+        if = {
+            limit = { check_variable = { which = yongheng_bombardment_count value >= 100 } }
+            if = {
+                limit = { has_modifier = consecrated_world }
+                if = {
+                    limit = { exists = from.fleet.owner }
+                    from.fleet.owner = { save_event_target_as = consecration_desecrator }
+                }
+                clear_consecration_effect = yes
+            }
+            if = {
+                limit = {
+                    is_planet_class = pc_habitat
+                }
+                spawn_habitat_cracker_effect = yes
+            }
+            else_if = {
+                limit = {
+                    is_planet_class = pc_cosmogenesis_world
+                }
+                spawn_lathe_cracker_effect = yes
+            }
+            else_if = {
+                limit = {
+                    is_ringworld = yes
+                }
+                spawn_ringworld_cracker_effect = yes
+                change_pc = pc_ringworld_habitable_damaged
+            }
+            else_if = {
+                limit = { habitable_planet = yes }
+                random_list = {
+                    6 = { change_pc = pc_broken }
+                    4 = { change_pc = pc_shattered }
+                }
+                destroy_colony = yes
+                random_list = {
+                    1 = {
+                        add_deposit = d_minerals_10
+                        add_deposit = d_minerals_6
+                    }
+                    1 = {
+                        add_deposit = d_minerals_10
+                        add_deposit = d_minerals_2
+                    }
+                    1 = {
+                        add_deposit = d_minerals_8
+                    }
+                    1 = {
+                        add_deposit = d_minerals_4
+                    }
+                }
+            }
+            else = { clear_deposits = yes }
+        }
+    }
+}

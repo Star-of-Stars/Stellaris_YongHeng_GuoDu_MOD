@@ -37,6 +37,7 @@ origin_yinianyongheng ={
         megastructure_build_speed_mult = 4
         planet_building_build_speed_mult = 4
         pop_bonus_workforce_mult = 4
+        BONUS_AUTOMATED_WORKFORCE_MULT = 5
         logistic_growth_mult = 1
         empire_size_pops_mult = -0.6
         pop_happiness = 1

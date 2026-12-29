@@ -102,11 +102,50 @@ l_simp_chinese:
   GH_JIANDUI_WEIHU_TXT:"舰队维护系统"
 
 #==========----------模块----------==========#
+#恒星基地
+  #武器
+  #L
+  sm_yongheng_starbase_mass_driver_battery:"$YONGHENG_SML_HUOPAO_ZHUCE$"
+  sm_yongheng_starbase_mass_driver_battery_desc:"动能炮台，可靠而无情。最古老的武器依然是最有效的武器之一。"
+  sm_yongheng_starbase_mass_driver_battery_txt:"恒星基地部件：\n$t$£ship_l_slot£武器槽：§G+40§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_HUOPAO_ZHUCE$!"
+  sm_yongheng_starbase_laser_battery:"$YONGHENG_L_JIGUANG$阵列"
+  sm_yongheng_starbase_laser_battery_desc:"成排的$YONGHENG_L_JIGUANG$分布在基地外层，以机械般的精准度循环锁定目标。"
+  sm_yongheng_starbase_laser_battery_txt:"恒星基地部件：\n$t$£ship_l_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_L_JIGUANG$§!"
+  #H
+  sm_yongheng_starbase_hangar_bay:"熵巡机机库"
+  sm_yongheng_starbase_hangar_bay_desc:"庞大的机库容纳着随时待命紧急出击的飞行中队。我们的打击范围远超舰体本身。"
+  sm_yongheng_starbase_hangar_bay_txt:"恒星基地部件：\n$t$£ship_h_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_H_ZHANDOUJI$§!"
+  #G
+  sm_yongheng_starbase_particle_launcher:"$YONGHENG_G_XINGLEI_ZHUCE$"
+  sm_yongheng_starbase_particle_launcher_desc:"长程粒子发射器对敌人造成毁灭性伤害，在威胁逼近至攻击距离之前将其消灭。"
+  sm_yongheng_starbase_particle_launcher_txt:"恒星基地部件：\n$t$£ship_g_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_G_XINGLEI_ZHUCE$§!"
+
+#星环基地
+  #模块
+  sm_yongheng_orbital_ring_habitation_module:"居住模块"
+  sm_yongheng_orbital_ring_habitation_module_desc:"高速太空电梯让这颗行星可以向轨道上扩展可居住空间，资源仓库和精炼设施。"
+  #武器
+  #L
+  sm_yongheng_orbital_ring_mass_driver_battery:"$YONGHENG_SML_HUOPAO_ZHUCE$"
+  sm_yongheng_orbital_ring_mass_driver_battery_desc:"动能炮台，可靠而无情。最古老的武器依然是最有效的武器之一。"
+  sm_yongheng_orbital_ring_mass_driver_battery_txt:"星环基地部件：\n$t$£ship_l_slot£武器槽：§G+40§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_HUOPAO_ZHUCE$!"
+  sm_yongheng_orbital_ring_laser_battery:"$YONGHENG_L_JIGUANG$阵列"
+  sm_yongheng_orbital_ring_laser_battery_desc:"成排的$YONGHENG_L_JIGUANG$分布在基地外层，以机械般的精准度循环锁定目标。"
+  sm_yongheng_orbital_ring_laser_battery_txt:"星环基地部件：\n$t$£ship_l_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_L_JIGUANG$§!"
+  #H
+  sm_yongheng_orbital_ring_hangar_bay:"熵巡机机库"
+  sm_yongheng_orbital_ring_hangar_bay_desc:"庞大的机库容纳着随时待命紧急出击的飞行中队。我们的打击范围远超舰体本身。"
+  sm_yongheng_orbital_ring_hangar_bay_txt:"星环基地部件：\n$t$£ship_h_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_H_ZHANDOUJI$§!"
+  #G
+  sm_yongheng_orbital_ring_particle_launcher:"$YONGHENG_G_XINGLEI_ZHUCE$"
+  sm_yongheng_orbital_ring_particle_launcher_desc:"长程粒子发射器对敌人造成毁灭性伤害，在威胁逼近至攻击距离之前将其消灭。"
+  sm_yongheng_orbital_ring_particle_launcher_txt:"星环基地部件：\n$t$£ship_g_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_G_XINGLEI_ZHUCE$§!"
+
 #方舟舰
   #基轴
   sm_yongheng_arkship_spinal_devastator_mount:"毁灭者主炮"
   sm_yongheng_arkship_spinal_devastator_mount_desc:"毁灭者desc"
-  sm_yongheng_arkship_spinal_devastator_mount_txt:"$ARKSHIP_COMPONENTS$\n$t$额外£ship_t_slot£武器槽：§G+1§!\n$t$该轴基挂载装配了§Y$YONGHENG_T_JUEWANG$§!。"
+  sm_yongheng_arkship_spinal_devastator_mount_txt:"方舟部件：\n$t$额外£ship_t_slot£武器槽：§G+1§!\n$t$该轴基挂载装配了§Y$YONGHENG_T_JUEWANG$§!。"
   #模块
   #修正
   sm_yongheng_arkship_engineering:"方舟工程中枢"
@@ -119,37 +158,40 @@ l_simp_chinese:
   #X
   sm_yongheng_arkship_lance_battery:"$YONGHENG_X_GUANGMIAO_ZHUCE$"
   sm_yongheng_arkship_lance_battery_desc:"能量导管噼啪作响，仿佛随时准备释放能无视常规防御的定向能量束。"
-  sm_yongheng_arkship_lance_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_xl_slot£武器槽：§G+16§!\n$t$这些机库将会用于部署§Y$YONGHENG_X_GUANGMIAO_ZHUCE$§!"
+  sm_yongheng_arkship_lance_battery_txt:"方舟部件：\n$t$£ship_xl_slot£武器槽：§G+16§!\n$t$这些机库将会用于部署§Y$YONGHENG_X_GUANGMIAO_ZHUCE$§!"
   #L
   sm_yongheng_arkship_mass_driver_battery:"$YONGHENG_SML_HUOPAO_ZHUCE$"
   sm_yongheng_arkship_mass_driver_battery_desc:"动能炮台，可靠而无情。最古老的武器依然是最有效的武器之一。"
-  sm_yongheng_arkship_mass_driver_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£武器槽：§G+40§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_HUOPAO_ZHUCE$!"
+  sm_yongheng_arkship_mass_driver_battery_txt:"方舟部件：\n$t$£ship_l_slot£武器槽：§G+40§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_HUOPAO_ZHUCE$!"
   sm_yongheng_arkship_laser_battery:"$YONGHENG_L_JIGUANG$阵列"
   sm_yongheng_arkship_laser_battery_desc:"成排的$YONGHENG_L_JIGUANG$分布在外层船体上，以机械般的精准度循环锁定目标。"
-  sm_yongheng_arkship_laser_battery_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_L_JIGUANG$§!"
+  sm_yongheng_arkship_laser_battery_txt:"方舟部件：\n$t$£ship_l_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_L_JIGUANG$§!"
   #H
   sm_yongheng_arkship_hangar_bay:"熵巡机机库"
   sm_yongheng_arkship_hangar_bay_desc:"庞大的机库容纳着随时待命紧急出击的飞行中队。我们的打击范围远超舰体本身。"
-  sm_yongheng_arkship_hangar_bay_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_h_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_H_ZHANDOUJI$§!"
+  sm_yongheng_arkship_hangar_bay_txt:"方舟部件：\n$t$£ship_h_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_H_ZHANDOUJI$§!"
   #G
   sm_yongheng_arkship_particle_launcher:"$YONGHENG_G_XINGLEI_ZHUCE$"
   sm_yongheng_arkship_particle_launcher_desc:"长程粒子发射器对敌人造成毁灭性伤害，在威胁逼近至攻击距离之前将其消灭。"
-  sm_yongheng_arkship_particle_launcher_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_g_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_G_XINGLEI_ZHUCE$§!"
+  sm_yongheng_arkship_particle_launcher_txt:"方舟部件：\n$t$£ship_g_slot£武器槽：§G+20§!\n$t$这些机库将会用于部署§Y$YONGHENG_G_XINGLEI_ZHUCE$§!"
 
 #==========----------建筑----------==========#
   #L
   sm_yongheng_arkship_armor:"$YONGHENG_SML_FUHEDUNJIA_ZHUCE$"
   sm_yongheng_arkship_armor_desc:"交织的力场与致密基材融合为一体，不分彼此。它同时承接冲击、分散能量，将装甲与护盾的防护效能融为一体。代价是持续的负荷对舰体供能与结构提出严苛要求，而方舟舰的体量足以承载这份沉重的防御。"
-  sm_yongheng_arkship_armor_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_l_slot£通用槽位：§G+80§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_FUHEDUNJIA_ZHUCE$§!"
+  sm_yongheng_arkship_armor_txt:"方舟部件：\n$t$£ship_l_slot£通用槽位：§G+80§!\n$t$这些机库将会用于部署§Y$YONGHENG_SML_FUHEDUNJIA_ZHUCE$§!"
   #A
   sm_yongheng_arkship_zhichi_jiqun:"$YONGHENG_A_ZHICHI_JIQUN_ZHUCE$"
   sm_yongheng_arkship_zhichi_jiqun_desc:"方舟内置的协同调度设施，统筹防护回流、损伤代偿与火控演算，在多舰协同交火之时，将方舟作为编队核心的全部潜力发挥出来。"
-  sm_yongheng_arkship_zhichi_jiqun_txt:"$ARKSHIP_COMPONENTS$\n$t$£ship_a_slot£通用槽位：§G+10§!\n$t$这些机库将会用于部署§Y$YONGHENG_A_ZHICHI_JIQUN_ZHUCE$§!"
+  sm_yongheng_arkship_zhichi_jiqun_txt:"方舟部件：\n$t$£ship_a_slot£通用槽位：§G+10§!\n$t$这些机库将会用于部署§Y$YONGHENG_A_ZHICHI_JIQUN_ZHUCE$§!"
   #光环
   sm_yongheng_arkship_huokong_ganshe:"$GH_HUOKONG_GANSHE$"
   sm_yongheng_arkship_huokong_ganshe_desc:"方舟舰搭载的大功率干涉阵列，持续向外播撒广域干扰场。庞大的能源储备支撑它稳定覆盖大片空域，瓦解敌方舰队的协同火控。"
   sm_yongheng_arkship_jiandui_weihu:"$GH_JIANDUI_WEIHU$"
   sm_yongheng_arkship_jiandui_weihu_desc:"方舟舰内置的自动化抢修阵列，持续向舰队友舰输送修复指令与补给能量。在它的支援范围内，友方舰船的船体与装甲损伤能够快速自愈。"
+  #额外
+  sm_yongheng_arkship_habitation_module_jianzhu:"居住模块"
+  sm_yongheng_arkship_habitation_module_jianzhu_desc:"扩建居住区提升了方舟舰的承载能力。走廊也许很狭窄，但这里是家。"
 
   #对原版的修改（兼容性适配）
   sm_yongheng_arkship_energy_hub: "超导线圈"

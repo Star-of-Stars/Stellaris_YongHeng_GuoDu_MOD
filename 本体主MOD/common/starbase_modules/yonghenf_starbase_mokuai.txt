@@ -1,0 +1,181 @@
+#恒星基地模块
+yongheng_starbase_mass_driver_battery = {
+    #图标
+    icon = "GFX_arkship_lm_accelerator"
+    #位置
+    section = "YONGHENG_STARBAES_WIQI_L"
+    #建造
+    construction_days = 180
+    #限制：恒星基地
+    starbase_type = starbase
+    #分类
+    category = sm_projectile_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }is_normal_starbase = yes
+    }
+    #科技显示
+    show_in_tech = "tech_entropy_ord"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            volatile_motes = 100
+        }
+    }
+    component_set = YONGHENG_SML_HUOPAO_ZHUCE
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_starbase_mass_driver_battery_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_starbase_laser_battery = {
+    #图标
+    icon = "GFX_arkship_archaeo_laser_battery"
+    #位置
+    section = "YONGHENG_STARBAES_WIQI_L"
+    #建造
+    construction_days = 180
+    #限制：恒星基地
+    starbase_type = starbase
+    #分类
+    category = sm_energy_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }is_normal_starbase = yes
+    }
+    #科技显示
+    show_in_tech = "tech_entropy_ord"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            exotic_gases = 100
+        }
+    }
+    component_set = YONGHENG_SML_JIGUANG_ZHUCE
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_starbase_laser_battery_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_starbase_hangar_bay = {
+    #图标
+    icon = "GFX_arkship_hangar_bay"
+    #位置
+    section = "YONGHENG_STARBAES_WIQI_H"
+    #建造
+    construction_days = 180
+    #限制：恒星基地
+    starbase_type = starbase
+    #分类
+    category = sm_strike_craft_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }is_normal_starbase = yes
+    }
+    #科技显示
+    show_in_tech = "tech_entropy_ord"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            exotic_gases = 100
+        }
+    }
+    component_set = YONGHENG_H_ZHANDOUJI_ZHUCE
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_starbase_hangar_bay_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}
+yongheng_starbase_particle_launcher = {
+    #图标
+    icon = "GFX_arkship_mass_accelerator"
+    #位置
+    section = "YONGHENG_STARBAES_WIQI_G"
+    #建造
+    construction_days = 180
+    #限制：恒星基地
+    starbase_type = starbase
+    #分类
+    category = sm_energy_cat
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_entropy_ord
+        }is_normal_starbase = yes
+    }
+    #科技显示
+    show_in_tech = "tech_entropy_ord"
+    #显示条件
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            exotic_gases = 100
+        }
+    }
+    component_set = YONGHENG_G_XINGLEI_ZHUCE
+    #自定义提示
+    show_component_tooltips = yes
+    custom_tooltip = sm_yongheng_starbase_particle_launcher_txt
+    #ai权重
+    ai_weight = { weight = 0 }
+}

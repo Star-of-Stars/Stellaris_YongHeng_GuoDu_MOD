@@ -6,6 +6,10 @@ l_simp_chinese:
   yuanheng_xinggui_3_xz:"渊衡星轨系统"
   cunhu_zhiling:"存护指令"
   buyaun_canyv_xinghai_shiwu:"不愿参与星海事务"
+  planet_zaigui_caijue_no:"严重的裁决创伤"
+  planet_zaigui_caijue_no_desc:"§Y在轨裁决§!的持续轰炸令这颗行星遭受严重的破坏，人口、产出与宜居性将持续受到影响。"
+  planet_zaigui_caijue:"不可逆的裁决创伤"
+  planet_zaigui_caijue_desc:"§Y在轨裁决§!的持续轰炸已使这颗行星遭受不可逆的破坏，人口、产出与宜居性将持续受到影响。"
 
 #==========#----------决议----------#==========#
   yongheng_jianzao_fangzhou:"§Y建造方舟舰§!"

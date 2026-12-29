@@ -272,3 +272,56 @@ yongheng_arkship_jiandui_weihu = {
     #ai权重
     ai_weight = { weight = 0 }
 }
+yongheng_arkship_habitation_module_jianzhu = {
+    #图标
+    icon = "GFX_arkship_habitation_module"
+    #限制
+    starbase_type = arkship
+    #时间
+    construction_days = 180
+    #类型
+    category = sm_utility_cat
+    #生效数量
+    starbase_limit = { base = -1 }
+    #限制
+    potential = {
+        owner = {
+            OR = {
+                has_authority = yongheng_shengquan
+                has_country_flag = yongheng_mod_wanjia
+            }
+            has_technology = tech_hull_brane_extend
+        }
+        is_yongheng_fangzhou_and_stellaris = yes
+    }
+    #科技
+    show_in_tech = "tech_hull_brane_extend"
+    #显示
+    show_tech_unlock_if = {
+        OR = {
+            has_authority = yongheng_shengquan
+            has_country_flag = yongheng_mod_wanjia
+        }
+        has_technology = tech_entropy_ord
+    }
+    #资源
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1000
+            influence = 200
+            exotic_gases = 50
+        }
+        upkeep = {
+            energy = 2
+            exotic_gases = 1
+        }
+    }
+    #修正
+    planet_modifier = {
+        planet_max_districts_add = 100
+        pop_environment_tolerance = 0.2
+    }
+    #ai权重
+    ai_weight = { weight = 0 }
+}

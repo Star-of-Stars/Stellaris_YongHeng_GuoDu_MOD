@@ -1,0 +1,9 @@
+﻿#映射：轨道轰炸
+l_simp_chinese:
+  bombardment_yongheng_zaigui_shenpan:"在轨审判"
+  bombardment_yongheng_zaigui_shenpan_desc:"§Y在轨审判§!将倾尽全部火力，对目标星球实施饱和打击。轰炸不以摧毁防御为限，而以大规模平民伤亡和政治恐吓为目的。\n—对§R陆军§!造成§R难以置信§!的伤害\n—对§R行星§!造成§R严重§!的伤害\n—对§R人口§!造成§R恐怖§!的伤害\n—会轰炸不设防的星球\n—会杀死最后一个人口"
+  bombardment_yongheng_zaigui_caijue:"在轨裁决"
+  bombardment_yongheng_zaigui_caijue_desc:"§Y在轨裁决§!将倾尽一切火力，对目标星球实施过饱和打击。它不追求单纯的军事胜利，而是以毁灭城市、屠戮人口和瓦解敌国意志为最终目的。\n$bombardment_yongheng_zaigui_caijue_1$\n$bombardment_yongheng_zaigui_caijue_2$\n$bombardment_yongheng_zaigui_caijue_3$\n—会轰炸不设防的星球\n§_—会摧毁行星§!"
+  bombardment_yongheng_zaigui_caijue_1:"轰炸前期：\n—对§R陆军§!造成§R难以置信§!的伤害\n—对§R行星§!造成§R不可估量§!的伤害\n—对§R人口§!造成§R难以置信§!的伤害"
+  bombardment_yongheng_zaigui_caijue_2:"轰炸后期：\n—对§R陆军§!造成§R骇人听闻§!的伤害\n—对§R行星§!造成§R难以挽回§!的伤害\n—对§R人口§!造成§R骇人听闻§!的伤害"
+  bombardment_yongheng_zaigui_caijue_3:"轰炸末期：\n—对§R陆军§!造成§R无法想象§!的伤害\n—对§R行星§!造成§R无法挽回§!的伤害\n—对§R人口§!造成§R无法想象§!的伤害"

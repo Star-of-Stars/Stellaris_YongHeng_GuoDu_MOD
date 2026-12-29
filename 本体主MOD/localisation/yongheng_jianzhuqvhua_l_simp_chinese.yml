@@ -40,6 +40,7 @@ l_simp_chinese:
   shengxi_tongchou_guan_txt:"只能有帝国公民上岗"
   mod_job_shengxi_tongchou_guan_add:"生息统筹官"
   job_shengxi_tongchou_guan_plural:"生息统筹官"
+  mod_job_shengxi_tongchou_guan_automated_workforce_mult:"生息统筹官自动劳动力"
   #受欢迎族群
   job_yongheng_huoti_chenshe:"$living_standard_yongheng_livestock$"
   job_yongheng_huoti_chenshe_desc:"他们不从事常规生产，以自身独特的族群风貌为星球带来增益。"

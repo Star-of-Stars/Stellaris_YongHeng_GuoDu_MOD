@@ -451,6 +451,9 @@ country_event = {
     id = yongheng_debug.16
     hide_window = yes
     is_triggered_only = yes
+    trigger = {
+        last_resolution_changed = resolution_custodian_form_empire
+    }
     immediate = {
         mhqx_lhxd_libang_chuangjian = yes
         federation = {

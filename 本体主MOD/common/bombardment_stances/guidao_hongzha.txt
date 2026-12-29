@@ -1,0 +1,54 @@
+#轨道轰炸
+yongheng_zaigui_shenpan = {
+    trigger = {
+        owner = {
+            is_ai = no
+        }
+    }
+    #陆军伤害
+    army_damage = 3
+    #行星伤害
+    planet_damage = 3
+    #人口击杀
+    #默认
+    default = no
+    #人口掠夺
+    abduct_pops = no
+    #人口逃脱
+    kill_pop_chance = { base = 1 }
+    #炸完陆军是否停止
+    stop_when_armies_dead = no
+    #接受投降
+    accept_surrender = yes
+    #人口下限
+    min_pops_to_kill_pop = 0
+    #AI...
+    ai_weight = { weight = 0 }
+}
+
+yongheng_zaigui_caijue = {
+    trigger = {
+        owner = {
+            is_ai = no
+        }
+    }
+    #陆军伤害
+    army_damage = 5
+    #行星伤害
+    planet_damage = 5
+    #人口击杀
+    #默认
+    default = no
+    #人口掠夺
+    abduct_pops = no
+    #人口逃脱
+    kill_pop_chance = { base = 1 }
+    #炸完陆军是否停止
+    stop_when_armies_dead = no
+    #接受投降
+    accept_surrender = yes
+    #人口下限
+    min_pops_to_kill_pop = 0
+    #AI...
+    ai_weight = { weight = 0 }
+}

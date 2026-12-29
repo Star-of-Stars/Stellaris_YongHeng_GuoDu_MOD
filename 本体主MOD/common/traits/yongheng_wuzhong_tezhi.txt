@@ -50,6 +50,135 @@ trait_wuzhong_yongxi_benyuan = {
     #删除条件
     species_possible_remove = {
         text = "benyuan_bukeyichu"
-        always = no AND = { always = yes always = no }
+        always = no
     }
+}
+
+trait_wuzhong_yongheng_chengzai_2 = {
+    #高级特质
+    advanced_trait = no
+    #天生不休
+    immortal_leaders = no
+    #是否影响领袖
+    improves_leaders = no
+    #消耗的特质点数
+    cost = -2
+    #是否在新建帝国特质选择页面出现
+    initial = yes
+    #能不能随机出去_？？？
+    randomized = no
+    #可以使用的物种
+    species_class = { shouerniang }
+    #可以使用的物种种类
+    allowed_archetypes = { BIOLOGICAL }
+    #杂交机会（垃圾，扔掉！）
+    potential_crossbreeding_chance = 0
+    #前置科技
+    prerequisites = { }
+    #ai使用几率
+    ai_weight = { weight = 0 }
+    #特质修正
+    # modifier = { }
+    #特质行星修正
+    # planet_modifier = { }
+    #使用条件
+    species_potential_add = { }
+    #删除条件
+    species_possible_remove = { }
+}
+trait_wuzhong_yongheng_chengzai_4 = {
+    #高级特质
+    advanced_trait = no
+    #天生不休
+    immortal_leaders = no
+    #是否影响领袖
+    improves_leaders = no
+    #消耗的特质点数
+    cost = -4
+    #是否在新建帝国特质选择页面出现
+    initial = yes
+    #能不能随机出去_？？？
+    randomized = no
+    #可以使用的物种
+    species_class = { shouerniang }
+    #可以使用的物种种类
+    allowed_archetypes = { BIOLOGICAL }
+    #杂交机会（垃圾，扔掉！）
+    potential_crossbreeding_chance = 0
+    #前置科技
+    prerequisites = { }
+    #ai使用几率
+    ai_weight = { weight = 0 }
+    #特质修正
+    # modifier = { }
+    #特质行星修正
+    # planet_modifier = { }
+    #使用条件
+    species_potential_add = { }
+    #删除条件
+    species_possible_remove = { }
+}
+trait_wuzhong_yongheng_chengzai_8 = {
+    #高级特质
+    advanced_trait = no
+    #天生不休
+    immortal_leaders = no
+    #是否影响领袖
+    improves_leaders = no
+    #消耗的特质点数
+    cost = -8
+    #是否在新建帝国特质选择页面出现
+    initial = yes
+    #能不能随机出去_？？？
+    randomized = no
+    #可以使用的物种
+    species_class = { shouerniang }
+    #可以使用的物种种类
+    allowed_archetypes = { BIOLOGICAL }
+    #杂交机会（垃圾，扔掉！）
+    potential_crossbreeding_chance = 0
+    #前置科技
+    prerequisites = { }
+    #ai使用几率
+    ai_weight = { weight = 0 }
+    #特质修正
+    # modifier = { }
+    #特质行星修正
+    # planet_modifier = { }
+    #使用条件
+    species_potential_add = { }
+    #删除条件
+    species_possible_remove = { }
+}
+trait_wuzhong_yongheng_chengzai_6 = {
+    #高级特质
+    advanced_trait = no
+    #天生不休
+    immortal_leaders = no
+    #是否影响领袖
+    improves_leaders = no
+    #消耗的特质点数
+    cost = -16
+    #是否在新建帝国特质选择页面出现
+    initial = yes
+    #能不能随机出去_？？？
+    randomized = no
+    #可以使用的物种
+    species_class = { shouerniang }
+    #可以使用的物种种类
+    allowed_archetypes = { BIOLOGICAL }
+    #杂交机会（垃圾，扔掉！）
+    potential_crossbreeding_chance = 0
+    #前置科技
+    prerequisites = { }
+    #ai使用几率
+    ai_weight = { weight = 0 }
+    #特质修正
+    # modifier = { }
+    #特质行星修正
+    # planet_modifier = { }
+    #使用条件
+    species_potential_add = { }
+    #删除条件
+    species_possible_remove = { }
 }

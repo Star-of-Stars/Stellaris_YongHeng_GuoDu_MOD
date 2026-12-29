@@ -73,6 +73,7 @@ shengxi_tongchou_1 = {
     }
     planet_modifier = {
         job_shengxi_tongchou_guan_add = 200
+        job_shengxi_tongchou_guan_automated_workforce_mult = 0.25
     }
     #消耗资源
     resources = {
@@ -108,6 +109,7 @@ shengxi_tongchou_2 = {
     }
     planet_modifier = {
         job_shengxi_tongchou_guan_add = 1000
+        job_shengxi_tongchou_guan_automated_workforce_mult = 0.5
     }
     #消耗资源
     resources = {
@@ -143,6 +145,7 @@ shengxi_tongchou_3 = {
     }
     planet_modifier = {
         job_shengxi_tongchou_guan_add = 10000
+        job_shengxi_tongchou_guan_automated_workforce_mult = 1
     }
     #消耗资源
     resources = {
